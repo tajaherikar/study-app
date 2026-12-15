@@ -1,0 +1,219 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// User model for authentication and progress tracking
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  password      String?
+  name          String?
+  avatar        String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  // Relations
+  progress      UserProgress[]
+  bookmarks     Bookmark[]
+  quizAttempts  QuizAttempt[]
+
+  @@map("users")
+}
+
+// Main topics (e.g., "JavaScript Fundamentals")
+model Topic {
+  id          String    @id @default(cuid())
+  title       String    @unique
+  description String
+  order       Int       @default(0)
+  icon        String?
+  color       String?   @default("#3B82F6")
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Relations
+  subtopics   Subtopic[]
+
+  @@map("topics")
+}
+
+// Subtopics within a topic (e.g., "var, let, const + block/function scope")
+model Subtopic {
+  id          String    @id @default(cuid())
+  title       String
+  description String?
+  order       Int       @default(0)
+  difficulty  Difficulty @default(INTERMEDIATE)
+  estimatedTime Int?    // in minutes
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Foreign key
+  topicId     String
+  topic       Topic     @relation(fields: [topicId], references: [id], onDelete: Cascade)
+
+  // Relations
+  contentBlocks ContentBlock[]
+  userProgress  UserProgress[]
+  bookmarks     Bookmark[]
+  quizzes       Quiz[]
+
+  @@unique([topicId, title])
+  @@map("subtopics")
+}
+
+// Content blocks for each subtopic
+model ContentBlock {
+  id          String    @id @default(cuid())
+  type        ContentType
+  title       String
+  content     String    // Rich text/markdown content
+  order       Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Foreign key
+  subtopicId  String
+  subtopic    Subtopic  @relation(fields: [subtopicId], references: [id], onDelete: Cascade)
+
+  // Relations
+  codeExamples CodeExample[]
+
+  @@map("content_blocks")
+}
+
+// Code examples with syntax highlighting
+model CodeExample {
+  id          String    @id @default(cuid())
+  title       String?
+  code        String
+  language    String    @default("javascript")
+  output      String?
+  explanation String?
+  order       Int       @default(0)
+  createdAt   DateTime  @default(now())
+
+  // Foreign key
+  contentBlockId String
+  contentBlock   ContentBlock @relation(fields: [contentBlockId], references: [id], onDelete: Cascade)
+
+  @@map("code_examples")
+}
+
+// Interview questions section
+model InterviewQuestion {
+  id          String    @id @default(cuid())
+  question    String
+  answer      String    // Rich text/markdown
+  difficulty  Difficulty
+  category    String    // e.g., "JavaScript Fundamentals", "Performance"
+  followUps   String?   // Additional related questions
+  tips        String?   // Interview tips
+  order       Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Relations
+  quizzes     Quiz[]
+
+  @@map("interview_questions")
+}
+
+// Quizzes for each subtopic
+model Quiz {
+  id          String    @id @default(cuid())
+  title       String
+  description String?
+  order       Int       @default(0)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  // Foreign keys
+  subtopicId  String?
+  subtopic    Subtopic? @relation(fields: [subtopicId], references: [id], onDelete: SetNull)
+
+  questionId  String?
+  question    InterviewQuestion? @relation(fields: [questionId], references: [id], onDelete: SetNull)
+
+  // Relations
+  attempts    QuizAttempt[]
+
+  @@map("quizzes")
+}
+
+// Quiz attempt tracking
+model QuizAttempt {
+  id        String    @id @default(cuid())
+  score     Int?
+  passed    Boolean   @default(false)
+  duration  Int?      // in seconds
+  createdAt DateTime  @default(now())
+
+  // Foreign keys
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  quizId    String
+  quiz      Quiz      @relation(fields: [quizId], references: [id], onDelete: Cascade)
+
+  @@map("quiz_attempts")
+}
+
+// User progress tracking
+model UserProgress {
+  id        String    @id @default(cuid())
+  completed Boolean   @default(false)
+  progress  Int       @default(0) // 0-100 percentage
+  lastAccessed DateTime?
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  // Foreign keys
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  subtopicId String
+  subtopic   Subtopic  @relation(fields: [subtopicId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, subtopicId])
+  @@map("user_progress")
+}
+
+// Bookmarks for users to save favorite content
+model Bookmark {
+  id        String    @id @default(cuid())
+  createdAt DateTime  @default(now())
+
+  // Foreign keys
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  subtopicId String
+  subtopic   Subtopic  @relation(fields: [subtopicId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, subtopicId])
+  @@map("bookmarks")
+}
+
+// Enums
+enum ContentType {
+  EXPLANATION
+  DEFINITION
+  EXAMPLE
+  REAL_LIFE_ANALOGY
+  KEY_POINTS
+}
+
+enum Difficulty {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+  EXPERT
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T11:24:00.000Z",
+  "title": "Design System: StudyHub",
+  "extensions": {
+    "colorMeta": {
+      "survey-paper": {
+        "role": "neutral",
+        "displayName": "Survey Paper",
+        "canonical": "#F7F5EB",
+        "tonalRamp": ["#292821", "#48463C", "#696657", "#8A8776", "#AAA795", "#C8C5B5", "#E1DECF", "#F7F5EB"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#FFFEFA",
+        "tonalRamp": ["#292826", "#484744", "#696761", "#8A8880", "#AAA89F", "#C8C6BD", "#E4E2D9", "#FFFEFA"]
+      },
+      "deep-blue-ink": {
+        "role": "primary",
+        "displayName": "Deep Blue Ink",
+        "canonical": "#193B5A",
+        "tonalRamp": ["#07131D", "#0A1F31", "#10304A", "#193B5A", "#315C7A", "#66849B", "#A9BCC8", "#E9EEF0"]
+      },
+      "coral-route": {
+        "role": "primary",
+        "displayName": "Coral Route",
+        "canonical": "#DF573C",
+        "tonalRamp": ["#31140F", "#541F15", "#852D1F", "#B53F2B", "#DF573C", "#E98A77", "#F2BBAF", "#F8EBE6"]
+      },
+      "restrained-gold": {
+        "role": "secondary",
+        "displayName": "Restrained Gold",
+        "canonical": "#E9BB35",
+        "tonalRamp": ["#302507", "#5A450D", "#8D6C18", "#BD9225", "#E9BB35", "#EFD078", "#F5E0A9", "#FBF3DB"]
+      },
+      "body-ink": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "#172D42",
+        "tonalRamp": ["#080F16", "#0D1B28", "#172D42", "#34516B", "#60768A", "#91A1AF", "#C0CAD1", "#E9EEF0"]
+      },
+      "secondary-ink": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#536372",
+        "tonalRamp": ["#111519", "#222A30", "#37434C", "#536372", "#788692", "#A1ABB3", "#C9CFD3", "#EEF0F1"]
+      },
+      "rule-line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "canonical": "#D9D8CD",
+        "tonalRamp": ["#24231F", "#44423A", "#68665B", "#8C8A7E", "#AEADA2", "#C7C6BC", "#D9D8CD", "#F1F0E9"]
+      },
+      "pale-blue": {
+        "role": "secondary",
+        "displayName": "Pale Blue",
+        "canonical": "#E9EEF0",
+        "tonalRamp": ["#172129", "#273844", "#3A5364", "#587185", "#8298A6", "#AEBBC4", "#D0D9DE", "#E9EEF0"]
+      },
+      "pale-coral": {
+        "role": "secondary",
+        "displayName": "Pale Coral",
+        "canonical": "#F8EBE6",
+        "tonalRamp": ["#2B1713", "#4C2921", "#784235", "#A96351", "#CB8E7F", "#E0B7AC", "#EFD5CE", "#F8EBE6"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Responsive home and page headlines."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Topic, question, panel, and lesson titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lesson prose and longer explanations."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, compact metadata, and controls."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Editable code, examples, and output."
+      },
+      "heading-fluid-max": {
+        "displayName": "Fluid Heading Maximum",
+        "purpose": "Upper size of the responsive detail heading."
+      },
+      "playground-fluid-max": {
+        "displayName": "Playground Heading Maximum",
+        "purpose": "Upper size of the responsive Playground heading."
+      },
+      "mobile-display-fluid-max": {
+        "displayName": "Mobile Display Maximum",
+        "purpose": "Upper size of the mobile home and page headline."
+      }
+    },
+    "shadows": [
+      {
+        "name": "route-sheet",
+        "value": "0 10px 24px rgb(23 45 66 / 6%)",
+        "purpose": "Subtle lift on the home route sheet."
+      },
+      {
+        "name": "code-workspace",
+        "value": "0 12px 26px rgb(23 45 66 / 9%)",
+        "purpose": "Separate the code editor workspace from the paper ground."
+      }
+    ],
+    "motion": [
+      {
+        "name": "route-draw",
+        "value": "720ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "One-time drawing of the home route line; disabled for reduced motion."
+      },
+      {
+        "name": "control-transition",
+        "value": "140ms ease",
+        "purpose": "Button, navigation, and index-row state changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "small",
+        "value": "480px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "tablet",
+        "value": "860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Deep-blue action for the main task on a surface.",
+      "html": "<a class=\"ds-button-primary\" href=\"#\">Browse Topics</a>",
+      "css": ".ds-button-primary{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:11px 17px;border:1px solid #193B5A;border-radius:7px;background:#193B5A;color:#FFFEFA;font:600 14px/1.2 Geist,ui-sans-serif,sans-serif;text-decoration:none;transition:background-color 140ms ease,border-color 140ms ease,transform 140ms ease}.ds-button-primary:hover{transform:translateY(-1px);border-color:#102b44;background:#102b44}.ds-button-primary:focus-visible{outline:3px solid #DF573C;outline-offset:3px}.ds-button-primary:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined alternative action with the same size and control language.",
+      "html": "<a class=\"ds-button-secondary\" href=\"#\">Interview Q&amp;A</a>",
+      "css": ".ds-button-secondary{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:11px 17px;border:1px solid #9faab0;border-radius:7px;background:#FFFEFA;color:#193B5A;font:600 14px/1.2 Geist,ui-sans-serif,sans-serif;text-decoration:none;transition:background-color 140ms ease,border-color 140ms ease,transform 140ms ease}.ds-button-secondary:hover{transform:translateY(-1px);border-color:#193B5A;background:#E9EEF0}.ds-button-secondary:focus-visible{outline:3px solid #DF573C;outline-offset:3px}.ds-button-secondary:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "panel",
+      "description": "Persistent, explicit links to the three study activities.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Main navigation\"><a href=\"#\">Topics</a><a href=\"#\">Interview Q&amp;A</a><a href=\"#\">Playground</a></nav>",
+      "css": ".ds-navigation{display:flex;align-items:center;gap:24px}.ds-navigation a{display:inline-flex;min-height:48px;align-items:center;border-bottom:2px solid transparent;color:#425466;font:600 14px/1.4 Geist,ui-sans-serif,sans-serif;text-decoration:none}.ds-navigation a:hover,.ds-navigation a[aria-current=page]{border-bottom-color:#DF573C;color:#172D42}.ds-navigation a:focus-visible{outline:3px solid #DF573C;outline-offset:3px}"
+    },
+    {
+      "name": "Route Sheet",
+      "kind": "custom",
+      "refersTo": "route-sheet",
+      "description": "Home route presentation with open stops and a coral connecting line.",
+      "html": "<section class=\"ds-route-sheet\"><h2>A study route</h2><ol><li>Browse a topic</li><li>Study a lesson</li><li>Try the code</li></ol></section>",
+      "css": ".ds-route-sheet{padding:28px 30px;border:1px solid #D9D8CD;border-radius:12px;background:#FFFEFA;color:#172D42;box-shadow:0 10px 24px rgb(23 45 66 / 6%);font:600 14px/1.5 Geist,ui-sans-serif,sans-serif}.ds-route-sheet h2{margin:0 0 16px;font-size:15px}.ds-route-sheet ol{display:grid;gap:14px;margin:0;padding:0 0 0 22px;border-left:2px solid #DF573C;list-style:none}.ds-route-sheet li{position:relative;padding-left:14px}.ds-route-sheet li:before{position:absolute;left:-30px;top:3px;width:12px;height:12px;border:3px solid #DF573C;border-radius:50%;background:#FFFEFA;content:''}"
+    },
+    {
+      "name": "Index Row",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Printed-list link with a subject title and quiet supporting label.",
+      "html": "<a class=\"ds-index-row\" href=\"#\"><strong>Code Playground</strong><span>Run JavaScript in the browser</span></a>",
+      "css": ".ds-index-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #D9D8CD;color:#536372;font:400 14px/1.5 Geist,ui-sans-serif,sans-serif;text-decoration:none}.ds-index-row strong{color:#172D42;font-weight:600}.ds-index-row:hover strong{color:#DF573C}.ds-index-row:focus-visible{outline:3px solid #DF573C;outline-offset:3px}"
+    },
+    {
+      "name": "Filter Button",
+      "kind": "chip",
+      "refersTo": "filter-button",
+      "description": "Category and lesson-type selection control.",
+      "html": "<button class=\"ds-filter-button\" type=\"button\" aria-pressed=\"true\">All (12)</button>",
+      "css": ".ds-filter-button{min-height:38px;padding:8px 13px;border:1px solid #D9D8CD;border-radius:5px;background:#FFFEFA;color:#536372;font:600 13px/1.4 Geist,ui-sans-serif,sans-serif;cursor:pointer;transition:color 140ms ease,border-color 140ms ease,background-color 140ms ease}.ds-filter-button:hover,.ds-filter-button[aria-pressed=true]{border-color:#193B5A;background:#193B5A;color:#FFFEFA}.ds-filter-button:focus-visible{outline:3px solid #DF573C;outline-offset:3px}.ds-filter-button:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Question Disclosure",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Expandable question row with a clearly indicated state.",
+      "html": "<button class=\"ds-question-row\" type=\"button\" aria-expanded=\"false\"><span>What is a closure?</span><svg aria-hidden=\"true\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M8 3v10\"/></svg></button>",
+      "css": ".ds-question-row{display:flex;width:100%;min-height:64px;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;border:1px solid #D9D8CD;border-radius:10px;background:#FFFEFA;color:#172D42;text-align:left;font:600 15px/1.45 Geist,ui-sans-serif,sans-serif;cursor:pointer}.ds-question-row svg{width:28px;height:28px;flex:none;padding:6px;border:1px solid #d5a094;border-radius:50%;color:#DF573C}.ds-question-row path{fill:none;stroke:currentColor;stroke-linecap:round;stroke-width:1.5}.ds-question-row[aria-expanded=true] svg path+path{display:none}.ds-question-row:hover{background:#fbfaf5}.ds-question-row:focus-visible{outline:3px solid #DF573C;outline-offset:3px}"
+    },
+    {
+      "name": "Code Workspace",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Dark editor and output panels inside a deep-blue toolbar and status frame.",
+      "html": "<section class=\"ds-code-workspace\"><header>Example · JavaScript</header><pre><code>console.log('Hello');</code></pre></section>",
+      "css": ".ds-code-workspace{overflow:hidden;border:1px solid #31495e;border-radius:10px;background:#14283b;color:#f4f3ec;box-shadow:0 12px 26px rgb(23 45 66 / 9%);font-family:'Geist Mono',ui-monospace,monospace}.ds-code-workspace header{padding:12px 14px;border-bottom:1px solid #354c5f;background:#193B5A;color:#fff;font:600 13px/1.4 Geist,ui-sans-serif,sans-serif}.ds-code-workspace pre{overflow:auto;margin:0;padding:18px;background:#102235;font-size:13px;line-height:1.65}.ds-code-workspace:focus-within{outline:2px solid #E9BB35;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Course Atlas",
+    "overview": "StudyHub reads like a printed route through a body of study: paper-colored ground, deep blue labels, coral wayfinding, and open stops. The path connects topics to lessons, code practice, and interview preparation without suggesting that a learner has completed or unlocked anything.\n\nThe interface keeps its information plain and useful. Shared navigation stays visible, topic names remain explicit, and the same route language carries from the home view into topic indexes and lesson sequences. The code editor keeps its own dark working surface so code and output remain distinct from the paper-colored study UI.",
+    "keyCharacteristics": [
+      "Survey-paper ground and deep-blue text establish the reading surface.",
+      "Coral marks routes and interaction states; gold is a restrained supporting accent.",
+      "Open route stops show sequence without progress or completion status.",
+      "Clear sans-serif labels keep navigation and lessons easy to scan."
+    ],
+    "rules": [
+      {
+        "name": "The Open Stop Rule",
+        "body": "Coral circles and connecting lines mean “route,” never “completed.” Do not fill stops or add progress states.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use the survey-paper ground (#F7F5EB), surface (#FFFEFA), and body ink (#172D42) for study and reading surfaces.",
+      "Do use coral (#DF573C) for route marks, active navigation, and visible keyboard focus.",
+      "Do keep route stops open and explicit; use the route to communicate sequence, not learner progress.",
+      "Do preserve explicit navigation labels and keep Topics, Interview Q&A, and Playground reachable.",
+      "Do reserve Geist Mono for code and technical output."
+    ],
+    "donts": [
+      "Don't imply that topics are completed, unlocked, or tracked; the app has no such progress state.",
+      "Don't replace topic, lesson, or question names with coded or icon-only labels.",
+      "Don't use decorative emoji as interface icons.",
+      "Don't introduce gradients, glows, or additional shadow treatments outside the established surfaces."
+    ]
+  }
+}
