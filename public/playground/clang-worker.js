@@ -1,4 +1,4 @@
-importScripts('/playground/clang/clang-wasm.global.js');
+importScripts('clang/clang-wasm.global.js');
 
 self.addEventListener('message', async (event) => {
   const { language, code } = event.data;
@@ -12,7 +12,7 @@ self.addEventListener('message', async (event) => {
 
   try {
     compiler = await self.clangWasm.createCompiler(language, {
-      baseUrl: new URL('/playground/clang/', self.location.origin),
+      baseUrl: new URL('clang/', self.location.href),
       onProgress: (progress) => self.postMessage({ type: 'progress', progress }),
     });
 

@@ -1,24 +1,5 @@
-'use client';
-
-import { useEffect, useState } from 'react';
 import Link from 'next/link';
-
-interface Subtopic {
-  id: string;
-  title: string;
-  difficulty: string;
-  estimatedTime: number | null;
-  order: number;
-}
-
-interface Topic {
-  id: string;
-  title: string;
-  description: string;
-  icon: string | null;
-  color: string;
-  subtopics: Subtopic[];
-}
+import { prisma } from '@/lib/prisma';
 
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
@@ -27,54 +8,22 @@ const difficultyClasses: Record<string, string> = {
   EXPERT: 'difficulty-expert',
 };
 
-export default function TopicsPage() {
-  const [topics, setTopics] = useState<Topic[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    async function fetchTopics() {
-      try {
-        const response = await fetch('/api/topics');
-        if (!response.ok) throw new Error('Failed to fetch topics');
-        const data = await response.json();
-        setTopics(data);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'An error occurred');
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    fetchTopics();
-  }, []);
-
-  if (loading) {
-    return (
-      <div className="atlas-page">
-        <div className="loading-state" role="status" aria-live="polite">
-          <span className="loading-mark" aria-hidden="true" />
-          <span>Loading topics…</span>
-        </div>
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="atlas-page">
-        <div className="page-container narrow-container">
-          <div className="empty-state error-state" role="alert">
-            <h1>Topics couldn’t load</h1>
-            <p>{error}</p>
-            <Link href="/" className="atlas-button atlas-button-secondary">
-              Back to Home
-            </Link>
-          </div>
-        </div>
-      </div>
-    );
-  }
+export default async function TopicsPage() {
+  const topics = await prisma.topic.findMany({
+    orderBy: { order: 'asc' },
+    include: {
+      subtopics: {
+        select: {
+          id: true,
+          title: true,
+          difficulty: true,
+          estimatedTime: true,
+          order: true,
+        },
+        orderBy: { order: 'asc' },
+      },
+    },
+  });
 
   return (
     <div className="atlas-page">

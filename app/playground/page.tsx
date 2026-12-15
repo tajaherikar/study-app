@@ -309,6 +309,8 @@ int main() {
   ],
 };
 
+const PLAYGROUND_ASSETS = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/playground`;
+
 let javaRuntimeScriptLoad: Promise<void> | null = null;
 
 function loadJavaWasmRuntime(): Promise<void> {
@@ -317,7 +319,7 @@ function loadJavaWasmRuntime(): Promise<void> {
 
   javaRuntimeScriptLoad = new Promise((resolve, reject) => {
     const script = document.createElement('script');
-    script.src = '/playground/java-wasm/java-wasm.iife.js';
+    script.src = `${PLAYGROUND_ASSETS}/java-wasm/java-wasm.iife.js`;
     script.onload = () => resolve();
     script.onerror = () => {
       javaRuntimeScriptLoad = null;
@@ -371,7 +373,7 @@ export default function PlaygroundPage() {
     try {
       if (language === 'javascript') {
         await new Promise<void>((resolve, reject) => {
-          const worker = new Worker('/playground/javascript-worker.js', {
+          const worker = new Worker(`${PLAYGROUND_ASSETS}/javascript-worker.js`, {
             name: 'studyhub-javascript-playground',
           });
           workerRef.current = worker;
@@ -421,7 +423,7 @@ export default function PlaygroundPage() {
 
           const pendingRuntime = window.JavaWasm.createRuntime({
             baseUrl: new URL(
-              '/playground/java-wasm/',
+              `${PLAYGROUND_ASSETS}/java-wasm/`,
               window.location.href
             ).href,
             persistFiles: false,
@@ -479,7 +481,7 @@ export default function PlaygroundPage() {
         }
       } else {
         await new Promise<void>((resolve, reject) => {
-          const worker = new Worker('/playground/clang-worker.js', {
+          const worker = new Worker(`${PLAYGROUND_ASSETS}/clang-worker.js`, {
             name: `${language}-playground`,
           });
           workerRef.current = worker;
@@ -737,11 +739,11 @@ export default function PlaygroundPage() {
           Java, C, and C++ compiler files load from this app when selected.
           First setup may take a little longer; your code runs in this browser.
           {' '}
-          <a href="/playground/java-wasm/THIRD-PARTY-NOTICES.md">
+          <a href={`${PLAYGROUND_ASSETS}/java-wasm/THIRD-PARTY-NOTICES.md`}>
             Java runtime notices
           </a>
           {' · '}
-          <a href="/playground/clang/THIRD-PARTY-NOTICES.md">
+          <a href={`${PLAYGROUND_ASSETS}/clang/THIRD-PARTY-NOTICES.md`}>
             C/C++ runtime notices
           </a>
         </p>

@@ -9,6 +9,13 @@ const difficultyClasses: Record<string, string> = {
   EXPERT: 'difficulty-expert',
 };
 
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const topics = await prisma.topic.findMany({ select: { id: true } });
+  return topics.map((topic) => ({ topicId: topic.id }));
+}
+
 export default async function TopicDetailPage({
   params,
 }: {

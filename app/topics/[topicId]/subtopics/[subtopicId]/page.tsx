@@ -3,6 +3,18 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import SubtopicContent from './SubtopicContent';
 
+export const dynamicParams = false;
+
+export async function generateStaticParams() {
+  const subtopics = await prisma.subtopic.findMany({
+    select: { id: true, topicId: true },
+  });
+  return subtopics.map((subtopic) => ({
+    topicId: subtopic.topicId,
+    subtopicId: subtopic.id,
+  }));
+}
+
 export default async function SubtopicPage({
   params,
 }: {

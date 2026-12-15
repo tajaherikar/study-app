@@ -14,7 +14,9 @@
     "db:push": "prisma db push",
     "db:seed": "ts-node prisma/seed.ts",
     "db:seed:languages": "ts-node prisma/seed-languages.ts",
-    "db:studio": "prisma studio"
+    "db:studio": "prisma studio",
+    "content:export": "node scripts/content-snapshot.mjs export",
+    "content:import": "node scripts/content-snapshot.mjs import"
   },
   "dependencies": {
     "@live-codes/clang-wasm": "0.3.0",
@@ -33,6 +35,7 @@
     "@types/pg": "^8.20.0",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "dotenv": "^17.4.2",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
     "prisma": "^7.8.0",
