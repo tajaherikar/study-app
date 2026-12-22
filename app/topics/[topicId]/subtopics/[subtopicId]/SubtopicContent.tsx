@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
 
@@ -67,6 +67,15 @@ export default function SubtopicContent({
 }: Props) {
   const [activeTab, setActiveTab] = useState('all');
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [copyFailed, setCopyFailed] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(
+    () => () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    },
+    []
+  );
 
   const typeSet = [...new Set(subtopic.contentBlocks.map((block) => block.type))];
   const displayed =
@@ -74,14 +83,27 @@ export default function SubtopicContent({
       ? subtopic.contentBlocks
       : subtopic.contentBlocks.filter((block) => block.type === activeTab);
 
-  function copyCode(id: string, code: string) {
-    navigator.clipboard.writeText(code);
+  async function copyCode(id: string, code: string) {
+    let ok = true;
+    try {
+      await navigator.clipboard.writeText(code);
+    } catch {
+      ok = false;
+    }
+    setCopyFailed(!ok);
     setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
+    if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = window.setTimeout(() => {
+      setCopiedId(null);
+      setCopyFailed(false);
+    }, 2000);
   }
 
   return (
     <>
+      <div className="sr-only" role="status" aria-live="polite">
+        {copiedId ? (copyFailed ? 'Could not copy code' : 'Code copied') : ''}
+      </div>
       <header className="surface-panel lesson-head">
         <h1>{subtopic.title}</h1>
         {subtopic.description && <p>{subtopic.description}</p>}
@@ -185,7 +207,11 @@ export default function SubtopicContent({
                             onClick={() => copyCode(example.id, example.code)}
                             className="example-copy"
                           >
-                            {copiedId === example.id ? 'Copied' : 'Copy code'}
+                            {copiedId === example.id
+                              ? copyFailed
+                                ? 'Copy failed'
+                                : 'Copied'
+                              : 'Copy code'}
                           </button>
                         </header>
                         <pre className="code-block">
