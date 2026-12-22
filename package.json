@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "postinstall": "prisma generate",
     "predev": "npm run prepare:playground-runtimes",
     "prebuild": "npm run prepare:playground-runtimes",
     "dev": "next dev",

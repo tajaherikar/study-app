@@ -3,7 +3,16 @@ import { PrismaPg } from '@prisma/adapter-pg';
 import { Pool } from 'pg';
 import * as dotenv from 'dotenv';
 
+dotenv.config({ path: '.env' });
 dotenv.config({ path: '.env.local' });
+
+if (process.env.ALLOW_DESTRUCTIVE_SEED !== '1') {
+  console.error(
+    'Refusing to run: this seed DELETES ALL DATA (including users) and its content differs from prisma/content-snapshot.json.\n' +
+      'Set ALLOW_DESTRUCTIVE_SEED=1 to proceed on a disposable database.'
+  );
+  process.exit(1);
+}
 
 const pool = new Pool({ connectionString: process.env.DATABASE_URL! });
 const adapter = new PrismaPg(pool);
@@ -38,7 +47,7 @@ async function main() {
   });
 
   // Subtopic 1: var, let, const + block/function scope
-  const varLetConst = await prisma.subtopic.create({
+  await prisma.subtopic.create({
     data: {
       title: 'var, let, const + block/function scope',
       description: 'Understanding variable declaration keywords and their scope behavior',
@@ -246,7 +255,7 @@ person = { name: "Jane" }; // Error - can't reassign the person`,
   });
 
   // Subtopic 2: Hoisting & Temporal Dead Zone
-  const hoisting = await prisma.subtopic.create({
+  await prisma.subtopic.create({
     data: {
       title: 'Hoisting & Temporal Dead Zone',
       description: 'Understanding how JavaScript moves declarations to the top and the TDZ concept',
@@ -455,7 +464,7 @@ var greet = function() { return "Hi"; };
   });
 
   // Subtopic 3: Closures & Lexical Environment
-  const closures = await prisma.subtopic.create({
+  await prisma.subtopic.create({
     data: {
       title: 'Closures & Lexical Environment',
       description: 'Understanding how functions remember their creation environment',
