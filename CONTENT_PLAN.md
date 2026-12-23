@@ -50,7 +50,7 @@ Known simplifications to revisit in later batches:
 | C3a | Level 3, part 1: exceptions (2 lessons), generics | Verified (3 new lessons, see below) |
 | C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Verified (4 new lessons, see below) |
 | C4a | Level 3b, part 1: lambdas, functional interfaces, streams, collectors, Gatherers, `Optional` | Verified (4 new lessons, see below) |
-| C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Not started |
+| C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Verified (4 new lessons, see below) |
 | C5 | Level 4: concurrency, JVM internals, reflection and annotations, patterns, JPMS | Not started |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
 
@@ -146,6 +146,18 @@ Existing lessons touched: generics (final "Next" link). Difficulty: lessons 27-3
 
 Total now 34 lessons. The verifier caught: duplicate block titles, `distinct()` order, a collect-into-println inference error (turned into a documented gotcha).
 Difficulty: lessons 31-34 INTERMEDIATE.
+
+### Batch C4b detail (Level 3b, part 2)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 35 | Files and IO with NIO.2 | Verified | `Path`/`Files`, charsets (UTF-8 vs ISO-8859-1 bytes), append, buffered IO, directory list/walk and cleanup, copy/move and specific exceptions, byte streams, `Properties`. All samples use temp files. |
+| 36 | Dates and Times with java.time | Verified | Type chooser, immutability, month-end clamping, `Period` vs `Duration`, zones, DST gap/overlap, formatter patterns, `Clock.fixed`, legacy `Date` bridge. |
+| 37 | Regular Expressions | Verified | `matches`/`find`, numbered and named groups, greedy vs lazy, `replaceAll` with `$n` and with a function, flags, `results()`, `split(".")` trap, catastrophic backtracking. |
+| 38 | Wrapper Classes and Autoboxing | Verified | Integer cache, `equals` type check, unboxing NPE incl. ternary, parsing and radix, NaN/-0.0, overflow and `xxxExact`, boxing cost. |
+
+Total now 38 lessons. The verifier caught: directory listing sort order, a wrong overflow constant, missing `throws` flags, duplicate block titles. Level 3b is complete.
+Difficulty: lessons 35-38 INTERMEDIATE.
 
 ## Phase D: Interview Prep Track: Not started
 

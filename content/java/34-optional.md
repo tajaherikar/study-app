@@ -683,7 +683,7 @@ It throws `NoSuchElementException` ("No value present"). Prefer `orElseThrow()` 
 * `orElse` always evaluates its argument; `orElseGet` is lazy.
 * `OptionalInt`, `OptionalLong` and `OptionalDouble` serve primitive streams.
 
-Next level up: input and output with files and NIO.2, then dates and times, regular expressions and the wrapper classes.
+Next: [Files and IO with NIO.2](lesson:files-io-and-nio2), then dates and times, regular expressions and the wrapper classes.
 
 ## References
 
