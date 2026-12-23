@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
 
@@ -51,6 +51,18 @@ export default function InterviewQuestions({
   const [frequency, setFrequency] = useState('');
   const [kind, setKind] = useState('');
   const categories = [...new Set(questions.map((question) => question.category))];
+
+  // A link such as /interview/#q-<id> (from search) opens and scrolls to that question.
+  useEffect(() => {
+    const match = window.location.hash.match(/^#q-(.+)$/);
+    if (!match || !questions.some((q) => q.id === match[1])) return;
+    const id = match[1];
+    const timer = window.setTimeout(() => {
+      setExpandedId(id);
+      window.setTimeout(() => document.getElementById(`q-${id}`)?.scrollIntoView({ block: 'start' }), 50);
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [questions]);
 
   const filteredQuestions = questions.filter(
     (question) =>
@@ -146,7 +158,7 @@ export default function InterviewQuestions({
               const isExpanded = expandedId === question.id;
               const answerId = `answer-${question.id}`;
               return (
-                <article key={question.id} className="surface-panel question-card">
+                <article key={question.id} id={`q-${question.id}`} className="surface-panel question-card">
                   <button
                     type="button"
                     onClick={() =>

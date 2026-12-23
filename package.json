@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "postinstall": "prisma generate",
-    "predev": "npm run prepare:playground-runtimes",
-    "prebuild": "npm run prepare:playground-runtimes",
+    "predev": "npm run prepare:playground-runtimes && npm run search:index",
+    "prebuild": "npm run prepare:playground-runtimes && npm run search:index",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -18,6 +18,7 @@
     "db:studio": "prisma studio",
     "content:export": "node scripts/content-snapshot.mjs export",
     "content:import": "node scripts/content-snapshot.mjs import",
+    "search:index": "node scripts/build-search-index.mjs",
     "java:verify": "node scripts/java-content.mjs verify",
     "java:seed": "node scripts/java-content.mjs seed",
     "interview:check": "node scripts/interview-content.mjs check",

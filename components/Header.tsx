@@ -13,6 +13,7 @@ export default function Header() {
     { href: '/topics', label: 'Topics' },
     { href: '/interview', label: 'Interview Q&A' },
     { href: '/playground', label: 'Playground' },
+    { href: '/search', label: 'Search' },
   ];
 
   function isCurrent(href: string) {
