@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNotes, type Highlight } from '@/lib/notes';
 
 const NAME = 'studyhub-highlight';
+const STYLE_ID = 'studyhub-highlight-style';
 
 interface HighlightRegistry {
   set(name: string, highlight: unknown): void;
@@ -71,6 +72,13 @@ export function LessonHighlighter({ subtopicId, topicId, title, renderKey }: Pro
   useEffect(() => {
     const reg = registry();
     if (!reg) return;
+    // The ::highlight() rule lives here, not in globals.css: the CSS toolchain cannot parse that pseudo-element yet.
+    if (!document.getElementById(STYLE_ID)) {
+      const style = document.createElement('style');
+      style.id = STYLE_ID;
+      style.textContent = `::highlight(${NAME}) { background-color: #f6df8a; color: #172d42; }`;
+      document.head.appendChild(style);
+    }
     const ranges: Range[] = [];
     for (const h of highlights ?? []) {
       const block = document.querySelector(`[data-block-id="${CSS.escape(h.blockId)}"]`);

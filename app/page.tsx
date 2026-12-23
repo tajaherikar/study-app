@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { ResumeCard } from '@/components/ProgressWidgets';
+import LanguagePicker, { type LanguageSummary } from '@/components/LanguagePicker';
+import { prisma } from '@/lib/prisma';
 
 const routeStops = [
   {
@@ -20,7 +22,41 @@ const routeStops = [
   },
 ];
 
-export default function Home() {
+const LEVEL_ORDER = ['BEGINNER', 'INTERMEDIATE', 'ADVANCED', 'EXPERT'];
+
+async function loadLanguages() {
+  const topics = await prisma.topic.findMany({
+    include: { subtopics: { select: { estimatedTime: true, difficulty: true } } },
+  });
+  const summary = (title: string): LanguageSummary | null => {
+    const t = topics.find((x) => x.title === title);
+    if (!t || t.subtopics.length === 0) return null;
+    const ranks = t.subtopics.map((s) => LEVEL_ORDER.indexOf(s.difficulty));
+    const low = LEVEL_ORDER[Math.min(...ranks)].toLowerCase();
+    const high = LEVEL_ORDER[Math.max(...ranks)].toLowerCase();
+    return {
+      topicId: t.id,
+      lessons: t.subtopics.length,
+      minutes: t.subtopics.reduce((n, s) => n + (s.estimatedTime ?? 0), 0),
+      levels: low === high ? `${low[0].toUpperCase()}${low.slice(1)} level` : `${low[0].toUpperCase()}${low.slice(1)} to ${high}`,
+      description: t.description,
+    };
+  };
+  // Questions of the Java interview bank (the four older sample questions are filed under the topic names).
+  const javaQuestions = await prisma.interviewQuestion.count({
+    where: { category: { notIn: topics.map((t) => t.title) } },
+  });
+  return {
+    java: summary('Java Fundamentals'),
+    javascript: summary('JavaScript Fundamentals'),
+    c: summary('C Fundamentals'),
+    cpp: summary('C++ Fundamentals'),
+    javaQuestions,
+  };
+}
+
+export default async function Home() {
+  const languages = await loadLanguages();
   return (
     <div className="atlas-page">
       <div className="page-container">
@@ -64,6 +100,8 @@ export default function Home() {
             </ol>
           </section>
         </section>
+
+        <LanguagePicker {...languages} />
 
         <section className="home-sections" aria-label="StudyHub activities">
           <div className="home-section">

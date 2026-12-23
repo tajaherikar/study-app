@@ -2063,11 +2063,6 @@ textarea:focus-visible {
 }
 
 /* Highlights and notes */
-::highlight(studyhub-highlight) {
-  background-color: #f6df8a;
-  color: #172d42;
-}
-
 .highlight-fab {
   position: fixed;
   z-index: 50;
@@ -2123,4 +2118,221 @@ textarea:focus-visible {
 
 .notes-text {
   white-space: pre-wrap;
+}
+
+/* Language picker (home) */
+.language-picker {
+  padding: 40px 0 44px;
+  border-top: 1px solid var(--line);
+}
+
+.language-head {
+  margin-bottom: 24px;
+}
+
+.language-head h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.language-head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.language-java {
+  --accent: #df573c;
+  --tint: #f8ebe6;
+  --on-accent: #ffffff;
+}
+
+.language-js {
+  --accent: #e9bb35;
+  --tint: #fbf3d6;
+  --on-accent: #172d42;
+}
+
+.language-c {
+  --accent: #193b5a;
+  --tint: #e9eef0;
+  --on-accent: #ffffff;
+}
+
+.language-cpp {
+  --accent: #1f7a6b;
+  --tint: #e3f1ee;
+  --on-accent: #ffffff;
+}
+
+.language-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  transition: border-color 160ms ease;
+}
+
+.language-mark {
+  margin: 0;
+  display: flex;
+  min-width: 112px;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 20px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.language-body {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  padding: 22px 24px;
+}
+
+.language-body p {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.language-body .language-facts {
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.language-feature {
+  margin-bottom: 16px;
+  border-color: var(--accent);
+}
+
+.language-feature .language-body {
+  background: var(--tint);
+}
+
+.language-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.language-starters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language-starters .language-card {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+}
+
+.language-starters .language-mark {
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 16px 22px;
+}
+
+.language-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.language-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.language-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.language-arrow {
+  transition: transform 160ms ease;
+}
+
+.language-starters .language-card:hover {
+  border-color: var(--accent);
+}
+
+.language-starters .language-body {
+  background: var(--tint);
+}
+
+.language-starters .language-card:hover .language-arrow {
+  transform: translateX(4px);
+}
+
+.language-starters .language-card:has(.language-link:focus-visible) {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
+}
+
+@media (max-width: 860px) {
+  .language-starters {
+    grid-template-columns: 1fr;
+  }
+
+  .language-starters .language-card {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .language-feature .language-mark,
+  .language-starters .language-mark {
+    width: 208px;
+    min-width: 0;
+    justify-content: flex-start;
+    padding: 20px;
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .language-feature,
+  .language-starters .language-card {
+    grid-template-columns: 1fr;
+  }
+
+  .language-feature .language-mark,
+  .language-starters .language-mark {
+    min-width: 0;
+    justify-content: flex-start;
+    padding: 14px 20px;
+  }
+
+  .language-actions .atlas-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-arrow {
+    transition: none;
+  }
 }
