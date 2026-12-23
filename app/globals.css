@@ -1928,3 +1928,115 @@ textarea:focus-visible {
   color: var(--ink);
   padding: 0 1px;
 }
+
+/* Roadmap */
+.roadmap-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+}
+
+.roadmap-summary > div:first-child {
+  min-width: 240px;
+  flex: 1;
+}
+
+.roadmap-summary .progress-track {
+  margin-top: 8px;
+}
+
+.roadmap-stages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.roadmap-stage summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.roadmap-stage summary::-webkit-details-marker {
+  display: none;
+}
+
+.stage-head {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+}
+
+.stage-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 2px solid var(--blue);
+  color: var(--blue);
+  font-weight: 700;
+  flex: none;
+}
+
+.stage-badge-done {
+  background: var(--blue);
+  color: #fff;
+}
+
+.stage-lessons {
+  list-style: none;
+  margin: 0;
+  padding: 0 12px 12px;
+}
+
+.stage-lesson {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.stage-lesson > span:nth-child(2) {
+  flex: 1;
+}
+
+.stage-lesson:hover {
+  background: var(--soft-blue);
+}
+
+.stage-lesson-next {
+  outline: 2px solid var(--coral);
+  outline-offset: -2px;
+}
+
+.stage-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  flex: none;
+}
+
+.stage-check-done {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}

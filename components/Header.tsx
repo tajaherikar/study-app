@@ -10,6 +10,7 @@ export default function Header() {
 
   const links = [
     { href: '/', label: 'Home' },
+    { href: '/roadmap', label: 'Roadmap' },
     { href: '/topics', label: 'Topics' },
     { href: '/interview', label: 'Interview Q&A' },
     { href: '/playground', label: 'Playground' },

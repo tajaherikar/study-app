@@ -305,7 +305,7 @@ The site is a static export with no accounts, so every feature stores its data i
 |---|---|---|
 | E1 | Progress tracking: "Mark as complete" on each lesson, check marks and progress bars on the topics pages, "Continue where you left off" and reset on the home page | Done (`lib/progress.ts`, `components/ProgressWidgets.tsx`) |
 | E2 | Search across lessons and interview questions: `scripts/build-search-index.mjs` writes a gitignored `public/search-index.json` (about 1.1 MB, 376 KB gzipped, loaded only on `/search`) before dev and build; client-side AND matching with title, heading and body weighting, highlighted snippets, links straight to a lesson or to an interview question (`/interview/#q-id`). Code blocks are not indexed | Done |
-| E3 | Learning roadmap page (the Java path by level, with progress) | Proposed |
+| E3 | Java roadmap page `/roadmap`: 11 stages over the 69 lessons (stage ranges are defined in `app/roadmap/page.tsx`), per-stage and overall progress, hours left, a "Next lesson" button and the first unfinished stage open; linked from the header and home page | Done |
 | E4 | Flashcards from the interview bank and lesson quizzes (spaced repetition kept in the browser) | Proposed |
 | E5 | Highlighting and notes on lessons | Proposed, lowest priority |
 

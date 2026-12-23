@@ -68,6 +68,10 @@ export default function Home() {
         <section className="home-sections" aria-label="StudyHub activities">
           <div className="home-section">
             <h2>Study a topic</h2>
+            <Link href="/roadmap" className="index-row">
+              <strong>Java Roadmap</strong>
+              <span>One path from zero to interview-ready, with your progress</span>
+            </Link>
             <Link href="/topics" className="index-row">
               <strong>Browse Topics</strong>
               <span>Lessons, examples, and analogies</span>
