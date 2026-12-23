@@ -55,7 +55,7 @@ Known simplifications to revisit in later batches:
 | C5b | Level 4, part 2: JVM architecture and memory, garbage collection, reflection and annotations, design patterns | Verified (4 new lessons, see below) |
 | C5c | Level 4, part 3: modules (JPMS), packaging and tooling, networking and HTTP client, performance and profiling | Verified |
 | C6a | Professional toolkit: unit testing (JUnit 5), mocking (Mockito, AssertJ), logging (SLF4J, Logback), build tools (Maven, Gradle) | Verified |
-| C6b | Data and frameworks: JDBC, JPA/Hibernate, Spring core and Spring Boot REST | Not started |
+| C6b | Data and frameworks: JDBC, JPA/Hibernate, Spring core and Spring Boot REST | Verified |
 | C6c | Microservices, and the capstone projects | Not started |
 
 ### Batch C0 detail (Level 0)
@@ -206,6 +206,17 @@ Total now 50 lessons. Lessons 47-50 are ADVANCED. Timing-sensitive samples print
 | 54 | Build Tools - Maven and Gradle | Verified | Real Maven 3.9.9 and Gradle 9.1.0 runs on JDK 25 (transcripts), dependency conflict model in Java |
 
 Total now 54 lessons. Samples that need libraries use the new `deps=` fence flag (jars are downloaded into the gitignored `.java-deps/`) and `junit` (run with the JUnit console launcher, timings and stack traces filtered out). Mockito needs 5.25+ for JDK 25 class files.
+
+### Batch C6b detail
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 55 | JDBC and Relational Databases | Verified | H2 in memory: queries, SQL injection demo, transactions, batches and generated keys, repository over a `DataSource` |
+| 56 | JPA and Hibernate | Verified | Hibernate 7.4 via the JPA 3.2 `PersistenceConfiguration`: lifecycle with SQL shown, persistence context, N+1 measured with statistics, JPQL, `LazyInitializationException` |
+| 57 | Spring Core and Dependency Injection | Verified | Spring 7 container: `@Bean`, stereotypes, scopes and lifecycle, `@Primary`/`@Qualifier`, profiles, `@Value`, events, AOP proxies |
+| 58 | Spring Boot and REST APIs | Verified | Boot 4.1: real server on a random port called with `HttpClient` (validation, `ProblemDetail`, Spring Data JPA), `@ConfigurationProperties`, MockMvc tests |
+
+Total now 58 lessons. New dependency bundles `h2`, `hibernate`, `spring`, `boot`, `boottest` (the larger ones are resolved by a real Maven run, Maven itself is downloaded into `.java-deps/`). Samples whose `deps=` include Spring or Boot are compiled with `-parameters`.
 
 ## Phase D: Interview Prep Track: Not started
 

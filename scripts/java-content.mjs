@@ -35,7 +35,7 @@ function junitSummary(out) {
   const lines = out.split(/\r?\n/);
   const first = lines.findIndex((l) => l.startsWith('╷'));
   // Output printed by the tests themselves comes before the tree.
-  const printed = first > 0 ? lines.slice(0, first) : [];
+  const printed = first > 0 ? lines.slice(0, first).filter((l) => !/^\d\d:\d\d:\d\d\.\d+ \[/.test(l)) : [];   // drop timestamped framework log lines
   return [...printed, ...lines.slice(Math.max(first, 0))]
     .filter((l, i) => i < printed.length || /^[╷├│└]/.test(l) || /^\[\s+\d+ tests (found|successful|failed)\s+\]/.test(l))
     .join('\n');
@@ -55,7 +55,7 @@ async function runFence(fence) {
     const runCp = ['out', ...jars].join(sep);
     const preview = fence.preview ? ['--enable-preview', '--release', '25'] : [];
     try {
-      await run(javac, ['-Xlint:all', '-encoding', 'UTF-8', ...preview, '-cp', compileCp, '-d', 'out', `${cls}.java`], {
+      await run(javac, ['-Xlint:all', '-encoding', 'UTF-8', ...(/boot|spring/.test(fence.deps ?? '') ? ['-parameters'] : []), ...preview, '-cp', compileCp, '-d', 'out', `${cls}.java`], {
         cwd: dir,
         timeout: 60000,
       });
