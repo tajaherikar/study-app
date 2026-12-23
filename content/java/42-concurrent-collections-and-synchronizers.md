@@ -776,7 +776,7 @@ It holds a number of permits: `acquire()` takes one (blocking if none are left) 
 * Prefer these utilities to `wait`/`notify`, bound your queues, release in `finally`, and plan shutdown.
 * Under the hood: CAS and fine-grained locks, copy-on-write arrays, and `AbstractQueuedSynchronizer` for most locks and synchronizers.
 
-Next level: the JVM itself (memory, class loading, garbage collection), reflection and annotations, design patterns, and modules.
+Next: [The JVM: Architecture, Class Loading and Memory](lesson:jvm-architecture-and-memory), then garbage collection, reflection and annotations, and design patterns.
 
 ## References
 

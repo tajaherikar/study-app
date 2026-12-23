@@ -52,7 +52,8 @@ Known simplifications to revisit in later batches:
 | C4a | Level 3b, part 1: lambdas, functional interfaces, streams, collectors, Gatherers, `Optional` | Verified (4 new lessons, see below) |
 | C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Verified (4 new lessons, see below) |
 | C5a | Level 4, part 1: concurrency (threads, synchronization and the memory model, executors and `CompletableFuture`, concurrent collections and synchronizers) | Verified (4 new lessons, see below) |
-| C5b | Level 4, part 2: JVM internals (memory, class loading, GC), reflection and annotations, design patterns, JPMS | Not started |
+| C5b | Level 4, part 2: JVM architecture and memory, garbage collection, reflection and annotations, design patterns | Verified (4 new lessons, see below) |
+| C5c | Level 4, part 3: modules (JPMS), plus remaining Level 4 topics (to be scoped) | Not started |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
 
 ### Batch C0 detail (Level 0)
@@ -170,6 +171,17 @@ Difficulty: lessons 35-38 INTERMEDIATE.
 | 42 | Concurrent Collections and Synchronizers | Verified | `ConcurrentHashMap` `merge`/`computeIfAbsent`, `CopyOnWriteArrayList`, `BlockingQueue` producer-consumer, latch, barrier, semaphore, read-write lock, skip list, synchronized wrapper rule, `MiniPool` challenge. |
 
 Total now 42 lessons. Timing-dependent samples print only facts that always hold (never raw timings or racy counts); the four lessons were verified three times in a row. The verifier caught two concept snippets that were not full programs. Lessons 39-42 are marked ADVANCED.
+
+### Batch C5b detail (Level 4, part 2)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 43 | The JVM - Architecture, Class Loading and Memory | Verified | Real `javap` bytecode, loader hierarchy (bootstrap/platform/app), lazy class init, static/instance init order, pass-by-value, StackOverflow and OOM (VM limit), `Class.forName`, shutdown hook. |
+| 44 | Garbage Collection | Verified | Reachability and cycles via `WeakReference`, soft refs, `WeakHashMap`, `ReferenceQueue`, try-with-resources vs `Cleaner`, LRU cache fix for leaks, real heap OOM with `-Xmx16m`, GC MXBeans, real `-Xlog:gc` line. |
+| 45 | Reflection and Annotations | Verified | Inspecting classes, invoke/get/set, `InvocationTargetException`, module encapsulation, records/enums/sealed via reflection, dynamic proxy, mini test runner, bean validator, repeatable and retention. |
+| 46 | Design Patterns in Java | Verified | Singleton (enum, holder), factory, builder, adapter, decorator, strategy, observer, template method, command, sealed-type visitor, constructor DI, JDK pattern table. |
+
+Total now 46 lessons. All four passed on the first verify run; GC lessons re-run twice for stability. JPMS was moved to C5c so the batch stays reviewable. Lessons 43-46 are ADVANCED.
 
 ## Phase D: Interview Prep Track: Not started
 
