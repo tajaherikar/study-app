@@ -14,10 +14,10 @@ Sources of truth: lessons in `content/java/*.md` (format in `content/java/README
 | Phase A (foundations) | Done |
 | Phase B (upgrade the 5 existing lessons) | Done |
 | Phase C batches | **15 of 15 done** (C0, C1, C2a-c, C3a-b, C4a-b, C5a-c, C6a-c) |
-| Lessons written | **63**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones) |
-| Java samples compiled and run | **795** (JDK 25.0.5; lessons 59-63 add 23 samples; lesson 62 is verified through a real Maven build instead) |
+| Lessons written | **69**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones, interview guide and five cheat sheets) |
+| Java samples compiled and run | **811** lesson samples (JDK 25.0.5; last full verify 795 samples in 63 lessons passed, lessons 64-69 add 16) plus 26 verified interview samples |
 | Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `65d86ce` plus uncommitted C6c |
-| Phase D (Interview Prep Track) | **In progress**: D1 to D3 done (87 questions: 20 verified coding problems, 6 verified low-level designs, 9 system-design questions) |
+| Phase D (Interview Prep Track) | **In progress**: D1 to D4 done (87 questions: 20 verified coding problems, 6 verified low-level designs, 9 system-design questions) |
 | Phase E (app features) | Not started, needs approval |
 
 Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
@@ -270,9 +270,19 @@ Phase C is complete: 63 lessons.
 * System Design Basics (9, no code): approach, CAP, scaling databases, caching, load balancing, URL shortener at scale, REST API design, horizontal scaling, payments (idempotency, outbox, saga), monitoring.
 * Bank now: 87 questions (27 beginner, 49 intermediate, 11 advanced; 55 very common).
 
+### Batch D4 (done): behavioural guidance and cheat sheets, as lessons in the Java topic
+
+| # | Lesson | Notes |
+|---|---|---|
+| 64 | Behavioural Interview Guide for Java Developers | STAR, story bank, worked answers, rubric view; no code |
+| 65 | Cheat Sheet: Collections and Complexity | Big-O/ordering/null/thread-safety tables; 2 verified samples |
+| 66 | Cheat Sheet: Streams and Functional Programming | Functional interfaces, operations, collectors; 2 verified samples |
+| 67 | Cheat Sheet: Concurrency | Decision guide, tools, memory-model rules, problems; verified tour of tools and a forced deadlock with lock ordering |
+| 68 | Cheat Sheet: Spring and JPA | Annotation tables, pitfalls; verified hand-written DI container (annotation tables are reference text) |
+| 69 | Cheat Sheet: JVM Flags and Diagnostic Tools | Flags, tools, symptom-to-tool table; verified samples run with `jvm=` flags (heap limit, Serial GC) |
+
 ### Remaining Phase D batches (proposed)
 
-* D4: behavioural guidance and cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
 * D5: more questions (OOP deep dives, Java 8 to 25 features, exceptions, testing) up to about 150 total, plus a review pass.
 
 Original plan notes:

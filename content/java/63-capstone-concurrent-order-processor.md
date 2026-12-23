@@ -698,7 +698,7 @@ Because virtual threads remove the limit on concurrent threads, but the resource
 * Test **invariants** (no overselling, conservation, completeness) under contention and repetition, never exact interleavings or timings; stress tests find bugs but only good design proves safety.
 * In a real system the state would be durable and steps idempotent, so that crashes and retries are harmless.
 
-This is the end of the Phase C curriculum. The next phase is the Interview Prep Track, which reuses the Interview corners of all lessons.
+This is the end of the Phase C curriculum. The Interview Prep Track follows: start with the [Behavioural Interview Guide](lesson:behavioural-interview-guide) and the cheat sheets.
 
 ## References
 
