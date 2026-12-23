@@ -133,6 +133,39 @@ function LessonMarkdown({ content }: { content: string }) {
   );
 }
 
+// Sections people come back to after reading: they start closed (opened by the matching filter or the contents list).
+const COLLAPSED_TYPES = new Set(['PRACTICE', 'QUIZ', 'INTERVIEW']);
+
+function Contents({
+  blocks,
+  activeId,
+  onJump,
+}: {
+  blocks: ContentBlock[];
+  activeId: string | null;
+  onJump: (id: string) => void;
+}) {
+  return (
+    <ol className="toc-list">
+      {blocks.map((b, i) => (
+        <li key={b.id}>
+          <a
+            href={`#block-${b.id}`}
+            className="toc-link"
+            aria-current={activeId === b.id ? 'location' : undefined}
+            onClick={() => onJump(b.id)}
+          >
+            <span className="toc-number" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <span>{b.title}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
   INTERMEDIATE: 'difficulty-intermediate',
@@ -150,6 +183,8 @@ export default function SubtopicContent({
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [copyFailed, setCopyFailed] = useState(false);
   const copyTimerRef = useRef<number | null>(null);
+  const [activeId, setActiveId] = useState<string | null>(null);
+  const [showTop, setShowTop] = useState(false);
 
   useEffect(
     () => () => {
@@ -163,6 +198,37 @@ export default function SubtopicContent({
     activeTab === 'all'
       ? subtopic.contentBlocks
       : subtopic.contentBlocks.filter((block) => block.type === activeTab);
+
+  // Highlight the section being read in the contents list.
+  const displayedKey = displayed.map((b) => b.id).join(',');
+  useEffect(() => {
+    const els = displayedKey
+      .split(',')
+      .map((id) => document.getElementById(`block-${id}`))
+      .filter((el): el is HTMLElement => el !== null);
+    if (els.length === 0) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const hit = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (hit) setActiveId(hit.target.id.replace('block-', ''));
+      },
+      { rootMargin: '-15% 0px -70% 0px' }
+    );
+    els.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, [displayedKey]);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 1400);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  function jumpTo(id: string) {
+    const el = document.getElementById(`block-${id}`);
+    if (el instanceof HTMLDetailsElement) el.open = true;
+    setActiveId(id);
+  }
 
   async function copyCode(id: string, code: string) {
     let ok = true;
@@ -181,7 +247,20 @@ export default function SubtopicContent({
   }
 
   return (
-    <>
+    <div className="lesson-layout">
+      {displayed.length > 1 && (
+        <aside className="lesson-toc" aria-label="On this page">
+          <details className="toc-mobile">
+            <summary>On this page ({displayed.length})</summary>
+            <Contents blocks={displayed} activeId={activeId} onJump={jumpTo} />
+          </details>
+          <nav className="toc-desktop" aria-label="On this page">
+            <h2>On this page</h2>
+            <Contents blocks={displayed} activeId={activeId} onJump={jumpTo} />
+          </nav>
+        </aside>
+      )}
+      <div className="lesson-main">
       <div className="sr-only" role="status" aria-live="polite">
         {copiedId ? (copyFailed ? 'Could not copy code' : 'Code copied') : ''}
       </div>
@@ -234,19 +313,20 @@ export default function SubtopicContent({
       <div>
         {displayed.map((block, index) => {
           const label = typeLabels[block.type] ?? block.type;
-          return (
-            <article key={block.id} className="surface-panel content-block">
-              <header className="content-block-head">
-                <span className="route-number" aria-hidden="true">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <div>
-                  <h2>{block.title}</h2>
-                  <p>{label}</p>
-                </div>
-              </header>
-
-              <div className="content-block-body">
+          const collapsible = COLLAPSED_TYPES.has(block.type);
+          const heading = (
+            <>
+              <span className="route-number" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div>
+                <h2>{block.title}</h2>
+                <p>{label}</p>
+              </div>
+            </>
+          );
+          const inner = (
+            <div className="content-block-body">
                 <div className="markdown-content" data-block-id={block.id}>
                   <LessonMarkdown content={block.content} />
                 </div>
@@ -293,7 +373,22 @@ export default function SubtopicContent({
                     ))}
                   </section>
                 )}
-              </div>
+            </div>
+          );
+          return collapsible ? (
+            <details
+              key={block.id}
+              id={`block-${block.id}`}
+              className="surface-panel content-block block-collapsible"
+              open={activeTab === block.type || undefined}
+            >
+              <summary className="content-block-head">{heading}</summary>
+              {inner}
+            </details>
+          ) : (
+            <article key={block.id} id={`block-${block.id}`} className="surface-panel content-block">
+              <header className="content-block-head">{heading}</header>
+              {inner}
             </article>
           );
         })}
@@ -371,6 +466,16 @@ export default function SubtopicContent({
           </Link>
         )}
       </nav>
-    </>
+      </div>
+      {showTop && (
+        <button
+          type="button"
+          className="back-to-top"
+          onClick={() => window.scrollTo({ top: 0 })}
+        >
+          Back to top
+        </button>
+      )}
+    </div>
   );
 }

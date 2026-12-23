@@ -2450,3 +2450,387 @@ textarea:focus-visible {
 .interview-filter .filter-actions + .filter-actions {
   margin-top: 16px;
 }
+
+/* Interview page: sidebar of categories, paged list, practice mode */
+.interview-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.interview-side {
+  position: sticky;
+  top: 88px;
+  display: grid;
+  gap: 12px;
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.interview-side-title {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.interview-cat-select {
+  display: none;
+}
+
+.interview-cats {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interview-cat {
+  display: flex;
+  width: 100%;
+  min-height: 36px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 12px;
+  border: 0;
+  border-left: 4px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.interview-cat:hover {
+  background: var(--tint);
+}
+
+.interview-cat[aria-pressed='true'] {
+  border-left-color: var(--accent);
+  background: var(--tint);
+  font-weight: 700;
+}
+
+.interview-cat:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.interview-refine {
+  display: grid;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.interview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.interview-toolbar p {
+  margin: 0;
+}
+
+.interview-practise {
+  min-height: 40px;
+  padding: 8px 14px;
+}
+
+.interview-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.interview-pager .atlas-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.interview-main .interview-stats {
+  margin-top: 32px;
+}
+
+.practice-card {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+
+.practice-card h2 {
+  margin: 0;
+}
+
+.practice-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.practice-exit {
+  border: 0;
+  background: none;
+  color: var(--blue);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.practice-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+}
+
+.practice-question {
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  line-height: 1.3;
+}
+
+.practice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.practice-answer {
+  padding: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+@media (max-width: 860px) {
+  .interview-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .interview-side {
+    position: static;
+    max-height: none;
+    padding: 12px;
+  }
+
+  .interview-side-title,
+  .interview-cats {
+    display: none;
+  }
+
+  .interview-cat-select {
+    display: block;
+  }
+
+  .interview-cat-select select,
+  .interview-refine select {
+    width: 100%;
+  }
+
+  .interview-refine {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .interview-refine {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .interview-toolbar {
+    flex-wrap: wrap;
+  }
+}
+
+/* Lesson page: contents list beside long lessons, closed practice sections */
+.lesson-container {
+  width: min(100% - 40px, 1240px);
+}
+
+.lesson-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 880px) 280px;
+  gap: 40px;
+  justify-content: start;
+  align-items: start;
+}
+
+.lesson-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.lesson-toc {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: 88px;
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
+}
+
+.toc-mobile {
+  display: none;
+}
+
+.toc-desktop h2 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.toc-list {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc-link {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+  padding: 6px 10px;
+  border-left: 3px solid var(--line);
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.toc-link:hover {
+  background: var(--soft-blue);
+}
+
+.toc-link[aria-current='location'] {
+  border-left-color: var(--coral);
+  background: var(--soft-coral);
+  font-weight: 700;
+}
+
+.toc-number {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.content-block {
+  scroll-margin-top: 88px;
+}
+
+.block-collapsible > summary {
+  display: flex;
+  cursor: pointer;
+  list-style: none;
+}
+
+.block-collapsible > summary::-webkit-details-marker {
+  display: none;
+}
+
+.block-collapsible > summary::after {
+  content: '+';
+  margin-left: auto;
+  align-self: center;
+  color: var(--coral);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.block-collapsible[open] > summary::after {
+  content: '\2212';
+}
+
+.block-collapsible:not([open]) > summary {
+  border-bottom: 0;
+}
+
+.block-collapsible > summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: -3px;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 20;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  background: var(--blue);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .lesson-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .lesson-main,
+  .lesson-toc {
+    grid-column: 1;
+  }
+
+  .lesson-main {
+    grid-row: 2;
+  }
+
+  .lesson-toc {
+    position: sticky;
+    top: 72px;
+    z-index: 5;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .toc-desktop {
+    display: none;
+  }
+
+  .toc-mobile {
+    display: block;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+  }
+
+  .toc-mobile summary {
+    padding: 12px 16px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .toc-mobile .toc-list {
+    max-height: 50vh;
+    overflow-y: auto;
+    padding: 0 8px 12px;
+  }
+}
