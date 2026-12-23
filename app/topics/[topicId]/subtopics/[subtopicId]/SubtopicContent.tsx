@@ -1,5 +1,6 @@
 'use client';
 
+import { CompleteButton } from '@/components/ProgressWidgets';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import ReactMarkdown, { type Components } from 'react-markdown';
@@ -295,6 +296,10 @@ export default function SubtopicContent({
             </article>
           );
         })}
+      </div>
+
+      <div className="lesson-complete">
+        <CompleteButton topicId={topicId} subtopicId={subtopic.id} title={subtopic.title} />
       </div>
 
       <nav className="lesson-nav" aria-label="Lesson navigation">

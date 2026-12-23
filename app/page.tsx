@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ResumeCard } from '@/components/ProgressWidgets';
 
 const routeStops = [
   {
@@ -23,6 +24,7 @@ export default function Home() {
   return (
     <div className="atlas-page">
       <div className="page-container">
+        <ResumeCard />
         <section className="home-hero" aria-labelledby="home-title">
           <div className="home-copy">
             <h1 id="home-title">

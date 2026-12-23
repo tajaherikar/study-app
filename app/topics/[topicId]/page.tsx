@@ -1,6 +1,7 @@
 import { prisma } from '@/lib/prisma';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { DoneMark, ProgressBar } from '@/components/ProgressWidgets';
 
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
@@ -65,6 +66,7 @@ export default async function TopicDetailPage({
                   content blocks
                 </span>
               </div>
+              <ProgressBar subtopicIds={topic.subtopics.map((s) => s.id)} />
             </div>
           </div>
         </header>
@@ -92,7 +94,10 @@ export default async function TopicDetailPage({
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <span>
-                  <span className="detail-subtopic-title">{subtopic.title}</span>
+                  <span className="detail-subtopic-title">
+                    <DoneMark subtopicId={subtopic.id} />
+                    {subtopic.title}
+                  </span>
                   {subtopic.description && (
                     <span className="detail-subtopic-description">
                       {subtopic.description}

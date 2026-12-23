@@ -297,4 +297,16 @@ Planned deliverables (each needs the user's go-ahead before starting):
 * Cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
 
 
-## Phase E: App features (progress, search, roadmap, flashcards, highlighting): Not started, needs approval
+## Phase E: App features: in progress
+
+The site is a static export with no accounts, so every feature stores its data in the browser (`localStorage`) and nothing leaves the device.
+
+| Batch | Feature | Status |
+|---|---|---|
+| E1 | Progress tracking: "Mark as complete" on each lesson, check marks and progress bars on the topics pages, "Continue where you left off" and reset on the home page | Done (`lib/progress.ts`, `components/ProgressWidgets.tsx`) |
+| E2 | Search across lessons and interview questions (build-time index, client-side matching) | Proposed |
+| E3 | Learning roadmap page (the Java path by level, with progress) | Proposed |
+| E4 | Flashcards from the interview bank and lesson quizzes (spaced repetition kept in the browser) | Proposed |
+| E5 | Highlighting and notes on lessons | Proposed, lowest priority |
+
+Notes for E1: progress is per browser and per device; storage keys are `studyhub:progress:v1`; blocked storage (private mode) degrades to "not saved". Not yet clicked through in a real browser by the author of the change: only server rendering, ESLint and `tsc` were checked.
