@@ -95,6 +95,8 @@ function extractExamples(lines, file) {
       stdin: info.attrs.stdin,
       args: info.attrs.args,
       jvm: info.attrs.jvm,
+      deps: info.attrs.deps,
+      junit: info.flags.has('junit'),
       noRun: info.flags.has('no-run'),
       preview: info.flags.has('preview'),
       allowFailure: info.flags.has('throws'),

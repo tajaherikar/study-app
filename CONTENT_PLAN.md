@@ -54,7 +54,9 @@ Known simplifications to revisit in later batches:
 | C5a | Level 4, part 1: concurrency (threads, synchronization and the memory model, executors and `CompletableFuture`, concurrent collections and synchronizers) | Verified (4 new lessons, see below) |
 | C5b | Level 4, part 2: JVM architecture and memory, garbage collection, reflection and annotations, design patterns | Verified (4 new lessons, see below) |
 | C5c | Level 4, part 3: modules (JPMS), packaging and tooling, networking and HTTP client, performance and profiling | Verified |
-| C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
+| C6a | Professional toolkit: unit testing (JUnit 5), mocking (Mockito, AssertJ), logging (SLF4J, Logback), build tools (Maven, Gradle) | Verified |
+| C6b | Data and frameworks: JDBC, JPA/Hibernate, Spring core and Spring Boot REST | Not started |
+| C6c | Microservices, and the capstone projects | Not started |
 
 ### Batch C0 detail (Level 0)
 
@@ -193,6 +195,17 @@ Total now 46 lessons. All four passed on the first verify run; GC lessons re-run
 | 50 | Performance, Profiling and Benchmarking | Verified | Operation counts instead of timings, allocation via `ThreadMXBean`, custom JFR event, JMH skeleton (not run) |
 
 Total now 50 lessons. Lessons 47-50 are ADVANCED. Timing-sensitive samples print only comparisons with wide margins.
+
+### Batch C6a detail
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 51 | Unit Testing with JUnit 5 | Verified | Real JUnit console runs: assertions, failure report, lifecycle, parameterized, `@Nested`/`@Disabled` |
+| 52 | Mocking and Test Design with Mockito and AssertJ | Verified | Hand-written doubles, `when`/`verify`, captors, `InOrder`, `MockitoExtension`, AssertJ |
+| 53 | Logging in Java | Verified | JUL and `System.Logger`, SLF4J (slf4j-simple), Logback with MDC, lazy messages |
+| 54 | Build Tools - Maven and Gradle | Verified | Real Maven 3.9.9 and Gradle 9.1.0 runs on JDK 25 (transcripts), dependency conflict model in Java |
+
+Total now 54 lessons. Samples that need libraries use the new `deps=` fence flag (jars are downloaded into the gitignored `.java-deps/`) and `junit` (run with the JUnit console launcher, timings and stack traces filtered out). Mockito needs 5.25+ for JDK 25 class files.
 
 ## Phase D: Interview Prep Track: Not started
 

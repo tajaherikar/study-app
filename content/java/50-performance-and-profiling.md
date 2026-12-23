@@ -637,7 +637,7 @@ Averages hide the slow tail: a few very slow requests barely move the mean, but 
 * **Micro-benchmarks need JMH** because of warm-up, JIT optimisations and noise; use percentiles, realistic data, and keep performance tests in CI.
 * Cache and parallelise deliberately, bound everything, and prefer readable code unless the profile says otherwise.
 
-Next level: testing, build tools, logging, and frameworks, in the following modules.
+Next: [Unit Testing with JUnit 5](lesson:unit-testing-with-junit-5), the first lesson of the professional toolkit.
 
 ## References
 

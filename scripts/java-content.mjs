@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { loadLessons } from './lib/java-lessons.mjs';
+import { resolveDeps } from './lib/java-deps.mjs';
 
 const run = promisify(execFile);
 const mode = process.argv[2];
@@ -29,6 +30,17 @@ function mainClassName(code) {
   return m ? m[1] : 'Main';
 }
 
+// Keep only the stable parts of the JUnit console report: the tree and the test counts (no timings, no stack traces).
+function junitSummary(out) {
+  const lines = out.split(/\r?\n/);
+  const first = lines.findIndex((l) => l.startsWith('╷'));
+  // Output printed by the tests themselves comes before the tree.
+  const printed = first > 0 ? lines.slice(0, first) : [];
+  return [...printed, ...lines.slice(Math.max(first, 0))]
+    .filter((l, i) => i < printed.length || /^[╷├│└]/.test(l) || /^\[\s+\d+ tests (found|successful|failed)\s+\]/.test(l))
+    .join('\n');
+}
+
 async function runFence(fence) {
   const dir = await mkdtemp(path.join(tmpdir(), 'java-lesson-'));
   try {
@@ -37,9 +49,13 @@ async function runFence(fence) {
     const runName = pkg ? `${pkg}.${cls}` : cls;
     await writeFile(path.join(dir, `${cls}.java`), fence.code);
     await mkdir(path.join(dir, 'out'));
+    const jars = fence.deps ? await resolveDeps(fence.deps) : [];
+    const sep = process.platform === 'win32' ? ';' : ':';
+    const compileCp = ['.', ...jars].join(sep);
+    const runCp = ['out', ...jars].join(sep);
     const preview = fence.preview ? ['--enable-preview', '--release', '25'] : [];
     try {
-      await run(javac, ['-Xlint:all', '-encoding', 'UTF-8', ...preview, '-d', 'out', `${cls}.java`], {
+      await run(javac, ['-Xlint:all', '-encoding', 'UTF-8', ...preview, '-cp', compileCp, '-d', 'out', `${cls}.java`], {
         cwd: dir,
         timeout: 60000,
       });
@@ -49,13 +65,13 @@ async function runFence(fence) {
     return await new Promise((resolve) => {
       const child = execFile(
         java,
-        [...(fence.preview ? ['--enable-preview'] : []), ...(fence.jvm ? fence.jvm.split(/\s+/) : []), '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8', '-cp', 'out', runName, ...(fence.args ? fence.args.split(/\s+/) : [])],
+        [...(fence.preview ? ['--enable-preview'] : []), ...(fence.jvm ? fence.jvm.split(/\s+/) : []), ...(fence.deps?.includes('mockito') ? ['-XX:+EnableDynamicAgentLoading'] : []), '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8', '-cp', runCp, ...(fence.junit ? ['org.junit.platform.console.ConsoleLauncher', '--disable-banner', '--disable-ansi-colors', '--details=tree', '--select-class', runName] : [runName]), ...(fence.args ? fence.args.split(/\s+/) : [])],
         { cwd: dir, timeout: 20000, maxBuffer: 1 << 20, encoding: 'utf8' },
         (err, stdout, stderr) => {
           if (err && !fence.allowFailure) {
-            resolve({ ok: false, message: `runtime failure (${err.code ?? err.signal}):\n${stderr}`, stdout });
+            resolve({ ok: false, message: `runtime failure (${err.code ?? err.signal}):\n${fence.junit ? stdout : stderr}`, stdout });
           } else {
-            resolve({ ok: true, stdout, stderr });
+            resolve({ ok: true, stdout: fence.junit ? junitSummary(stdout) : stdout, stderr });
           }
         }
       );

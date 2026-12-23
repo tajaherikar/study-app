@@ -42,7 +42,7 @@ Every ```` ```java ```` fence is compiled with JDK 25 and run by `java:verify`, 
 * Without `title`, the fence stays inline in the prose but is still compiled and run.
   An ```` ```output ```` fence right after it is compared with the real output.
 * Flags after `java`: `no-run` (snippet or intentional compile error), `throws` (the program is expected to exit with an exception;
-  stdout is still compared), `preview` (compile with `--enable-preview`), `stdin="a\nb"` (input fed to the program), `args="x y"` (command-line arguments), `jvm="-ea"` (JVM options).
+  stdout is still compared), `preview` (compile with `--enable-preview`), `stdin="a\nb"` (input fed to the program), `args="x y"` (command-line arguments), `jvm="-ea"` (JVM options), `deps="junit,mockito"` (third-party jars from `scripts/lib/java-deps.mjs`, downloaded into the gitignored `.java-deps/`), `junit` (run the public class with the JUnit console launcher; only the test tree and counts are compared).
 * Samples are one file. The public class decides the file name; use `Main` unless there is a reason not to,
   so that the same code also runs in the in-app Playground.
 * Compiler errors and stack traces shown in prose use a ```` ```text ```` fence containing the real tool output.
