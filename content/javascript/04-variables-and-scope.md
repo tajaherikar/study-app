@@ -468,7 +468,7 @@ Typical questions (more in [Interview Q&A](/interview)):
 * `const` stops reassignment, not mutation. `Object.freeze` is shallow.
 * `let` in a loop header gives every iteration its own variable, which fixes the old `var` closure trap.
 
-Next: Types, Values and Coercion, covering what the values you store actually are.
+Next: [Types, Values and Coercion](lesson:types-values-and-coercion), covering what the values you store actually are.
 
 ## References
 
