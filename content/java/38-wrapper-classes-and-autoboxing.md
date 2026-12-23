@@ -622,7 +622,7 @@ It throws `NumberFormatException` with the message `For input string: "12a"`.
 * Integer arithmetic **overflows silently**; use `long`, the `xxxExact` methods or `BigInteger`, and `BigDecimal` for money.
 * Boxing costs memory and time; prefer primitives, arrays and primitive streams in hot or large numeric code.
 
-That completes Level 3b. Next: concurrency and the JVM internals.
+That completes Level 3b. Next: [Threads and Concurrency Basics](lesson:threads-and-concurrency-basics), the start of Level 4.
 
 ## References
 

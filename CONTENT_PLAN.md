@@ -51,7 +51,8 @@ Known simplifications to revisit in later batches:
 | C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Verified (4 new lessons, see below) |
 | C4a | Level 3b, part 1: lambdas, functional interfaces, streams, collectors, Gatherers, `Optional` | Verified (4 new lessons, see below) |
 | C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Verified (4 new lessons, see below) |
-| C5 | Level 4: concurrency, JVM internals, reflection and annotations, patterns, JPMS | Not started |
+| C5a | Level 4, part 1: concurrency (threads, synchronization and the memory model, executors and `CompletableFuture`, concurrent collections and synchronizers) | Verified (4 new lessons, see below) |
+| C5b | Level 4, part 2: JVM internals (memory, class loading, GC), reflection and annotations, design patterns, JPMS | Not started |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
 
 ### Batch C0 detail (Level 0)
@@ -158,6 +159,17 @@ Difficulty: lessons 31-34 INTERMEDIATE.
 
 Total now 38 lessons. The verifier caught: directory listing sort order, a wrong overflow constant, missing `throws` flags, duplicate block titles. Level 3b is complete.
 Difficulty: lessons 35-38 INTERMEDIATE.
+
+### Batch C5a detail (Level 4, part 1: concurrency)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 39 | Threads and Concurrency Basics | Verified | `start` vs `run`, join, states, interruption (flag restore), daemon, uncaught handler, virtual threads (10,000), `ThreadLocal`, lost-update race. |
+| 40 | Synchronization and the Java Memory Model | Verified | `synchronized`, reentrancy, `volatile` flag, atomics/CAS/`LongAdder`, `ReentrantLock.tryLock`, wait/notify mailbox, real deadlock detected via `ThreadMXBean`, lock ordering, immutable snapshot. |
+| 41 | Executors, Futures and CompletableFuture | Verified | Pools, `invokeAll`, `ExecutionException`, timeout and cancel, thread factory and shutdown, scheduler, virtual-thread executor, `CompletableFuture` chaining, errors, `allOf`/`anyOf`/timeouts, `ThreadPoolExecutor` rejection. |
+| 42 | Concurrent Collections and Synchronizers | Verified | `ConcurrentHashMap` `merge`/`computeIfAbsent`, `CopyOnWriteArrayList`, `BlockingQueue` producer-consumer, latch, barrier, semaphore, read-write lock, skip list, synchronized wrapper rule, `MiniPool` challenge. |
+
+Total now 42 lessons. Timing-dependent samples print only facts that always hold (never raw timings or racy counts); the four lessons were verified three times in a row. The verifier caught two concept snippets that were not full programs. Lessons 39-42 are marked ADVANCED.
 
 ## Phase D: Interview Prep Track: Not started
 
