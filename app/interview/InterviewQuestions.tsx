@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
+import { LANGUAGES } from '@/lib/languages';
 
 export interface InterviewQuestion {
   id: string;
@@ -17,6 +18,7 @@ export interface InterviewQuestion {
   lessonPath: string | null;
   lessonTitle: string | null;
   order: number;
+  language: string;
 }
 
 const frequencyLabels: Record<string, string> = {
@@ -41,28 +43,58 @@ const difficultyClasses: Record<string, string> = {
 };
 
 export default function InterviewQuestions({
-  questions,
+  questions: allQuestions,
 }: {
   questions: InterviewQuestion[];
 }) {
+  const [language, setLanguage] = useState('java');
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [level, setLevel] = useState('');
   const [frequency, setFrequency] = useState('');
   const [kind, setKind] = useState('');
+  const questions = allQuestions.filter((q) => q.language === language);
+  const current = LANGUAGES.find((l) => l.key === language) ?? LANGUAGES[0];
   const categories = [...new Set(questions.map((question) => question.category))];
 
-  // A link such as /interview/#q-<id> (from search) opens and scrolls to that question.
+  const chooseLanguage = (key: string) => {
+    setLanguage(key);
+    setSelectedCategory(null);
+    setExpandedId(null);
+    window.history.replaceState(null, '', `#${key}`);
+    try {
+      window.localStorage.setItem('studyhub-language', key);
+    } catch {}
+  };
+
+  const onTabKey = (e: React.KeyboardEvent, i: number) => {
+    const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    e.preventDefault();
+    const next = LANGUAGES[(i + step + LANGUAGES.length) % LANGUAGES.length];
+    chooseLanguage(next.key);
+    document.getElementById(`itab-${next.key}`)?.focus();
+  };
+
+  // Start on the language in the URL (#javascript), a question link (#q-<id>, from search) or the last choice.
   useEffect(() => {
-    const match = window.location.hash.match(/^#q-(.+)$/);
-    if (!match || !questions.some((q) => q.id === match[1])) return;
-    const id = match[1];
     const timer = window.setTimeout(() => {
-      setExpandedId(id);
-      window.setTimeout(() => document.getElementById(`q-${id}`)?.scrollIntoView({ block: 'start' }), 50);
+      const hash = window.location.hash.slice(1);
+      const match = hash.match(/^q-(.+)$/);
+      const target = match ? allQuestions.find((q) => q.id === match[1]) : undefined;
+      let saved: string | null = null;
+      try {
+        saved = window.localStorage.getItem('studyhub-language');
+      } catch {}
+      const key = target?.language ?? [hash, saved].find((k) => LANGUAGES.some((l) => l.key === k));
+      if (key) setLanguage(key);
+      if (target) {
+        setExpandedId(target.id);
+        window.setTimeout(() => document.getElementById(`q-${target.id}`)?.scrollIntoView({ block: 'start' }), 50);
+      }
     }, 0);
     return () => window.clearTimeout(timer);
-  }, [questions]);
+  }, [allQuestions]);
 
   const filteredQuestions = questions.filter(
     (question) =>
@@ -79,14 +111,44 @@ export default function InterviewQuestions({
         <header className="page-heading">
           <h1>Interview Questions &amp; Answers</h1>
           <p>
-            Browse by category, then open a question to review its answer, tips,
-            and follow-up questions.
+            Pick your language, then browse by category and open a question to
+            review its answer, tips, and follow-up questions.
           </p>
         </header>
 
+        <div className="lang-tabs" role="tablist" aria-label="Language">
+          {LANGUAGES.map((l, i) => {
+            const count = allQuestions.filter((q) => q.language === l.key).length;
+            return (
+              <button
+                key={l.key}
+                id={`itab-${l.key}`}
+                type="button"
+                role="tab"
+                aria-selected={language === l.key}
+                aria-controls="interview-panel"
+                tabIndex={language === l.key ? 0 : -1}
+                className={`lang-tab language-${l.accent}`}
+                onClick={() => chooseLanguage(l.key)}
+                onKeyDown={(e) => onTabKey(e, i)}
+              >
+                <span className="lang-tab-name">{l.name}</span>
+                <span className="lang-tab-count">{count} questions</span>
+              </button>
+            );
+          })}
+        </div>
+
+        <div id="interview-panel" role="tabpanel" aria-labelledby={`itab-${language}`} className={`language-${current.accent}`}>
+        {questions.length > 0 && questions.length < 10 && (
+          <p className="interview-sample-note">
+            {current.name} has a short sample of {questions.length} questions so far. The full question bank is for Java.
+          </p>
+        )}
+
         {categories.length > 0 && (
           <section className="surface-panel interview-filter" aria-labelledby="filter-title">
-            <h2 id="filter-title">Filter by Category</h2>
+            <h2 id="filter-title">{current.name} categories</h2>
             <div className="filter-actions" role="group" aria-label="Question category">
               <button
                 type="button"
@@ -285,7 +347,7 @@ export default function InterviewQuestions({
           </div>
         )}
 
-        <section className="interview-stats" aria-label="Question counts by difficulty">
+        <section className="interview-stats" aria-label={`${current.name} question counts by difficulty`}>
           {(['BEGINNER', 'INTERMEDIATE', 'ADVANCED', 'EXPERT'] as const).map((difficulty) => (
             <div className="stat-row" key={difficulty}>
               <strong>
@@ -300,6 +362,7 @@ export default function InterviewQuestions({
             </div>
           ))}
         </section>
+        </div>
       </div>
     </div>
   );

@@ -2431,3 +2431,22 @@ textarea:focus-visible {
     padding: 16px 20px;
   }
 }
+
+.interview-sample-note {
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+  background: var(--tint);
+  color: var(--ink);
+}
+
+#interview-panel .filter-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.interview-filter .filter-actions + .filter-actions {
+  margin-top: 16px;
+}
