@@ -1,5 +1,6 @@
 'use client';
 
+import { LessonHighlighter, LessonNotesPanel } from '@/components/Annotations';
 import { CompleteButton } from '@/components/ProgressWidgets';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -246,7 +247,7 @@ export default function SubtopicContent({
               </header>
 
               <div className="content-block-body">
-                <div className="markdown-content">
+                <div className="markdown-content" data-block-id={block.id}>
                   <LessonMarkdown content={block.content} />
                 </div>
 
@@ -297,6 +298,14 @@ export default function SubtopicContent({
           );
         })}
       </div>
+
+      <LessonNotesPanel subtopicId={subtopic.id} topicId={topicId} title={subtopic.title} />
+      <LessonHighlighter
+        subtopicId={subtopic.id}
+        topicId={topicId}
+        title={subtopic.title}
+        renderKey={displayed.map((b) => b.id).join(',')}
+      />
 
       <div className="lesson-complete">
         <CompleteButton topicId={topicId} subtopicId={subtopic.id} title={subtopic.title} />

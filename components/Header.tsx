@@ -15,6 +15,7 @@ export default function Header() {
     { href: '/interview', label: 'Interview Q&A' },
     { href: '/flashcards', label: 'Flashcards' },
     { href: '/playground', label: 'Playground' },
+    { href: '/notes', label: 'Notes' },
     { href: '/search', label: 'Search' },
   ];
 

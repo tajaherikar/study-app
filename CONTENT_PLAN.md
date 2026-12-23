@@ -297,7 +297,7 @@ Planned deliverables (each needs the user's go-ahead before starting):
 * Cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
 
 
-## Phase E: App features: in progress
+## Phase E: App features: done (E1 to E5)
 
 The site is a static export with no accounts, so every feature stores its data in the browser (`localStorage`) and nothing leaves the device.
 
@@ -307,6 +307,6 @@ The site is a static export with no accounts, so every feature stores its data i
 | E2 | Search across lessons and interview questions: `scripts/build-search-index.mjs` writes a gitignored `public/search-index.json` (about 1.1 MB, 376 KB gzipped, loaded only on `/search`) before dev and build; client-side AND matching with title, heading and body weighting, highlighted snippets, links straight to a lesson or to an interview question (`/interview/#q-id`). Code blocks are not indexed | Done |
 | E3 | Java roadmap page `/roadmap`: 11 stages over the 69 lessons (stage ranges are defined in `app/roadmap/page.tsx`), per-stage and overall progress, hours left, a "Next lesson" button and the first unfinished stage open; linked from the header and home page | Done |
 | E4 | Flashcards `/flashcards`: 489 cards (144 interview questions, 345 lesson-quiz questions) written to a gitignored `public/flashcards.json` by `scripts/build-search-index.mjs`; SM-2-style scheduler in `lib/srs.ts` (tested standalone), review state in the browser, decks by category or lesson, at most 10 new cards per session, keyboard shortcuts (space, 1 to 4) | Done |
-| E5 | Highlighting and notes on lessons | Proposed, lowest priority |
+| E5 | Highlighting and notes: select text in a lesson and press Highlight (painted with the CSS Custom Highlight API, so the lesson HTML is never modified; browsers without it still get notes), a notes box per lesson, a `/notes` page that lists, copies and deletes everything. Stored in the browser (`lib/notes.ts`, `components/Annotations.tsx`) | Done (not tested in a real browser) |
 
 Notes for E1: progress is per browser and per device; storage keys are `studyhub:progress:v1`; blocked storage (private mode) degrades to "not saved". Not yet clicked through in a real browser by the author of the change: only server rendering, ESLint and `tsc` were checked.
