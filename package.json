@@ -21,6 +21,8 @@
     "search:index": "node scripts/build-search-index.mjs",
     "java:verify": "node scripts/java-content.mjs verify",
     "java:seed": "node scripts/java-content.mjs seed",
+    "js:verify": "node scripts/java-content.mjs verify --lang=javascript",
+    "js:seed": "node scripts/java-content.mjs seed --lang=javascript",
     "interview:check": "node scripts/interview-content.mjs check",
     "interview:verify": "node scripts/interview-content.mjs verify",
     "interview:seed": "node scripts/interview-content.mjs seed"

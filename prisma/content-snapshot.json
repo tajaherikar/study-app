@@ -210,19 +210,19 @@
     {
       "id": "cmxohux9f00017bn0irlix3dm",
       "title": "Variables and Scope",
-      "description": "Choose declarations and understand where their names are available.",
-      "order": 1,
+      "description": "Store values with const, let and var, understand block, function and module scope, hoisting and the temporal dead zone, shadowing, and the classic loop-closure trap.",
+      "order": 4,
       "difficulty": "BEGINNER",
-      "estimatedTime": 25,
+      "estimatedTime": 55,
       "createdAt": "2026-12-15T09:23:31.683Z",
-      "updatedAt": "2026-12-15T09:23:31.683Z",
+      "updatedAt": "2026-12-23T13:17:15.315Z",
       "topicId": "cmxohux6t00007bn0h3st0jfr"
     },
     {
       "id": "cmxohuxb000047bn0sdon6xik",
       "title": "Functions and Closures",
       "description": "Create reusable functions and preserve values in a lexical scope.",
-      "order": 2,
+      "order": 8,
       "difficulty": "BEGINNER",
       "estimatedTime": 30,
       "createdAt": "2026-12-15T09:23:31.741Z",
@@ -233,7 +233,7 @@
       "id": "cmxohuxbw00077bn0a0xfobrx",
       "title": "Arrays and Objects",
       "description": "Represent ordered values and named properties in JavaScript.",
-      "order": 3,
+      "order": 12,
       "difficulty": "BEGINNER",
       "estimatedTime": 30,
       "createdAt": "2026-12-15T09:23:31.772Z",
@@ -244,7 +244,7 @@
       "id": "cmxohuxc9000a7bn0ak5e6s8e",
       "title": "Promises and Async Functions",
       "description": "Represent asynchronous results and write sequential async code.",
-      "order": 4,
+      "order": 35,
       "difficulty": "INTERMEDIATE",
       "estimatedTime": 35,
       "createdAt": "2026-12-15T09:23:31.785Z",
@@ -954,6 +954,39 @@
       "createdAt": "2026-12-23T12:17:17.415Z",
       "updatedAt": "2026-12-23T12:17:17.415Z",
       "topicId": "cmxohs09400002on084sseldm"
+    },
+    {
+      "id": "cmy05prxh0000w0lp5y44jdbl",
+      "title": "What Is JavaScript?",
+      "description": "What JavaScript is, where it runs, how the language relates to ECMAScript, browsers, Node.js and the other runtimes, and what makes it different from languages such as Java.",
+      "order": 1,
+      "difficulty": "BEGINNER",
+      "estimatedTime": 35,
+      "createdAt": "2026-12-23T13:16:50.213Z",
+      "updatedAt": "2026-12-23T13:17:15.305Z",
+      "topicId": "cmxohux6t00007bn0h3st0jfr"
+    },
+    {
+      "id": "cmy05prxp0001w0lpr8e7qgl2",
+      "title": "Setting Up: Node, an Editor and DevTools",
+      "description": "Install Node.js and a code editor, run JavaScript from files and the REPL, and use the browser developer tools and console methods to inspect and debug code.",
+      "order": 2,
+      "difficulty": "BEGINNER",
+      "estimatedTime": 40,
+      "createdAt": "2026-12-23T13:16:50.221Z",
+      "updatedAt": "2026-12-23T13:17:15.311Z",
+      "topicId": "cmxohux6t00007bn0h3st0jfr"
+    },
+    {
+      "id": "cmy05prxr0002w0lpa66i35hb",
+      "title": "Your First JavaScript Program",
+      "description": "Write and run a first program: statements and expressions, output, comments, semicolons, case sensitivity, strict mode and how to read the three most common error types.",
+      "order": 3,
+      "difficulty": "BEGINNER",
+      "estimatedTime": 45,
+      "createdAt": "2026-12-23T13:16:50.223Z",
+      "updatedAt": "2026-12-23T13:17:15.313Z",
+      "topicId": "cmxohux6t00007bn0h3st0jfr"
     }
   ],
   "contentBlock": [
@@ -1056,16 +1089,6 @@
       "createdAt": "2026-12-15T09:21:15.906Z",
       "updatedAt": "2026-12-15T09:23:32.305Z",
       "subtopicId": "cmxohs0hr001g2on02zpyn947"
-    },
-    {
-      "id": "cmxohuxad00027bn01y23qiv9",
-      "type": "EXPLANATION",
-      "title": "Block and Function Scope",
-      "content": "Use const when a binding should not be reassigned and let when it should. Both are block-scoped. var is function-scoped, so a declaration inside a block can still be visible outside that block.",
-      "order": 1,
-      "createdAt": "2026-12-15T09:23:31.717Z",
-      "updatedAt": "2026-12-15T09:23:31.717Z",
-      "subtopicId": "cmxohux9f00017bn0irlix3dm"
     },
     {
       "id": "cmxohuxb700057bn0ixp1yoxq",
@@ -15296,6 +15319,846 @@
       "createdAt": "2026-12-23T12:17:21.719Z",
       "updatedAt": "2026-12-23T12:17:21.719Z",
       "subtopicId": "cmy03l753001wc0lp4spxz3hx"
+    },
+    {
+      "id": "cmy05pry70004w0lpd38ta5f8",
+      "type": "EXPLANATION",
+      "title": "Why this matters",
+      "content": "JavaScript is the only programming language that every web browser runs natively, so anything interactive on a web page is JavaScript underneath. The same language also runs on servers, in command-line tools, in desktop apps and in mobile apps. Learning it once opens front-end, back-end and full-stack work. It is also a language with sharp edges, and most of those edges come from a handful of design decisions that are easy to understand once someone explains them. This lesson gives you the map: what the language is, who defines it, and where your code will run.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:16:50.239Z",
+      "updatedAt": "2026-12-23T13:17:15.328Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05pryg0005w0lph6hebuqe",
+      "type": "EXPLANATION",
+      "title": "Prerequisites",
+      "content": "None. You do not need to have programmed before. If you have, the comparison notes with other languages will help, but nothing depends on them.",
+      "order": 2,
+      "createdAt": "2026-12-23T13:16:50.248Z",
+      "updatedAt": "2026-12-23T13:17:15.336Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05pryl0006w0lp7izyzqxm",
+      "type": "EXPLANATION",
+      "title": "A programming language for the web",
+      "content": "**JavaScript** is a high-level, dynamically typed, multi-paradigm programming language. Each of those words matters.\n\n* **High-level:** you describe what you want in readable code and the engine deals with memory and machine instructions. You never allocate or free memory by hand.\n* **Dynamically typed:** variables do not have a fixed type. A variable can hold a number now and text later. Types belong to **values**, and they are checked when the code runs. This is the opposite of Java or C, where the compiler checks types before the program runs.\n* **Multi-paradigm:** you can write in a procedural style (functions and statements), an object-oriented style (objects and classes) or a functional style (functions as values). Real JavaScript code mixes all three.\n* **Interpreted and compiled at once:** the engine reads your source text, but modern engines compile hot code to machine code while the program runs (this is called **just-in-time**, or **JIT**, compilation). You never run a separate compile step to get started.\n\nJavaScript was created by Brendan Eich at Netscape in 1995 so that web pages could react to the user, and it was written in a matter of days. That speed explains several oddities that survive to this day, because the web promises **backward compatibility**: a page written in 1998 should still work in a browser from this year. The language grows by adding things, almost never by removing or changing them.\n\n> **JavaScript has nothing to do with Java.** The name was a marketing decision made when Java was fashionable. The two languages differ in typing, in how objects work and in how they run. Treat them as unrelated.",
+      "order": 3,
+      "createdAt": "2026-12-23T13:16:50.253Z",
+      "updatedAt": "2026-12-23T13:17:15.340Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05pryp0007w0lpcsvz7kt2",
+      "type": "EXPLANATION",
+      "title": "JavaScript, ECMAScript and the host",
+      "content": "Three names are easy to mix up.\n\n* **ECMAScript** is the **specification** of the language itself, published as the standard **ECMA-262** by the standards body Ecma International. Its rules are written and maintained by a committee called **TC39**, which includes browser makers, companies and independent experts.\n* **JavaScript** is the name everybody uses for the language that implements ECMAScript.\n* The **host environment** provides everything the specification does not cover. The language itself has no way to show a page, make a network request, read a file or wait for a timer. Browsers add `document`, `window` and `fetch`. Node.js adds `fs`, `process` and `http`. Both add `console` and `setTimeout`. These are called **Web APIs** or **runtime APIs**, and they are not part of the language.\n\nKeeping the language and the host separate is one of the most useful mental models in this course. When something fails, ask \"is this a language rule or a host feature?\" and you know where to look.\n\n| Belongs to the language (ECMAScript) | Belongs to the host (browser or Node.js) |\n|---|---|\n| `let`, `const`, `function`, `class` | `document`, `window`, `localStorage` (browser) |\n| `Array`, `Object`, `Map`, `Promise`, `JSON`, `Math` | `fs`, `path`, `process`, `http` (Node.js) |\n| `async` and `await` | `setTimeout`, `fetch`, `console` (almost everywhere, but defined by the host) |",
+      "order": 4,
+      "createdAt": "2026-12-23T13:16:50.257Z",
+      "updatedAt": "2026-12-23T13:17:15.345Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05pryt0008w0lp11qem201",
+      "type": "EXPLANATION",
+      "title": "Engines and runtimes",
+      "content": "An **engine** is the program that reads JavaScript and executes it. A **runtime** is an engine plus the host APIs around it.\n\n| Engine | Made by | Used in |\n|---|---|---|\n| V8 | Google | Chrome, Edge, Node.js, Deno |\n| SpiderMonkey | Mozilla | Firefox |\n| JavaScriptCore | Apple | Safari, Bun |\n\nNode.js (2009) put V8 outside the browser, which is what allowed JavaScript on servers. **Deno** and **Bun** are newer runtimes with the same goal and different design choices. All of them run the same language, so almost everything in this course works in every one of them. The parts that depend on the host are marked clearly.",
+      "order": 5,
+      "createdAt": "2026-12-23T13:16:50.261Z",
+      "updatedAt": "2026-12-23T13:17:15.348Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05pryz0009w0lphs0ooc1z",
+      "type": "EXPLANATION",
+      "title": "How the language evolves",
+      "content": "The standard changes once a year. A new edition is named after its year, for example **ES2025** or **ES2026**. The largest change came in **ES2015** (often called **ES6**), which added `let`, `const`, classes, arrow functions, modules, promises and much more. Because of that, you will see \"ES6\" used loosely to mean \"modern JavaScript\".\n\nA new feature starts as a **proposal** and moves through stages, tracked in the public `tc39/proposals` repository. **Stage 4** means it is finished and will be in the next edition. Engines often ship a feature before it reaches Stage 4 or just after, so what you can use depends on the engine version. This course targets **ECMAScript 2026** and the current Node.js release, and marks the edition of newer features so that you can judge whether your environment supports them. Sites such as MDN and caniuse.com list browser support for every feature.",
+      "order": 6,
+      "createdAt": "2026-12-23T13:16:50.267Z",
+      "updatedAt": "2026-12-23T13:17:15.352Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05prz3000aw0lp89f4ttfm",
+      "type": "EXPLANATION",
+      "title": "A single thread and an event loop",
+      "content": "A JavaScript program runs on **one thread** by default. Only one piece of your code runs at any moment, so there are no data races on ordinary variables. Work that would otherwise block the program, such as waiting for a network response or a timer, is handed to the host and your code carries on. When the result is ready, the host puts a callback in a queue, and the **event loop** runs it when the thread is free. This design is why JavaScript code is full of callbacks, promises and `async` functions. A later stage of the course is devoted to it. For now, remember the rule: **long-running synchronous code freezes everything**, including a web page's buttons and scrolling.",
+      "order": 7,
+      "createdAt": "2026-12-23T13:16:50.271Z",
+      "updatedAt": "2026-12-23T13:17:15.356Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05prz7000bw0lpbk1ceuir",
+      "type": "EXAMPLE",
+      "title": "Same language, different hosts",
+      "content": "",
+      "order": 8,
+      "createdAt": "2026-12-23T13:16:50.275Z",
+      "updatedAt": "2026-12-23T13:17:15.362Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05przf000dw0lpjd6evwnr",
+      "type": "EXAMPLE",
+      "title": "Dynamic typing",
+      "content": "",
+      "order": 9,
+      "createdAt": "2026-12-23T13:16:50.283Z",
+      "updatedAt": "2026-12-23T13:17:15.370Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05przm000fw0lpasx2n8r7",
+      "type": "EXAMPLE",
+      "title": "A quirk that is worth knowing on day one",
+      "content": "",
+      "order": 10,
+      "createdAt": "2026-12-23T13:16:50.290Z",
+      "updatedAt": "2026-12-23T13:17:15.377Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05przr000hw0lp4nmq5n9c",
+      "type": "EXAMPLE",
+      "title": "A feature detector",
+      "content": "",
+      "order": 11,
+      "createdAt": "2026-12-23T13:16:50.295Z",
+      "updatedAt": "2026-12-23T13:17:15.382Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05przx000jw0lpa7jl2oi0",
+      "type": "EXAMPLE",
+      "title": "Code that talks to a browser (not run here)",
+      "content": "```javascript no-run\n// This only works in a browser, where the host provides `document`.\nconst button = document.querySelector(\"button\");\nbutton.addEventListener(\"click\", () => {\n  button.textContent = \"Clicked!\";\n});\n```\n\n> The language gives you `const`, arrow functions and so on. The host gives you `document`, `querySelector` and `addEventListener`. The browser stage of this course covers all three host calls in detail.",
+      "order": 12,
+      "createdAt": "2026-12-23T13:16:50.301Z",
+      "updatedAt": "2026-12-23T13:17:15.390Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps01000kw0lprarmfb23",
+      "type": "MISTAKES",
+      "title": "Common mistakes and gotchas",
+      "content": "**Thinking JavaScript is a version of Java.** The two share only a few words in their syntax. Java checks types before running, has classes at its core and runs on the JVM. JavaScript checks types while running and uses objects and prototypes. Advice and idioms from one do not transfer directly to the other.\n\n**Confusing the language with the host.** Writing `document.getElementById(\"x\")` in a Node.js file fails with `ReferenceError: document is not defined`. The error is not a bug in your code's logic: `document` does not exist outside a browser. Likewise `require(\"fs\")` does not exist in a browser.\n\n**Assuming every feature is everywhere.** A new method may work in your editor's Node.js and fail in an older browser a customer uses. Check support tables, or use a tool that rewrites code for older targets (covered in the tooling stage).\n\n**Blocking the single thread.** A loop that runs for five seconds freezes a web page, and in Node.js freezes every request the server is handling. Heavy work belongs in a worker or must be broken into chunks.\n\n**Treating \"ES6\" as the latest version.** ES6 is the 2015 edition. When someone says \"ES6 features\", they usually mean everything modern.",
+      "order": 13,
+      "createdAt": "2026-12-23T13:16:50.305Z",
+      "updatedAt": "2026-12-23T13:17:15.397Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps06000lw0lpcroqf2tr",
+      "type": "UNDER_THE_HOOD",
+      "title": "Under the hood",
+      "content": "When an engine such as V8 receives your source, it goes through several steps. It **parses** the text into a tree that represents the program (the **abstract syntax tree**). A fast **interpreter** turns that tree into compact **bytecode** and starts running it at once, so a program starts quickly. While running, the engine watches which functions are called often, and which types of values they see. For those **hot** functions, an **optimizing compiler** produces machine code specialised to the observed types. If the program later passes a different type, the engine throws the optimised code away (**deoptimization**) and goes back to the interpreter. This is why code that is consistent in the types it handles runs faster.\n\nMemory is managed by a **garbage collector**: values that no code can reach any more are freed automatically. You cannot free memory by hand. You can still leak memory by keeping references to things you no longer need, a topic covered in the performance lesson.\n\nThe **call stack** is a record of which functions are currently running. When a function is called its **execution context** is pushed on the stack, and popped when it returns. The **event loop** lets the host feed new work to this stack whenever it is empty. This picture is the base for the stage on asynchronous JavaScript.",
+      "order": 14,
+      "createdAt": "2026-12-23T13:16:50.310Z",
+      "updatedAt": "2026-12-23T13:17:15.403Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps0d000mw0lpjaaczxe2",
+      "type": "BEST_PRACTICES",
+      "title": "Best practices",
+      "content": "* Keep **language** and **host** apart in your head, and in your code: put pure logic in functions that do not touch `document` or `fs`. Pure logic can be tested in any environment.\n* Write for the **current standard** and let tools translate for older targets, instead of avoiding modern features out of habit.\n* Check **MDN Web Docs** for how a feature behaves and which environments support it. It is the reference that professional developers use daily.\n* Prefer **small, named steps** over clever one-liners. JavaScript will let you write almost anything, so clarity is your job.\n* Use `\"use strict\"` semantics (automatic inside ES modules and classes) to turn silent mistakes into errors. The next lessons show how.",
+      "order": 15,
+      "createdAt": "2026-12-23T13:16:50.317Z",
+      "updatedAt": "2026-12-23T13:17:15.411Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps0j000nw0lp6tq34c9r",
+      "type": "PRACTICE",
+      "title": "Practice",
+      "content": "**Exercise 1.** Without running anything, say which of these belong to the language and which to a host: `Array`, `document`, `Promise`, `fs`, `setTimeout`, `JSON`.\n\n:::solution\nLanguage (ECMAScript): `Array`, `Promise`, `JSON`. Host: `document` (browser), `fs` (Node.js), and `setTimeout`, which is defined by the host even though almost every host provides it.\n:::\n\n**Exercise 2.** Write a program that prints `Running in Node.js` if `process` exists and `Running in a browser` if `window` exists, and `Unknown host` otherwise. Use `typeof` so that the program never throws.\n\n:::hint\n`typeof` on an undeclared name returns `\"undefined\"` instead of throwing.\n:::\n\n:::solution\n```javascript\nif (typeof process !== \"undefined\" && process.versions?.node) {\n  console.log(\"Running in Node.js\");\n} else if (typeof window !== \"undefined\") {\n  console.log(\"Running in a browser\");\n} else {\n  console.log(\"Unknown host\");\n}\n```\n```output\nRunning in Node.js\n```\nThe check on `process.versions?.node` matters because some browser tools define a fake `process`. `?.` is optional chaining, covered later.\n:::\n\n**Exercise 3.** Predict the output, then check.\n\n```javascript\nconsole.log([5, 25, 100, 1].sort());\n```\n\n:::solution\n```javascript\nconsole.log([5, 25, 100, 1].sort());\n```\n```output\n[ 1, 100, 25, 5 ]\n```\nDefault sorting compares strings: `\"1\"`, `\"100\"`, `\"25\"`, `\"5\"`.\n:::\n\n**Exercise 4.** Using `typeof`, print whether the following are available in your runtime: `structuredClone`, `fetch`, `queueMicrotask`, `Temporal`.\n\n:::solution\n```javascript\nfor (const name of [\"structuredClone\", \"fetch\", \"queueMicrotask\", \"Temporal\"]) {\n  console.log(name, typeof globalThis[name] !== \"undefined\");\n}\n```\n```output\nstructuredClone true\nfetch true\nqueueMicrotask true\nTemporal true\n```\n`Temporal` is a finished proposal that is expected in the next edition of the standard. Current Node.js has it, but it may be missing in other environments.\n:::",
+      "order": 16,
+      "createdAt": "2026-12-23T13:16:50.323Z",
+      "updatedAt": "2026-12-23T13:17:15.419Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps0q000ow0lpp1h7iwwh",
+      "type": "QUIZ",
+      "title": "Quick quiz",
+      "content": "**1.** Is JavaScript compiled or interpreted?\n\n:::answer\nBoth. Engines interpret bytecode first and compile frequently used code to machine code while the program runs (JIT compilation). There is no separate compile step for the developer.\n:::\n\n**2.** What is the difference between ECMAScript and JavaScript?\n\n:::answer\nECMAScript is the standard (ECMA-262) that defines the language. JavaScript is the common name for the language implemented by engines that follow that standard, together with the host APIs of the environment.\n:::\n\n**3.** Why does `document.title` fail in a Node.js script?\n\n:::answer\n`document` belongs to the browser, not to the language. Node.js does not provide it, so the name is undefined and reading it throws a `ReferenceError`.\n:::\n\n**4.** How many threads run your JavaScript code in an ordinary program?\n\n:::answer\nOne. Waiting work is handled by the host, and finished results are delivered through the event loop. Parallel work needs workers.\n:::\n\n**5.** What does Stage 4 of the TC39 process mean?\n\n:::answer\nThe proposal is finished and approved to be included in the next edition of the ECMAScript standard.\n:::",
+      "order": 17,
+      "createdAt": "2026-12-23T13:16:50.330Z",
+      "updatedAt": "2026-12-23T13:17:15.430Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps0y000pw0lp7u6c8a21",
+      "type": "INTERVIEW",
+      "title": "Interview corner",
+      "content": "Typical questions (more in [Interview Q&A](/interview)):\n\n* What is JavaScript, and how is it different from Java? *Dynamic versus static typing, prototype-based objects, different runtimes and no relationship beyond the name.*\n* What is ECMAScript? *The standard behind the language, maintained by TC39 and published yearly.*\n* Is JavaScript single-threaded? *Yes for your code on one thread; the host does the waiting and the event loop delivers results. Workers give real parallelism.*\n* What is the difference between a runtime and an engine? *The engine runs the language (V8); the runtime adds host APIs (Node.js, a browser).*\n* Why is JavaScript called dynamically typed? *Variables have no fixed type; values carry a type that is checked at run time.*",
+      "order": 18,
+      "createdAt": "2026-12-23T13:16:50.338Z",
+      "updatedAt": "2026-12-23T13:17:15.439Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps15000qw0lpw13oik4u",
+      "type": "KEY_POINTS",
+      "title": "Summary",
+      "content": "* JavaScript is a dynamically typed, multi-paradigm language that runs in browsers and in runtimes such as Node.js, Deno and Bun.\n* ECMAScript (ECMA-262) is the standard; TC39 maintains it and publishes a new edition every year. This course targets ES2026.\n* The **language** and the **host environment** are separate: `document` and `fs` are host features.\n* Engines parse, interpret and just-in-time compile your code. Memory is garbage collected.\n* Your code runs on one thread; the event loop delivers the results of waiting work. Long synchronous code freezes everything.\n* It has nothing to do with Java except its name.\n\nNext: [Setting Up: Node, an Editor and DevTools](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmy05prxp0001w0lpr8e7qgl2), to get a working environment.",
+      "order": 19,
+      "createdAt": "2026-12-23T13:16:50.345Z",
+      "updatedAt": "2026-12-23T13:17:15.445Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps1d000rw0lpzdb75gvk",
+      "type": "EXPLANATION",
+      "title": "References",
+      "content": "* [MDN Web Docs: JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)\n* [ECMA-262: the ECMAScript language specification](https://tc39.es/ecma262/)\n* [TC39 proposals and stages](https://github.com/tc39/proposals)\n* [Node.js documentation](https://nodejs.org/docs/latest/api/)\n* [MDN: JavaScript technologies overview](https://developer.mozilla.org/en-US/docs/Web/JavaScript/JavaScript_technologies_overview)",
+      "order": 20,
+      "createdAt": "2026-12-23T13:16:50.353Z",
+      "updatedAt": "2026-12-23T13:17:15.450Z",
+      "subtopicId": "cmy05prxh0000w0lp5y44jdbl"
+    },
+    {
+      "id": "cmy05ps1v000sw0lpw297kuin",
+      "type": "EXPLANATION",
+      "title": "Why this matters",
+      "content": "A good setup removes friction. If running a file takes one command and you know how to look inside a running program, you spend your time on learning instead of fighting your tools. JavaScript gives you two places to run code, a browser and Node.js, and professional developers use both every day. This lesson gets both ready and teaches the five inspection habits you will use in every later lesson.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:16:50.371Z",
+      "updatedAt": "2026-12-23T13:17:15.473Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps21000tw0lptqj8ok26",
+      "type": "EXPLANATION",
+      "title": "Prerequisites",
+      "content": "* [What Is JavaScript?](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmy05prxh0000w0lp5y44jdbl): you know that the language and the host are separate things.",
+      "order": 2,
+      "createdAt": "2026-12-23T13:16:50.377Z",
+      "updatedAt": "2026-12-23T13:17:15.479Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps26000uw0lpwadxrzjj",
+      "type": "EXPLANATION",
+      "title": "Two ways to run JavaScript",
+      "content": "| | Browser | Node.js |\n|---|---|---|\n| Install | Already on your computer | Download once |\n| Where code goes | A `<script>` tag in an HTML page, or the DevTools console | A `.js` or `.mjs` file run from a terminal |\n| Host features | `document`, `window`, `fetch`, `localStorage` | `fs`, `path`, `process`, `http` |\n| Best for | Pages, interfaces, anything visual | Learning the language, tools, servers, tests |\n\nThis course teaches the **language** with Node.js, because a file and a terminal are the simplest possible setup and the output is easy to compare. The browser stage then adds the page-related host features.",
+      "order": 3,
+      "createdAt": "2026-12-23T13:16:50.382Z",
+      "updatedAt": "2026-12-23T13:17:15.484Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps2b000vw0lp6ne7zwaj",
+      "type": "EXPLANATION",
+      "title": "Install Node.js",
+      "content": "1. Go to **nodejs.org** and download the installer for the **LTS** (long-term support) version, or the newest release. LTS releases receive fixes for years and are the right choice for real projects. Node.js numbers its versions from the front: the course samples need **Node 22 or newer**, and are verified on the current release.\n2. Open a new terminal (PowerShell or Windows Terminal on Windows, Terminal on macOS, any shell on Linux) and check the installation:\n\n```text\nnode --version\nnpm --version\n```\n\nEach command prints a version number. `npm` is the package manager that comes with Node.js and is covered in a later lesson.\n\nMany professionals use a **version manager** (for example `fnm`, `nvm` or Volta) so that they can switch Node.js versions per project. You do not need one yet.",
+      "order": 4,
+      "createdAt": "2026-12-23T13:16:50.387Z",
+      "updatedAt": "2026-12-23T13:17:15.491Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps2g000ww0lpqu7u6xkm",
+      "type": "EXPLANATION",
+      "title": "Editor and project folder",
+      "content": "Any text editor works, but a code editor gives you syntax colouring, error underlines and a built-in terminal. **Visual Studio Code** is the most widely used one for JavaScript and is free. Create a folder for the course, open it in the editor, and create a file named `hello.js`.\n\nRun it from the terminal opened in that folder:\n\n```text\nnode hello.js\n```\n\nUseful variations, all built into Node.js:\n\n* `node` alone starts the **REPL** (read-eval-print loop), an interactive prompt where each line you type is evaluated at once. It is perfect for trying out a single expression. Type `.exit` or press Ctrl+D to leave.\n* `node --watch hello.js` runs the file again every time you save it.\n* `node --inspect-brk hello.js` starts the script paused and waits for a debugger, for example the one in VS Code or Chrome.",
+      "order": 5,
+      "createdAt": "2026-12-23T13:16:50.392Z",
+      "updatedAt": "2026-12-23T13:17:15.497Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps2l000xw0lpojdubx2m",
+      "type": "EXPLANATION",
+      "title": "File extensions and module type",
+      "content": "Node.js can read a file in two **module systems**. **ES modules** (the standard) use `import` and `export`. **CommonJS** (the older Node.js way) uses `require` and `module.exports`. Node.js decides which one to use for a `.js` file by looking at the nearest `package.json`: with `\"type\": \"module\"` the file is an ES module, otherwise it is CommonJS. The extension `.mjs` always means ES module and `.cjs` always means CommonJS.\n\nThis course writes ES modules everywhere. Modules are always in **strict mode** and allow `await` at the top level. A later lesson explains the difference in depth.",
+      "order": 6,
+      "createdAt": "2026-12-23T13:16:50.397Z",
+      "updatedAt": "2026-12-23T13:17:15.503Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps2r000yw0lps3hypfjh",
+      "type": "EXPLANATION",
+      "title": "Browser developer tools",
+      "content": "Every major browser ships **developer tools** (DevTools). Open them with **F12**, or **Ctrl+Shift+I** (on a Mac, **Cmd+Option+I**), or right-click a page and choose **Inspect**. The panels you need first:\n\n* **Console:** type JavaScript and see results, and read what `console.log` printed and every error.\n* **Elements:** the live HTML and CSS of the page, which you can edit.\n* **Sources:** the files of the page. Click a line number to set a **breakpoint**, and the program pauses there so that you can inspect every variable.\n* **Network:** every request the page made, with timing, headers and responses.\n* **Application:** storage such as `localStorage` and cookies.\n* **Performance:** a recording of what the page did, for finding slow code.\n\nTo try JavaScript with an HTML page, create `index.html` next to your folder:\n\n```html\n<!doctype html>\n<html lang=\"en\">\n  <head><meta charset=\"utf-8\"><title>Hello</title></head>\n  <body>\n    <h1>Hello</h1>\n    <script type=\"module\" src=\"app.js\"></script>\n  </body>\n</html>\n```\n\nOpen it in the browser and look at the Console tab. `type=\"module\"` makes the script an ES module, so it behaves the same way as the files you run in Node.js. A module script is deferred automatically, so the page is already parsed when it runs. Browsers block some features for pages opened from the file system. For anything beyond a first try, serve the folder with a local server, for example `npx serve` or the Live Server extension of VS Code.",
+      "order": 7,
+      "createdAt": "2026-12-23T13:16:50.403Z",
+      "updatedAt": "2026-12-23T13:17:15.509Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps2x000zw0lptc0tqzxh",
+      "type": "EXPLANATION",
+      "title": "Five inspection habits",
+      "content": "1. **`console.log` with several values** prints them on one line, in order: `console.log(\"count:\", count)`. Objects and arrays are printed in a readable form.\n2. **`console.table`** prints an array of objects as a table.\n3. **`console.group` and `console.groupEnd`** indent related lines.\n4. **`console.error`, `console.warn`, `console.assert`** write to the error stream or only when a condition is false, and show up differently in DevTools.\n5. **The debugger.** A line containing only `debugger;` pauses the program when a debugger is attached (DevTools open, or `node --inspect-brk`), exactly like a breakpoint. When paused you see the call stack, every variable in scope, and can step line by line.",
+      "order": 8,
+      "createdAt": "2026-12-23T13:16:50.409Z",
+      "updatedAt": "2026-12-23T13:17:15.512Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps320010w0lpsqm7875x",
+      "type": "EXAMPLE",
+      "title": "Running a file with arguments",
+      "content": "",
+      "order": 9,
+      "createdAt": "2026-12-23T13:16:50.414Z",
+      "updatedAt": "2026-12-23T13:17:15.516Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps370012w0lpoyw1tq42",
+      "type": "EXAMPLE",
+      "title": "Reading from standard input",
+      "content": "",
+      "order": 10,
+      "createdAt": "2026-12-23T13:16:50.419Z",
+      "updatedAt": "2026-12-23T13:17:15.521Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps3d0014w0lpwr4oqap4",
+      "type": "EXAMPLE",
+      "title": "What a module knows about itself",
+      "content": "",
+      "order": 11,
+      "createdAt": "2026-12-23T13:16:50.425Z",
+      "updatedAt": "2026-12-23T13:17:15.527Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps3i0016w0lp9k0mui4a",
+      "type": "EXAMPLE",
+      "title": "The same names in CommonJS",
+      "content": "",
+      "order": 12,
+      "createdAt": "2026-12-23T13:16:50.430Z",
+      "updatedAt": "2026-12-23T13:17:15.532Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps3n0018w0lptjnwtp8a",
+      "type": "EXAMPLE",
+      "title": "Checking the Node.js version in code",
+      "content": "",
+      "order": 13,
+      "createdAt": "2026-12-23T13:16:50.435Z",
+      "updatedAt": "2026-12-23T13:17:15.538Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps3t001aw0lpbzqepyvn",
+      "type": "EXAMPLE",
+      "title": "Console methods for inspection",
+      "content": "",
+      "order": 14,
+      "createdAt": "2026-12-23T13:16:50.441Z",
+      "updatedAt": "2026-12-23T13:17:15.544Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps3y001cw0lpr4w9tv87",
+      "type": "MISTAKES",
+      "title": "Common mistakes and gotchas",
+      "content": "**Forgetting to save the file** before running it. The terminal runs what is on disk, and an editor shows unsaved changes with a dot on the tab. `node --watch` removes the habit.\n\n**Running the command in the wrong folder.** `Cannot find module '.../hello.js'` almost always means the terminal is not in the folder that contains the file. Use `cd` to move, or give the full path.\n\n**Mixing module systems.** Using `import` in a `.js` file that Node.js treats as CommonJS fails with `SyntaxError: Cannot use import statement outside a module`. Use the `.mjs` extension, or add `\"type\": \"module\"` to `package.json`. The reverse, using `require` in an ES module, fails with `ReferenceError: require is not defined in ES module scope`.\n\n**Opening an HTML file from disk and getting blocked requests.** Module scripts and `fetch` are restricted for `file://` pages. Serve the folder with a local server.\n\n**Leaving `debugger;` statements in code.** They do nothing when no debugger is attached, but they should not be committed. A linter rule (`no-debugger`) catches them.\n\n**Trusting only `console.log`.** It is the right first tool, and a slow one for a hard bug. A breakpoint shows every variable at once without having to guess which ones to print.",
+      "order": 15,
+      "createdAt": "2026-12-23T13:16:50.446Z",
+      "updatedAt": "2026-12-23T13:17:15.549Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps42001dw0lp1p22qh2t",
+      "type": "UNDER_THE_HOOD",
+      "title": "Under the hood",
+      "content": "**What `node file.js` does.** Node.js starts the V8 engine, loads your file (deciding the module system as described above), runs it from top to bottom and then keeps the process alive as long as something is waiting, such as a timer or an open server. When nothing is left to wait for, the process exits by itself. That is why a script with only `console.log` ends at once and a script with `setInterval` never does.\n\n**`process.argv` and exit codes.** The operating system passes the command line to Node.js, which exposes it as `process.argv`. When the process ends it returns an **exit code** to the shell: `0` for success, and any other number for failure. An uncaught exception ends the process with code `1`. Build tools and CI systems rely on this code to know whether a command worked.\n\n**Console output is a stream.** `console.log` writes to standard output and `console.error` writes to standard error. They are two separate streams that a terminal shows together and a shell can separate (`node app.js > out.txt` keeps errors on screen).\n\n**DevTools and the engine.** The DevTools debugger talks to the engine through the **Chrome DevTools Protocol**. Node.js speaks the same protocol with `--inspect`, which is why one debugger interface works for both, and why VS Code can debug a Node.js program with breakpoints in the editor.",
+      "order": 16,
+      "createdAt": "2026-12-23T13:16:50.450Z",
+      "updatedAt": "2026-12-23T13:17:15.552Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps46001ew0lp0r9lz01u",
+      "type": "BEST_PRACTICES",
+      "title": "Best practices",
+      "content": "* Install an **LTS** version of Node.js for projects, and keep your tools up to date.\n* Keep each project in its own folder, and run commands from the project root.\n* Use `\"type\": \"module\"` in `package.json` for new projects, so that `.js` files are ES modules.\n* Learn the **debugger** early. Setting a breakpoint is faster than adding and removing log lines.\n* Use `console.table`, `console.group` and `console.dir` for readable output, and remove temporary logging before committing.\n* Use `node --watch` while learning.\n* Format and lint automatically in the editor (covered in the tooling stage), so that style never takes up your attention.",
+      "order": 17,
+      "createdAt": "2026-12-23T13:16:50.454Z",
+      "updatedAt": "2026-12-23T13:17:15.557Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps49001fw0lp7szcv5gs",
+      "type": "PRACTICE",
+      "title": "Practice",
+      "content": "**Exercise 1.** Install Node.js and run `node --version`. Then create `hello.js` containing `console.log(\"Hello, JavaScript!\")` and run it.\n\n:::solution\n```text\nnode hello.js\n```\nExpected output: `Hello, JavaScript!`.\n:::\n\n**Exercise 2.** Write a script that prints the sum of all numbers passed on the command line, for example `node sum.js 1 2 3` prints `6`. Test it with `args`.\n\n:::hint\nEverything in `process.argv` is a string. Convert each item with `Number`.\n:::\n\n:::solution\n```javascript args=\"1 2 3\"\nconst total = process.argv.slice(2).map(Number).reduce((sum, n) => sum + n, 0);\nconsole.log(total);\n```\n```output\n6\n```\n:::\n\n**Exercise 3.** Print an array of three objects with `name` and `minutes` fields as a table, with a heading line produced by `console.group`.\n\n:::solution\n```javascript\nconsole.group(\"Plan\");\nconsole.table([\n  { name: \"Variables\", minutes: 30 },\n  { name: \"Functions\", minutes: 45 },\n  { name: \"Arrays\", minutes: 40 },\n]);\nconsole.groupEnd();\n```\n```output\nPlan\n  ┌─────────┬─────────────┬─────────┐\n  │ (index) │ name        │ minutes │\n  ├─────────┼─────────────┼─────────┤\n  │ 0       │ 'Variables' │ 30      │\n  │ 1       │ 'Functions' │ 45      │\n  │ 2       │ 'Arrays'    │ 40      │\n  └─────────┴─────────────┴─────────┘\n```\nThe table is indented because it is printed inside the group.\n:::\n\n**Exercise 4.** In the browser: create the `index.html` from this lesson and an `app.js` containing `console.log(\"loaded\")`. Open the page, then open the Console and the Network panels. Find where the script appears, and set a breakpoint on its only line in the Sources panel.\n\n:::solution\nReload the page after setting the breakpoint. The page pauses before `console.log` runs, and the right-hand panel shows the call stack and the scope. Press the resume button to continue.\n:::",
+      "order": 18,
+      "createdAt": "2026-12-23T13:16:50.457Z",
+      "updatedAt": "2026-12-23T13:17:15.561Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps4d001gw0lpxt4ze5pk",
+      "type": "QUIZ",
+      "title": "Quick quiz",
+      "content": "**1.** What does `node` with no arguments start?\n\n:::answer\nThe REPL, an interactive prompt that evaluates each line.\n:::\n\n**2.** What is the difference between `.mjs`, `.cjs` and `.js`?\n\n:::answer\n`.mjs` is always an ES module, `.cjs` is always CommonJS. A `.js` file follows the `\"type\"` field of the nearest `package.json` (CommonJS if it is absent).\n:::\n\n**3.** Which function call should you use to print an array of objects as a table?\n\n:::answer\n`console.table(array)`.\n:::\n\n**4.** What does a `debugger;` statement do when no debugger is attached?\n\n:::answer\nNothing. It only pauses the program when a debugger (DevTools or an attached inspector) is attached.\n:::\n\n**5.** Why does `import` fail in a `.js` file in a project without `package.json`?\n\n:::answer\nNode.js treats the file as CommonJS, and `import` statements are valid only in ES modules. Rename the file to `.mjs` or set `\"type\": \"module\"`.\n:::",
+      "order": 19,
+      "createdAt": "2026-12-23T13:16:50.461Z",
+      "updatedAt": "2026-12-23T13:17:15.565Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps4h001hw0lpt4cb39pk",
+      "type": "INTERVIEW",
+      "title": "Interview corner",
+      "content": "Typical questions (more in [Interview Q&A](/interview)):\n\n* What is Node.js, and how is it different from a browser? *A runtime built on V8 with file, network and process APIs instead of DOM APIs.*\n* What is the difference between CommonJS and ES modules? *`require` and `module.exports` versus `import` and `export`; static versus dynamic loading; ES modules are strict and support top-level `await`.*\n* How do you debug JavaScript? *Console methods for quick checks; breakpoints and the call stack in DevTools or an IDE for real problems; mention the Network panel for requests.*\n* What is `npm`? *The package manager and registry that comes with Node.js.*\n* What does `process.exit(1)` signal? *A non-zero exit code means failure to the shell and to CI.*",
+      "order": 20,
+      "createdAt": "2026-12-23T13:16:50.465Z",
+      "updatedAt": "2026-12-23T13:17:15.569Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps4l001iw0lp71f3gfx0",
+      "type": "KEY_POINTS",
+      "title": "Summary",
+      "content": "* You can run JavaScript in a browser or in Node.js. This course uses Node.js for the language and the browser for page-related features.\n* Install the LTS version of Node.js and check it with `node --version`. Use a code editor such as VS Code.\n* Run a file with `node file.js`, try expressions in the REPL, and use `--watch` while learning.\n* `.mjs` files are ES modules, `.cjs` files are CommonJS, and `.js` follows `package.json`.\n* DevTools (F12) has Console, Elements, Sources, Network, Application and Performance panels. Breakpoints and `debugger;` pause the program.\n* Learn `console.table`, `console.group` and `console.dir`, and stop guessing with logs once a breakpoint is faster.\n\nNext: [Your First JavaScript Program](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmy05prxr0002w0lpa66i35hb).",
+      "order": 21,
+      "createdAt": "2026-12-23T13:16:50.469Z",
+      "updatedAt": "2026-12-23T13:17:15.574Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps4o001jw0lpiih8mlce",
+      "type": "EXPLANATION",
+      "title": "References",
+      "content": "* [Node.js: Download and installation](https://nodejs.org/en/download)\n* [Node.js: Command-line options](https://nodejs.org/docs/latest/api/cli.html)\n* [Node.js: Modules, ECMAScript modules](https://nodejs.org/docs/latest/api/esm.html)\n* [Node.js: Console](https://nodejs.org/docs/latest/api/console.html)\n* [Chrome DevTools documentation](https://developer.chrome.com/docs/devtools)\n* [MDN: Console API](https://developer.mozilla.org/en-US/docs/Web/API/console)",
+      "order": 22,
+      "createdAt": "2026-12-23T13:16:50.472Z",
+      "updatedAt": "2026-12-23T13:17:15.577Z",
+      "subtopicId": "cmy05prxp0001w0lpr8e7qgl2"
+    },
+    {
+      "id": "cmy05ps4t001kw0lpedhidjnn",
+      "type": "EXPLANATION",
+      "title": "Why this matters",
+      "content": "Every program, however large, is built from a few very small ideas: statements that run in order, expressions that produce values, and text that the engine either accepts or rejects. If you know exactly what the engine does with one line, you can read any code and, more importantly, understand the error message when it refuses. This lesson walks through a first program line by line and teaches you to read the errors you will meet every day.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:16:50.477Z",
+      "updatedAt": "2026-12-23T13:17:15.583Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps4y001lw0lplhguezgy",
+      "type": "EXPLANATION",
+      "title": "Prerequisites",
+      "content": "* [Setting Up: Node, an Editor and DevTools](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmy05prxp0001w0lpr8e7qgl2): you can create a file and run it with `node`.",
+      "order": 2,
+      "createdAt": "2026-12-23T13:16:50.482Z",
+      "updatedAt": "2026-12-23T13:17:15.586Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps52001mw0lp41uqu52h",
+      "type": "EXPLANATION",
+      "title": "Statements and expressions",
+      "content": "A JavaScript program is a list of **statements**. The engine runs them from top to bottom, one after the other. A statement is an instruction: declare a variable, call a function, make a decision.\n\n```javascript no-run\nconst price = 20;           // a declaration statement\nconsole.log(price * 1.2);   // an expression statement: a function call\n```\n\nAn **expression** is a piece of code that produces a **value**: `20`, `price * 1.2`, `\"Hi\"`, `console.log(...)` (which produces `undefined`). Wherever the language expects a value, you may write any expression. This is why the argument of `console.log` can be a number, a calculation or another function call. The distinction becomes important later: some places accept only expressions, and some accept only statements.",
+      "order": 3,
+      "createdAt": "2026-12-23T13:16:50.486Z",
+      "updatedAt": "2026-12-23T13:17:15.591Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps55001nw0lp1ksex8hi",
+      "type": "EXPLANATION",
+      "title": "Output with console.log",
+      "content": "`console.log` is the function that prints to the terminal. It accepts any number of arguments and prints them separated by spaces, formatted for reading: strings without quotes, arrays and objects in a compact form.\n\n```javascript no-run\nconsole.log(\"Total:\", 24, true);   // Total: 24 true\n```\n\nText values are written in quotes, either `\"double\"` or `'single'`; the two are identical. Backticks create a **template literal**, which can contain expressions inside `${ }`: `` `Total: ${price * 1.2}` ``. Template literals are covered in the lesson on strings.",
+      "order": 4,
+      "createdAt": "2026-12-23T13:16:50.489Z",
+      "updatedAt": "2026-12-23T13:17:15.595Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps58001ow0lphmrwq8iv",
+      "type": "EXPLANATION",
+      "title": "Comments, semicolons and case",
+      "content": "* **Comments** are notes for humans, ignored by the engine: `// to the end of the line` and `/* across several lines */`. Write comments that explain **why**, not what the code obviously does.\n* **Semicolons** end statements. They are mostly optional, because of a rule called **automatic semicolon insertion** (ASI) that adds them where a line ends and the next line cannot continue it. ASI has three traps (see \"Common mistakes\"). This course uses semicolons everywhere, as most style guides and formatters do.\n* JavaScript is **case sensitive**. `price`, `Price` and `PRICE` are three different names, and `Console.log` does not exist.\n* **Identifiers** (the names of variables and functions) may contain letters, digits, `_` and `$`, cannot start with a digit and cannot be a **reserved word** such as `class` or `return`. The convention is `camelCase` for variables and functions and `PascalCase` for classes.",
+      "order": 5,
+      "createdAt": "2026-12-23T13:16:50.493Z",
+      "updatedAt": "2026-12-23T13:17:15.599Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5d001pw0lp6fvipbzy",
+      "type": "EXPLANATION",
+      "title": "Strict mode",
+      "content": "JavaScript's early design let many mistakes pass silently, for example assigning to a name that was never declared, which quietly created a global variable. Modern code uses **strict mode**, a stricter variant that turns such mistakes into errors. You get it automatically inside **ES modules** and inside **classes**. In an old-style script you switch it on with the directive `\"use strict\";` as the first statement of a file or function. A rule of thumb for the course: every sample runs as a module, so it is always strict.",
+      "order": 6,
+      "createdAt": "2026-12-23T13:16:50.497Z",
+      "updatedAt": "2026-12-23T13:17:15.602Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5h001qw0lpm2yxqbjz",
+      "type": "EXPLANATION",
+      "title": "Reading an error",
+      "content": "When code is invalid or fails, the engine stops and shows an **error** with a **type**, a **message** and a **stack trace** (the list of functions that were running, with file and line number). Three types account for most beginner errors:\n\n| Type | Meaning | Typical cause |\n|---|---|---|\n| `SyntaxError` | The text is not valid JavaScript, so nothing runs at all | A missing bracket, a stray character, a keyword in the wrong place |\n| `ReferenceError` | A name is used that does not exist | A typo in a variable name, a variable used outside its scope |\n| `TypeError` | A value is used in a way its type does not allow | Calling something that is not a function, reading a property of `null` or `undefined` |\n\nRead the message first, then the **first line of the stack trace that is in your file**: it names the exact file, line and column.",
+      "order": 7,
+      "createdAt": "2026-12-23T13:16:50.501Z",
+      "updatedAt": "2026-12-23T13:17:15.606Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5k001rw0lp8o02tdzh",
+      "type": "EXAMPLE",
+      "title": "Hello, with values",
+      "content": "",
+      "order": 8,
+      "createdAt": "2026-12-23T13:16:50.504Z",
+      "updatedAt": "2026-12-23T13:17:15.610Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5p001tw0lpvooys91p",
+      "type": "EXAMPLE",
+      "title": "A small program: tip calculator",
+      "content": "",
+      "order": 9,
+      "createdAt": "2026-12-23T13:16:50.509Z",
+      "updatedAt": "2026-12-23T13:17:15.615Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5u001vw0lpb6wzglts",
+      "type": "EXAMPLE",
+      "title": "Comments and case",
+      "content": "",
+      "order": 10,
+      "createdAt": "2026-12-23T13:16:50.514Z",
+      "updatedAt": "2026-12-23T13:17:15.620Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps5z001xw0lpijv1sihw",
+      "type": "EXAMPLE",
+      "title": "The three common errors",
+      "content": "",
+      "order": 11,
+      "createdAt": "2026-12-23T13:16:50.519Z",
+      "updatedAt": "2026-12-23T13:17:15.626Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps64001zw0lpghq42nj9",
+      "type": "EXAMPLE",
+      "title": "Strict mode turns a silent mistake into an error",
+      "content": "",
+      "order": 12,
+      "createdAt": "2026-12-23T13:16:50.524Z",
+      "updatedAt": "2026-12-23T13:17:15.631Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6b0022w0lpstc3i3bs",
+      "type": "EXAMPLE",
+      "title": "Automatic semicolon insertion bites",
+      "content": "",
+      "order": 13,
+      "createdAt": "2026-12-23T13:16:50.531Z",
+      "updatedAt": "2026-12-23T13:17:15.638Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6f0024w0lpm1my3ber",
+      "type": "MISTAKES",
+      "title": "Common mistakes and gotchas",
+      "content": "**A line break after `return`** (see above) returns `undefined` silently.\n\n**A line starting with `(`, `[` or a backtick, after a line without a semicolon.** ASI does not insert a semicolon when the next line can continue the previous one. This code\n\n```text\nconst a = 1\n[a, 2].forEach(n => console.log(n))\n```\n\nis read as `const a = 1[a, 2].forEach(...)`, and fails with `TypeError: Cannot read properties of undefined`. Using semicolons removes the whole class of problem.\n\n**Calling a function without parentheses.** `console.log` is the function; `console.log()` calls it. Writing `Math.random` instead of `Math.random()` gives you the function itself, not a number.\n\n**Wrong case.** `Console.log`, `math.random()` and `Json.parse` all fail. The standard names are `console`, `Math` and `JSON`.\n\n**Quotes that do not match.** `\"text'` never closes. The editor's colouring usually shows the problem immediately.\n\n**Reading only the last line of an error.** The message and the first stack line that points to your own file carry the answer.\n\n**Treating `undefined` as an error message.** `undefined` is a normal value that means \"nothing here yet\". It becomes a problem only when you use it as if it were an object or a function.",
+      "order": 14,
+      "createdAt": "2026-12-23T13:16:50.535Z",
+      "updatedAt": "2026-12-23T13:17:15.644Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6j0025w0lplx0k4ike",
+      "type": "UNDER_THE_HOOD",
+      "title": "Under the hood",
+      "content": "When a file is loaded, the engine does two things before it runs any code. First it **parses** the whole file. If a `SyntaxError` is found, the program does not run at all, not even the lines before the mistake. That is why a missing bracket on line 80 prevents line 1 from printing. Then it runs the statements. A `ReferenceError` or `TypeError` happens only when execution reaches that line, so earlier lines have already produced their output.\n\nASI is a rule of the **parser**, not something that runs. It inserts a semicolon when it meets a token that is not allowed by the grammar and a line break comes before it, when it meets `}` or the end of the file, and in a few restricted places such as after `return`. The output of a program is therefore decided before it starts.\n\nA **stack trace** is a snapshot of the **call stack** at the moment an error object was created. Each line is a function that had been called and not yet finished, with its location in the source. The topmost line is the function where the error happened.\n\n`console.log` itself is not part of the language. It is provided by the host. In Node.js it writes text to the process's standard output stream, and in a browser it adds an entry to the DevTools console.",
+      "order": 15,
+      "createdAt": "2026-12-23T13:16:50.539Z",
+      "updatedAt": "2026-12-23T13:17:15.647Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6m0026w0lpahtv6a3b",
+      "type": "BEST_PRACTICES",
+      "title": "Best practices",
+      "content": "* Use `const` by default, and let the next lesson explain when to choose something else.\n* End statements with semicolons, and let a formatter such as Prettier add them for you.\n* Use descriptive names in `camelCase`. A name that explains itself needs no comment.\n* Convert input explicitly (`Number(text)`) instead of relying on automatic conversion.\n* Write modules (ES modules), so that strict mode is on without extra work.\n* Read the error message and the first stack line in your own file before changing any code.\n* Print the **value and its type** when you debug: `console.log(value, typeof value)`.",
+      "order": 16,
+      "createdAt": "2026-12-23T13:16:50.542Z",
+      "updatedAt": "2026-12-23T13:17:15.650Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6q0027w0lpznm0mlyr",
+      "type": "PRACTICE",
+      "title": "Practice",
+      "content": "**Exercise 1.** Print your name and the number of lessons in this course (66) on one line, separated by a space, using a single `console.log` call.\n\n:::solution\n```javascript\nconsole.log(\"Ada\", 66);\n```\n```output\nAda 66\n```\n:::\n\n**Exercise 2.** The program below has three mistakes. Find and fix them, then run it.\n\n```text\nconst Price = 20\nconsole.log(\"Total:\", price * 1.2\n```\n\n:::hint\nLook at the case of the name, and count the brackets.\n:::\n\n:::solution\n```javascript\nconst price = 20;\nconsole.log(\"Total:\", price * 1.2);\n```\n```output\nTotal: 24\n```\n`Price` and `price` are different names, and the call was missing its closing parenthesis. The missing semicolon is not an error, but is good style.\n:::\n\n**Exercise 3.** Write a program that takes a temperature in Celsius from the command line and prints it in Fahrenheit with one decimal, for example `37` gives `98.6`.\n\n:::hint\nFahrenheit is Celsius times 9 / 5 plus 32. Convert the argument with `Number`.\n:::\n\n:::solution\n```javascript args=\"37\"\nconst celsius = Number(process.argv[2]);\nconst fahrenheit = (celsius * 9) / 5 + 32;\nconsole.log(`${celsius} C = ${fahrenheit.toFixed(1)} F`);\n```\n```output\n37 C = 98.6 F\n```\n:::\n\n**Exercise 4.** Predict what this prints, then check.\n\n```javascript\nfunction total() {\n  return\n    1 + 2;\n}\nconsole.log(total());\n```\n\n:::solution\n```javascript\nfunction total() {\n  return\n    1 + 2;\n}\nconsole.log(total());\n```\n```output\nundefined\n```\nThe line break after `return` ends the statement, so the addition is never executed.\n:::\n\n**Exercise 5.** Make each of these produce the error type named in brackets and print `name: message` for each one: `[ReferenceError]`, `[TypeError]`, `[RangeError]`. Use `try` and `catch`.\n\n:::solution\n```javascript\nconst attempts = [\n  () => notDeclared,\n  () => undefined.property,\n  () => (1.5).toFixed(101),\n];\nfor (const attempt of attempts) {\n  try {\n    attempt();\n  } catch (error) {\n    console.log(`${error.name}: ${error.message}`);\n  }\n}\n```\n```output\nReferenceError: notDeclared is not defined\nTypeError: Cannot read properties of undefined (reading 'property')\nRangeError: toFixed() digits argument must be between 0 and 100\n```\n:::",
+      "order": 17,
+      "createdAt": "2026-12-23T13:16:50.546Z",
+      "updatedAt": "2026-12-23T13:17:15.655Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6u0028w0lpzjd0xzom",
+      "type": "QUIZ",
+      "title": "Quick quiz",
+      "content": "**1.** What is the difference between a statement and an expression?\n\n:::answer\nAn expression produces a value (`2 + 3`, a function call). A statement performs an action (a declaration, a loop, an `if`). An expression can also stand on its own as a statement.\n:::\n\n**2.** What is the result of `typeof Console` if only `console` exists?\n\n:::answer\n`\"undefined\"`. Names are case sensitive, and `typeof` does not throw for names that do not exist.\n:::\n\n**3.** Why does a `SyntaxError` on line 50 stop line 1 from running?\n\n:::answer\nThe file is parsed completely before any of it runs. A syntax error means the program is invalid, so none of it is executed.\n:::\n\n**4.** What does `1 + 2 + \"3\"` give, and what does `\"1\" + 2 + 3` give?\n\n:::answer\n`\"33\"` and `\"123\"`. Evaluation is left to right. `1 + 2` is `3`, then `3 + \"3\"` joins to text. In the second case the first operand is text, so everything after it joins.\n:::\n\n**5.** Which type of error is `undefined.name`?\n\n:::answer\nA `TypeError`: `Cannot read properties of undefined (reading 'name')`.\n:::",
+      "order": 18,
+      "createdAt": "2026-12-23T13:16:50.550Z",
+      "updatedAt": "2026-12-23T13:17:15.660Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps6x0029w0lpgv8pukfp",
+      "type": "INTERVIEW",
+      "title": "Interview corner",
+      "content": "Typical questions (more in [Interview Q&A](/interview)):\n\n* What is strict mode and why use it? *It turns silent mistakes (undeclared assignments, duplicate parameter names, assigning to read-only properties) into errors, and ES modules and classes use it automatically.*\n* What is automatic semicolon insertion? *A parser rule that inserts semicolons at certain line breaks; know the `return` trap and the line-starting-with-bracket trap.*\n* What is the difference between `ReferenceError` and `TypeError`? *Missing name versus a value used in a way its type does not allow.*\n* What is the difference between `undefined` and `null`? *Covered in detail in the types lesson: `undefined` is the absence of a value by default, `null` is a deliberate empty value.*\n* How do you read a stack trace? *From the message and the first frame in your own code; later frames show who called it.*",
+      "order": 19,
+      "createdAt": "2026-12-23T13:16:50.553Z",
+      "updatedAt": "2026-12-23T13:17:15.664Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps71002aw0lpa2y3ahi0",
+      "type": "KEY_POINTS",
+      "title": "Summary",
+      "content": "* A program is a list of statements run in order. Expressions produce values.\n* `console.log(...)` prints any number of values. Template literals (`${...}`) build text with values.\n* JavaScript is case sensitive. Use `camelCase` names, and avoid reserved words.\n* Semicolons are optional because of ASI, which has traps. Use them, and keep `return` values on the `return` line.\n* ES modules and classes are strict by default. Strict mode turns silent mistakes into errors.\n* `SyntaxError` means the file is invalid and nothing runs. `ReferenceError` means an unknown name. `TypeError` means a value was used wrongly.\n\nNext: [Variables and Scope](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmxohux9f00017bn0irlix3dm), how to store values and where they are visible.",
+      "order": 20,
+      "createdAt": "2026-12-23T13:16:50.557Z",
+      "updatedAt": "2026-12-23T13:17:15.667Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps74002bw0lplxbk3v8y",
+      "type": "EXPLANATION",
+      "title": "References",
+      "content": "* [MDN: Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)\n* [MDN: Lexical grammar, automatic semicolon insertion](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#automatic_semicolon_insertion)\n* [MDN: Strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode)\n* [MDN: Control flow and error handling](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)\n* [ECMA-262: Automatic Semicolon Insertion](https://tc39.es/ecma262/#sec-automatic-semicolon-insertion)",
+      "order": 21,
+      "createdAt": "2026-12-23T13:16:50.560Z",
+      "updatedAt": "2026-12-23T13:17:15.671Z",
+      "subtopicId": "cmy05prxr0002w0lpa66i35hb"
+    },
+    {
+      "id": "cmy05ps79002cw0lph7lc0z94",
+      "type": "EXPLANATION",
+      "title": "Why this matters",
+      "content": "Variables are how a program remembers anything, and **scope** decides where a name can be seen. Almost every confusing JavaScript bug in beginner code is a scope bug: a name that is `undefined` when you expected a value, a loop that captures the wrong number, a variable that changed where nobody expected it. Modern JavaScript has three ways to declare a variable (`const`, `let` and the older `var`), and choosing correctly takes one simple rule that this lesson explains.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:16:50.565Z",
+      "updatedAt": "2026-12-23T13:17:15.677Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7d002dw0lpzcghxb9v",
+      "type": "EXPLANATION",
+      "title": "Prerequisites",
+      "content": "* [Your First JavaScript Program](/topics/cmxohux6t00007bn0h3st0jfr/subtopics/cmy05prxr0002w0lpa66i35hb): you know statements, expressions and how to read an error.",
+      "order": 2,
+      "createdAt": "2026-12-23T13:16:50.569Z",
+      "updatedAt": "2026-12-23T13:17:15.681Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7g002ew0lpwt87e2gx",
+      "type": "EXPLANATION",
+      "title": "Declaring variables",
+      "content": "A **declaration** creates a name. An **initialization** gives it a first value. Usually you do both at once:\n\n```text\nconst maxAttempts = 3;   // cannot be reassigned\nlet score = 0;           // can be reassigned\nvar legacy = \"avoid\";    // the old way, see below\n```\n\n* **`const`** creates a binding that **cannot be reassigned**. It must be initialized where it is declared.\n* **`let`** creates a binding that **can be reassigned**. Without an initial value it holds `undefined`.\n* **`var`** is the original keyword from 1995. It has confusing rules (function scope, hoisting with an initial value of `undefined`, redeclaration allowed), and modern code does not use it. You need to know `var` to read old code and to answer interview questions.\n\n**The rule:** use `const` by default. Switch to `let` only when the value must change. Do not use `var`.\n\n`const` does not make a **value** unchangeable, only the **binding**. A `const` that holds an object still lets you change the object's properties, because the variable keeps pointing at the same object. Making the value itself unchangeable is a separate tool (`Object.freeze`, covered later).",
+      "order": 3,
+      "createdAt": "2026-12-23T13:16:50.572Z",
+      "updatedAt": "2026-12-23T13:17:15.684Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7j002fw0lpdw222d60",
+      "type": "EXPLANATION",
+      "title": "Scope",
+      "content": "**Scope** is the region of code in which a name is visible. JavaScript has these kinds:\n\n* **Block scope:** a block is the code between `{` and `}`, for example the body of an `if` or a loop. `let` and `const` exist only inside the block in which they are declared.\n* **Function scope:** a function's parameters and the variables declared inside it are visible only inside that function. `var` is scoped to the whole function and ignores blocks.\n* **Module scope:** in an ES module, top-level declarations are visible in that file only. Other files see only what is exported.\n* **Global scope:** names defined by the host everywhere, such as `console` and `Math`. All of them live on one object, `globalThis`.\n\nScopes **nest**. When code uses a name, the engine looks in the current scope first, then in the scope around it, and so on outward until it finds the name or reaches the global scope. This chain is called the **scope chain**. The inner scope can read the outer scope's variables, and the outer scope cannot see the inner scope's.\n\nA name that is declared in an inner scope with the same name as one in an outer scope **shadows** it: inside the inner scope the outer one is hidden, and it is untouched once you leave.",
+      "order": 4,
+      "createdAt": "2026-12-23T13:16:50.575Z",
+      "updatedAt": "2026-12-23T13:17:15.689Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7n002gw0lpkxmukff3",
+      "type": "EXPLANATION",
+      "title": "Hoisting and the temporal dead zone",
+      "content": "Before running any scope, the engine looks through it and registers every declaration. This is called **hoisting**. The effects differ by kind:\n\n| Declaration | Usable before its line? | What you get |\n|---|---|---|\n| `var` | Yes | `undefined` (the name exists, the value is not assigned yet) |\n| `let`, `const` | No | A `ReferenceError`. The span from the start of the scope to the declaration is the **temporal dead zone** (TDZ) |\n| `function name() {}` | Yes | The complete function |\n| `class` | No | The TDZ, like `let` |\n\nThe temporal dead zone is a feature: reading a variable before it has a value is almost always a bug, and the error points straight at it. Declare variables before you use them, and none of this matters in practice.",
+      "order": 5,
+      "createdAt": "2026-12-23T13:16:50.579Z",
+      "updatedAt": "2026-12-23T13:17:15.693Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7q002hw0lpap152e88",
+      "type": "EXPLANATION",
+      "title": "Loops and closures",
+      "content": "A `let` in the header of a `for` loop creates a **new binding for every iteration**, so a function created inside the loop remembers its own value. A `var` is a single variable for the whole function, shared by every iteration. This is the famous loop trap, and it is the main reason `let` was added.",
+      "order": 6,
+      "createdAt": "2026-12-23T13:16:50.582Z",
+      "updatedAt": "2026-12-23T13:17:15.696Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7u002iw0lpnm4lo18k",
+      "type": "EXAMPLE",
+      "title": "Block scope and function scope",
+      "content": "",
+      "order": 7,
+      "createdAt": "2026-12-23T13:16:50.586Z",
+      "updatedAt": "2026-12-23T13:17:15.700Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps7y002kw0lp77l5nqjn",
+      "type": "EXAMPLE",
+      "title": "const and let",
+      "content": "",
+      "order": 8,
+      "createdAt": "2026-12-23T13:16:50.590Z",
+      "updatedAt": "2026-12-23T13:17:15.705Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps83002mw0lpeaj2v5hs",
+      "type": "EXAMPLE",
+      "title": "Freezing a value",
+      "content": "",
+      "order": 9,
+      "createdAt": "2026-12-23T13:16:50.595Z",
+      "updatedAt": "2026-12-23T13:17:15.711Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps88002ow0lp47qp6bnr",
+      "type": "EXAMPLE",
+      "title": "Reading names before their declaration",
+      "content": "",
+      "order": 10,
+      "createdAt": "2026-12-23T13:16:50.600Z",
+      "updatedAt": "2026-12-23T13:17:15.716Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8c002qw0lp6y4ht6ut",
+      "type": "EXAMPLE",
+      "title": "Shadowing",
+      "content": "",
+      "order": 11,
+      "createdAt": "2026-12-23T13:16:50.604Z",
+      "updatedAt": "2026-12-23T13:17:15.722Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8h002sw0lppbqhpjqd",
+      "type": "EXAMPLE",
+      "title": "The loop trap",
+      "content": "",
+      "order": 12,
+      "createdAt": "2026-12-23T13:16:50.609Z",
+      "updatedAt": "2026-12-23T13:17:15.728Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8o002uw0lp263wmlsp",
+      "type": "EXAMPLE",
+      "title": "Redeclaration, module scope and the global object",
+      "content": "",
+      "order": 13,
+      "createdAt": "2026-12-23T13:16:50.616Z",
+      "updatedAt": "2026-12-23T13:17:15.733Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8t002ww0lp3zghuy4r",
+      "type": "MISTAKES",
+      "title": "Common mistakes and gotchas",
+      "content": "**Using a variable before it is declared.** With `let` and `const` this throws `Cannot access 'x' before initialization`. With `var` it silently gives `undefined`, which hides the bug until something fails later.\n\n**Thinking `const` means \"deeply constant\".** It prevents reassignment of the name only. Use `Object.freeze` (shallow) or a copy-on-change style when you need protection.\n\n**`var` in loops with callbacks.** The result is the same number for every callback (see \"The loop trap\"). Use `let`.\n\n**Forgetting the declaration keyword.** `count = 0;` in sloppy mode creates a global variable by accident. In modules, and in any strict code, it throws a `ReferenceError`. Always declare.\n\n**Shadowing by accident.** Declaring `const name = ...` inside a function hides an outer `name` with the same spelling, and the outer one is never updated. Descriptive names reduce collisions.\n\n**Using `let` when `const` would do.** It is not an error, but every `let` tells the reader \"this changes\", so a needless one adds noise.\n\n**Declaring everything at the top \"like in C\".** Declare each variable as close as possible to where it is first used, in the smallest scope that works.",
+      "order": 14,
+      "createdAt": "2026-12-23T13:16:50.621Z",
+      "updatedAt": "2026-12-23T13:17:15.738Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8w002xw0lpxic5u2d2",
+      "type": "UNDER_THE_HOOD",
+      "title": "Under the hood",
+      "content": "When the engine runs a piece of code it first creates an **execution context** for it, which holds the scope's variables in a structure called an **environment** (a lexical environment in the specification). An environment is a table of names and values plus a link to the **outer environment**. That link is how the scope chain works: a name that is not in the current table is looked up in the outer one, and so on to the end.\n\nIn the first phase (the **creation phase**) the engine fills the table with all declarations of that scope. A `var` gets an initial value of `undefined`. A function declaration gets its function. A `let` or `const` gets a special **uninitialized** marker. Reading a name with that marker throws, which is the temporal dead zone. In the second phase the code runs line by line, and a `let` or `const` line replaces the marker with the real value.\n\nA `for (let ...)` loop creates a fresh environment for each iteration and copies the loop variable into it, which is why a function created in an iteration keeps that iteration's value alive. An environment lives as long as something can still reach it. A function that you return from another function keeps a reference to the environment it was created in, which is the mechanism behind **closures**. The garbage collector frees an environment when nothing refers to it any more.\n\nAt the top level of a CommonJS file Node.js wraps your code in a function, so even `var` does not become global there. In a browser's classic script, a top-level `var` and function declaration are added to the global object, which is one more reason to prefer modules.",
+      "order": 15,
+      "createdAt": "2026-12-23T13:16:50.624Z",
+      "updatedAt": "2026-12-23T13:17:15.742Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps8z002yw0lp6pzh4k97",
+      "type": "BEST_PRACTICES",
+      "title": "Best practices",
+      "content": "* Use `const` by default, `let` when the value must change, and `var` never.\n* Declare a variable **where it is first used** and in the **smallest scope** that works.\n* Give variables **descriptive names**. Avoid one-letter names except for short loop counters such as `i`.\n* Use names that tell the type or role: `isReady`, `userList`, `MAX_RETRIES` for a true constant.\n* Avoid shadowing names from an outer scope unless it is deliberate.\n* Do not rely on hoisting: declare before use, and place function declarations before they are called when you can.\n* Do not create globals: every top-level name in a module is private to the file by default.\n* Turn on a linter rule such as `prefer-const` and `no-var` and let the tool enforce the habits above.",
+      "order": 16,
+      "createdAt": "2026-12-23T13:16:50.627Z",
+      "updatedAt": "2026-12-23T13:17:15.746Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps94002zw0lpx89jhmct",
+      "type": "PRACTICE",
+      "title": "Practice",
+      "content": "**Exercise 1.** Declare a constant `course` with the value `\"JavaScript\"` and a variable `lessonsDone` that starts at 0 and is increased by 3. Print `JavaScript: 3 lessons done`.\n\n:::solution\n```javascript\nconst course = \"JavaScript\";\nlet lessonsDone = 0;\nlessonsDone += 3;\nconsole.log(`${course}: ${lessonsDone} lessons done`);\n```\n```output\nJavaScript: 3 lessons done\n```\n:::\n\n**Exercise 2.** Predict what each line prints, then check.\n\n```javascript no-run\nconsole.log(a);\nvar a = 1;\nconsole.log(typeof b);\nlet b = 2;\n```\n\n:::solution\nThe first line prints `undefined` (hoisted `var`). The second line throws a `ReferenceError`, because even `typeof` cannot be used on a name in its temporal dead zone.\n\n```javascript\nconsole.log(a);\nvar a = 1;\ntry {\n  console.log(typeof b);\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\nlet b = 2;\n```\n```output\nundefined\nReferenceError: Cannot access 'b' before initialization\n```\n`typeof` is normally safe for undeclared names, but not for names in the dead zone.\n:::\n\n**Exercise 3.** Fix the loop so that it prints 0, 1, 2 when the functions are called later.\n\n```javascript\nconst callbacks = [];\nfor (var i = 0; i < 3; i++) {\n  callbacks.push(() => i);\n}\nconsole.log(callbacks.map((fn) => fn()));\n```\n\n:::hint\nChange one keyword.\n:::\n\n:::solution\n```javascript\nconst callbacks = [];\nfor (let i = 0; i < 3; i++) {\n  callbacks.push(() => i);\n}\nconsole.log(callbacks.map((fn) => fn()));\n```\n```output\n[ 0, 1, 2 ]\n```\n:::\n\n**Exercise 4.** What does this print? Explain which variable each `console.log` sees.\n\n```javascript\nconst x = \"outer\";\nfunction show() {\n  const x = \"inner\";\n  if (true) {\n    const x = \"block\";\n  }\n  console.log(x);\n}\nshow();\nconsole.log(x);\n```\n\n:::solution\n```javascript\nconst x = \"outer\";\nfunction show() {\n  const x = \"inner\";\n  if (true) {\n    const x = \"block\";\n  }\n  console.log(x);\n}\nshow();\nconsole.log(x);\n```\n```output\ninner\nouter\n```\nThe `block` variable exists only inside the `if` and is never printed. Inside `show` the nearest `x` is the function's own.\n:::\n\n**Exercise 5.** Create a frozen configuration object `{ retries: 3, labels: [\"a\", \"b\"] }`. Show that you cannot change `retries`, but that `labels.push(\"c\")` still works. Then explain how to make the array safe too.\n\n:::solution\n```javascript\nconst config = Object.freeze({ retries: 3, labels: [\"a\", \"b\"] });\n\ntry {\n  config.retries = 5;\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n\nconfig.labels.push(\"c\");\nconsole.log(config);\n\nconst deep = Object.freeze({ retries: 3, labels: Object.freeze([\"a\", \"b\"]) });\ntry {\n  deep.labels.push(\"c\");\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n```\n```output\nTypeError: Cannot assign to read only property 'retries' of object '#<Object>'\n{ retries: 3, labels: [ 'a', 'b', 'c' ] }\nTypeError: Cannot add property 2, object is not extensible\n```\nFreezing is shallow, so freeze nested objects and arrays too, or use a helper that freezes recursively.\n:::",
+      "order": 17,
+      "createdAt": "2026-12-23T13:16:50.632Z",
+      "updatedAt": "2026-12-23T13:17:15.749Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps970030w0lpphjlfo80",
+      "type": "QUIZ",
+      "title": "Quick quiz",
+      "content": "**1.** Which of `const`, `let` and `var` is function scoped?\n\n:::answer\n`var`. `let` and `const` are block scoped.\n:::\n\n**2.** Can you change a property of an object stored in a `const`?\n\n:::answer\nYes. `const` prevents reassigning the variable, not mutating the object it points to.\n:::\n\n**3.** What is printed by `console.log(x); var x = 5;`?\n\n:::answer\n`undefined`. The declaration is hoisted and initialized with `undefined`, and the assignment `5` happens on the next line.\n:::\n\n**4.** What is the temporal dead zone?\n\n:::answer\nThe part of a scope between its start and the line that declares a `let`, `const` or `class` name. Reading the name in that span throws a `ReferenceError`.\n:::\n\n**5.** Why do closures in a `for (var ...)` loop all see the same value?\n\n:::answer\n`var` creates a single variable for the whole function, so every closure shares it and sees its final value after the loop. `let` makes a new variable per iteration.\n:::",
+      "order": 18,
+      "createdAt": "2026-12-23T13:16:50.635Z",
+      "updatedAt": "2026-12-23T13:17:15.753Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps9a0031w0lpshr92msu",
+      "type": "INTERVIEW",
+      "title": "Interview corner",
+      "content": "Typical questions (more in [Interview Q&A](/interview)):\n\n* What is the difference between `var`, `let` and `const`? (Fresher, very common.) *Scope (function versus block), hoisting behaviour, reassignment, redeclaration; end with \"use `const` by default\".*\n* What is hoisting? *Declarations are registered before code runs; `var` gets `undefined`, function declarations get the whole function, `let` and `const` are in the temporal dead zone.*\n* What is the temporal dead zone? *The span before a `let`/`const` is initialised, where access throws.*\n* What is a closure, and what is the classic `var` loop problem? *A function with access to its outer variables; with `var` all closures share one variable.*\n* Does `const` make an object immutable? *No. Only the binding; use `Object.freeze` for shallow immutability.*\n* What is lexical scope? *Scope is decided by where code is written, not where it is called from.*",
+      "order": 19,
+      "createdAt": "2026-12-23T13:16:50.638Z",
+      "updatedAt": "2026-12-23T13:17:15.759Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps9d0032w0lp02xpoxlo",
+      "type": "KEY_POINTS",
+      "title": "Summary",
+      "content": "* Use `const` by default, `let` when a value must change, and avoid `var`.\n* `let` and `const` are block scoped; `var` is function scoped; module-level names are private to the file.\n* Scopes nest, and a name is looked up from the inner scope outward. An inner name can shadow an outer one.\n* Hoisting registers declarations first: `var` starts as `undefined`, `let` and `const` are unusable until their line (the temporal dead zone), function declarations are fully available.\n* `const` stops reassignment, not mutation. `Object.freeze` is shallow.\n* `let` in a loop header gives every iteration its own variable, which fixes the old `var` closure trap.\n\nNext: Types, Values and Coercion, covering what the values you store actually are.",
+      "order": 20,
+      "createdAt": "2026-12-23T13:16:50.641Z",
+      "updatedAt": "2026-12-23T13:17:15.762Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
+    },
+    {
+      "id": "cmy05ps9h0033w0lpc4thys0a",
+      "type": "EXPLANATION",
+      "title": "References",
+      "content": "* [MDN: Variables (guide)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables)\n* [MDN: let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let), [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const), [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)\n* [MDN: Hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)\n* [MDN: Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)\n* [ECMA-262: Executable Code and Execution Contexts](https://tc39.es/ecma262/#sec-executable-code-and-execution-contexts)",
+      "order": 21,
+      "createdAt": "2026-12-23T13:16:50.645Z",
+      "updatedAt": "2026-12-23T13:17:15.766Z",
+      "subtopicId": "cmxohux9f00017bn0irlix3dm"
     }
   ],
   "codeExample": [
@@ -15408,17 +16271,6 @@
       "order": 1,
       "createdAt": "2026-12-15T09:21:15.909Z",
       "contentBlockId": "cmxohs0hu001h2on0zfuxqyf7"
-    },
-    {
-      "id": "cmxohuxau00037bn0d1qeltt1",
-      "title": "Compare declaration scope",
-      "code": "function showScope() {\n    if (true) {\n        var functionScoped = \"visible\";\n        let blockScoped = \"inside block\";\n        console.log(blockScoped);\n    }\n\n    console.log(functionScoped);\n}\n\nshowScope();",
-      "language": "javascript",
-      "output": "inside block\nvisible",
-      "explanation": "The let binding is limited to the if block; the var binding belongs to the function.",
-      "order": 1,
-      "createdAt": "2026-12-15T09:23:31.734Z",
-      "contentBlockId": "cmxohuxad00027bn01y23qiv9"
     },
     {
       "id": "cmxohuxbs00067bn0sj70ze1r",
@@ -20633,6 +21485,270 @@
       "order": 1,
       "createdAt": "2026-12-23T12:17:21.692Z",
       "contentBlockId": "cmy03lafu00gvc0lpw6g6x89i"
+    },
+    {
+      "id": "cmy05qbc60004n4lp1uez2zmr",
+      "title": "Which host am I in?",
+      "code": "console.log(typeof window);\nconsole.log(typeof document);\nconsole.log(typeof process);\nconsole.log(typeof globalThis);\nconsole.log(typeof setTimeout);",
+      "language": "javascript",
+      "output": "undefined\nundefined\nobject\nobject\nfunction",
+      "explanation": "This sample runs in Node.js. `window` and `document` do not exist here, because they belong to browsers. `process` belongs to Node.js. `globalThis` (ES2020) is the one name for the global object everywhere, and `setTimeout` is provided by both. In a browser the first four lines would print `object`, `object`, `undefined`, `object`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.366Z",
+      "contentBlockId": "cmy05prz7000bw0lpbk1ceuir"
+    },
+    {
+      "id": "cmy05qbce0005n4lplbbzwn8g",
+      "title": "Types belong to values",
+      "code": "let thing = 42;\nconsole.log(thing, typeof thing);\n\nthing = \"forty-two\";\nconsole.log(thing, typeof thing);\n\nthing = [4, 2];\nconsole.log(thing, typeof thing);\n\nthing = null;\nconsole.log(thing, typeof thing);",
+      "language": "javascript",
+      "output": "42 number\nforty-two string\n[ 4, 2 ] object\nnull object",
+      "explanation": "The same variable holds a number, a string, an array and null in turn. `typeof` reports the type of the current **value**. Arrays and `null` both report `object`, which is a long-standing quirk covered in the lesson on types.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.374Z",
+      "contentBlockId": "cmy05przf000dw0lpjd6evwnr"
+    },
+    {
+      "id": "cmy05qbck0006n4lpp8c6njux",
+      "title": "Default sort compares text",
+      "code": "const numbers = [10, 9, 1, 100];\nconsole.log(numbers.sort());\nconsole.log([10, 9, 1, 100].sort((a, b) => a - b));",
+      "language": "javascript",
+      "output": "[ 1, 10, 100, 9 ]\n[ 1, 9, 10, 100 ]",
+      "explanation": "Without arguments, `sort` converts items to strings and compares them as text, so `\"10\"` comes before `\"9\"`. To sort numbers, pass a comparison function. Many JavaScript surprises have this shape: a rule that makes sense from the history of the language and looks odd when you meet it unprepared.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.380Z",
+      "contentBlockId": "cmy05przm000fw0lpasx2n8r7"
+    },
+    {
+      "id": "cmy05qbcq0007n4lpep279o7u",
+      "title": "Check that a feature exists before using it",
+      "code": "const features = {\n  \"Array.prototype.at (ES2022)\": typeof [].at,\n  \"Object.groupBy (ES2024)\": typeof Object.groupBy,\n  \"Promise.try (ES2025)\": typeof Promise.try,\n  \"Set.prototype.union (ES2025)\": typeof Set.prototype.union,\n  \"Array.fromAsync (ES2026)\": typeof Array.fromAsync,\n};\n\nfor (const [name, kind] of Object.entries(features)) {\n  console.log(`${name}: ${kind === \"function\" ? \"available\" : \"missing\"}`);\n}",
+      "language": "javascript",
+      "output": "Array.prototype.at (ES2022): available\nObject.groupBy (ES2024): available\nPromise.try (ES2025): available\nSet.prototype.union (ES2025): available\nArray.fromAsync (ES2026): available",
+      "explanation": "On a current Node.js release every line says `available`. On an older runtime some of them would say `missing`. Checking with `typeof` is the safe way to probe, because reading an undefined global name directly throws an error, while `typeof` never does.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.386Z",
+      "contentBlockId": "cmy05przr000hw0lp4nmq5n9c"
+    },
+    {
+      "id": "cmy05qbge0008n4lp9gn1pod4",
+      "title": "Command-line arguments",
+      "code": "const names = process.argv.slice(2);\nconsole.log(names);\nconsole.log(`Hello, ${names.join(\" \")}!`);",
+      "language": "javascript",
+      "output": "[ 'Ada', 'Lovelace' ]\nHello, Ada Lovelace!",
+      "explanation": "`process.argv` is an array with the path of Node.js, the path of your script, and then the arguments you typed after the file name. `slice(2)` keeps only your arguments.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.518Z",
+      "contentBlockId": "cmy05ps320010w0lpsqm7875x"
+    },
+    {
+      "id": "cmy05qbgk0009n4lpq2berbae",
+      "title": "Reading standard input",
+      "code": "const chunks = [];\nfor await (const chunk of process.stdin) chunks.push(chunk);\nconsole.log(`Hello, ${Buffer.concat(chunks).toString().trim()}!`);",
+      "language": "javascript",
+      "output": "Hello, Ada!",
+      "explanation": "Standard input is a stream. `for await` reads it chunk by chunk, which is explained in the lessons on async iteration. Top-level `await` works because this file is an ES module. You can try it with `echo Ada | node hello.mjs`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.524Z",
+      "contentBlockId": "cmy05ps370012w0lpoyw1tq42"
+    },
+    {
+      "id": "cmy05qbgp000an4lpr4xecowb",
+      "title": "Module facts",
+      "code": "import path from \"node:path\";\n\nconsole.log(path.basename(import.meta.filename));\nconsole.log(typeof import.meta.url, import.meta.url.startsWith(\"file:///\"));\nconsole.log(typeof require, typeof module, typeof __filename);",
+      "language": "javascript",
+      "output": "main.mjs\nstring true\nundefined undefined undefined",
+      "explanation": "`import.meta` holds information about the current ES module. In ES modules the CommonJS names `require`, `module` and `__filename` do not exist, so `typeof` reports `undefined`. The file is called `main.mjs` here only because of the way these lessons are verified.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.529Z",
+      "contentBlockId": "cmy05ps3d0014w0lpwr4oqap4"
+    },
+    {
+      "id": "cmy05qbgv000bn4lpjg5s5ros",
+      "title": "A CommonJS script",
+      "code": "console.log(typeof require, typeof module, typeof exports);\nconsole.log(this === module.exports);",
+      "language": "javascript",
+      "output": "function object object\ntrue",
+      "explanation": "A `.cjs` file is a classic Node.js script, and `require`, `module` and `exports` exist. Node.js wraps every CommonJS file in a function, and at the top level `this` is the same object as `module.exports`. In an ES module, top-level `this` is `undefined`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.535Z",
+      "contentBlockId": "cmy05ps3i0016w0lp9k0mui4a"
+    },
+    {
+      "id": "cmy05qbh2000cn4lpl9w78cpc",
+      "title": "Fail early on an old runtime",
+      "code": "const major = Number(process.versions.node.split(\".\")[0]);\n\nif (major < 22) {\n  throw new Error(`Node 22 or newer is required, found ${process.versions.node}`);\n}\nconsole.log(\"Node.js is new enough\");",
+      "language": "javascript",
+      "output": "Node.js is new enough",
+      "explanation": "A guard like this at the start of a script gives a clear message instead of a confusing failure later.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.542Z",
+      "contentBlockId": "cmy05ps3n0018w0lptjnwtp8a"
+    },
+    {
+      "id": "cmy05qbh7000dn4lpvppi0i8s",
+      "title": "table, group, dir and format strings",
+      "code": "console.table([\n  { id: 1, title: \"Variables\" },\n  { id: 2, title: \"Functions\" },\n]);\n\nconsole.group(\"Lesson\");\nconsole.log(\"inside\");\nconsole.groupEnd();\nconsole.log(\"outside\");\n\nconsole.dir({ a: { b: { c: 1 } } }, { depth: 0 });\nconsole.log(\"%s has %d lessons\", \"JS\", 66);",
+      "language": "javascript",
+      "output": "┌─────────┬────┬─────────────┐\n│ (index) │ id │ title       │\n├─────────┼────┼─────────────┤\n│ 0       │ 1  │ 'Variables' │\n│ 1       │ 2  │ 'Functions' │\n└─────────┴────┴─────────────┘\nLesson\n  inside\noutside\n{ a: [Object] }\nJS has 66 lessons",
+      "explanation": "`console.table` draws the table, `group` indents what follows until `groupEnd`, `dir` with `depth: 0` collapses nested objects, and `%s` and `%d` in the first argument are replaced by the following values.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.547Z",
+      "contentBlockId": "cmy05ps3t001aw0lpbzqepyvn"
+    },
+    {
+      "id": "cmy05qbj1000en4lpd5qdijqi",
+      "title": "Hello, JavaScript",
+      "code": "console.log(\"Hello, JavaScript!\");\nconsole.log(\"Lessons:\", 66, \"Free:\", true);\nconsole.log(1 + 2, \"1\" + 2, 10 / 4, 7 % 3, 2 ** 10);",
+      "language": "javascript",
+      "output": "Hello, JavaScript!\nLessons: 66 Free: true\n3 12 2.5 1 1024",
+      "explanation": "`+` adds numbers and joins text. `/` always does a decimal division, so `10 / 4` is `2.5` (there is no integer division operator). `%` is the remainder and `**` is the power operator.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.613Z",
+      "contentBlockId": "cmy05ps5k001rw0lp8o02tdzh"
+    },
+    {
+      "id": "cmy05qbj6000fn4lppghlq5yg",
+      "title": "A bill with a tip",
+      "code": "const [billText, tipText] = process.argv.slice(2);\n\nconst bill = Number(billText);\nconst tipPercent = Number(tipText);\n\nconst tip = bill * (tipPercent / 100);\nconst total = bill + tip;\n\nconsole.log(`Bill:  ${bill.toFixed(2)}`);\nconsole.log(`Tip:   ${tip.toFixed(2)} (${tipPercent}%)`);\nconsole.log(`Total: ${total.toFixed(2)}`);",
+      "language": "javascript",
+      "output": "Bill:  80.00\nTip:   12.00 (15%)\nTotal: 92.00",
+      "explanation": "The program reads two command-line arguments (always text), converts them with `Number`, computes with them and prints the result. `toFixed(2)` formats a number as text with two decimals. The destructuring on the first line is explained in a later lesson; here it just gives two names to the first two arguments.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.618Z",
+      "contentBlockId": "cmy05ps5p001tw0lpvooys91p"
+    },
+    {
+      "id": "cmy05qbjc000gn4lpwz5g1luh",
+      "title": "Comments and case sensitivity",
+      "code": "// A single-line comment\n/* A comment that\n   spans lines */\nconst name = \"Ada\";\nconst Name = \"Grace\"; // a different variable\nconsole.log(name, Name);\nconsole.log(typeof Console);",
+      "language": "javascript",
+      "output": "Ada Grace\nundefined",
+      "explanation": "`name` and `Name` are two variables. `Console` (capital C) does not exist, so `typeof` reports `undefined`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.624Z",
+      "contentBlockId": "cmy05ps5u001vw0lpb6wzglts"
+    },
+    {
+      "id": "cmy05qbjh000hn4lpq5698y66",
+      "title": "Reading error messages",
+      "code": "const attempts = [\n  () => missing + 1,\n  () => {\n    const user = null;\n    return user.length;\n  },\n  () => {\n    const count = 5;\n    return count();\n  },\n  () => new Array(-1),\n];\n\nfor (const attempt of attempts) {\n  try {\n    attempt();\n  } catch (error) {\n    console.log(`${error.name}: ${error.message}`);\n  }\n}",
+      "language": "javascript",
+      "output": "ReferenceError: missing is not defined\nTypeError: Cannot read properties of null (reading 'length')\nTypeError: count is not a function\nRangeError: Invalid array length",
+      "explanation": "`try` runs a block and `catch` receives any error it throws. Each error is an object with a `name` and a `message`. A fourth type, `RangeError`, signals a value outside its allowed range. Error handling gets its own lesson.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.629Z",
+      "contentBlockId": "cmy05ps5z001xw0lpijv1sihw"
+    },
+    {
+      "id": "cmy05qbjm000in4lpoas1r8ad",
+      "title": "Assigning to an undeclared name (module, strict)",
+      "code": "try {\n  undeclared = 5;\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}",
+      "language": "javascript",
+      "output": "ReferenceError: undeclared is not defined",
+      "explanation": "This file is an ES module, so it is strict. The assignment is an error, which catches typos such as `scroe = 10`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.634Z",
+      "contentBlockId": "cmy05ps64001zw0lpghq42nj9"
+    },
+    {
+      "id": "cmy05qbjn000jn4lp4ckesx3z",
+      "title": "The same assignment in a sloppy script",
+      "code": "undeclared = 5;\nconsole.log(undeclared, globalThis.undeclared);",
+      "language": "javascript",
+      "output": "5 5",
+      "explanation": "In a CommonJS script (not strict) the engine creates a global variable. This is the old behaviour that strict mode exists to prevent. Never write code that relies on it.",
+      "order": 2,
+      "createdAt": "2026-12-23T13:17:15.635Z",
+      "contentBlockId": "cmy05ps64001zw0lpghq42nj9"
+    },
+    {
+      "id": "cmy05qbjt000kn4lpy1mpw5dp",
+      "title": "A return followed by a line break",
+      "code": "function broken() {\n  return\n  42;\n}\n\nfunction fixed() {\n  return 42;\n}\n\nconsole.log(broken());\nconsole.log(fixed());",
+      "language": "javascript",
+      "output": "undefined\n42",
+      "explanation": "A line break directly after `return` ends the statement, so the function returns `undefined` and the `42` is never reached. The same happens after `throw`, `break` and `continue`. Keep the returned value on the same line as `return`, or open a bracket on that line.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.641Z",
+      "contentBlockId": "cmy05ps6b0022w0lpstc3i3bs"
+    },
+    {
+      "id": "cmy05qblj000ln4lp47tqp2p9",
+      "title": "Compare declaration scope",
+      "code": "function showScope() {\n  if (true) {\n    var functionScoped = \"visible\";\n    let blockScoped = \"inside block\";\n    console.log(blockScoped);\n  }\n\n  console.log(functionScoped);\n}\n\nshowScope();",
+      "language": "javascript",
+      "output": "inside block\nvisible",
+      "explanation": "`blockScoped` exists only inside the `if` block. `functionScoped`, declared with `var`, is visible in the whole function, so it can be read after the block. Trying to read `blockScoped` there would throw a `ReferenceError`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.703Z",
+      "contentBlockId": "cmy05ps7u002iw0lpnm4lo18k"
+    },
+    {
+      "id": "cmy05qblo000mn4lpdg9y56xv",
+      "title": "Reassigning, and what const protects",
+      "code": "let score = 0;\nscore = score + 10;\nscore += 5;\nscore++;\nconsole.log(score);\n\nconst MAX = 3;\ntry {\n  MAX = 4;\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n\nconst user = { name: \"Ada\" };\nuser.name = \"Grace\";\nconsole.log(user);",
+      "language": "javascript",
+      "output": "16\nTypeError: Assignment to constant variable.\n{ name: 'Grace' }",
+      "explanation": "`let` can be reassigned. A `const` cannot be given a different value, but an object kept in a `const` can still be changed. `+=` and `++` are shorthand for \"read, change, store back\".",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.708Z",
+      "contentBlockId": "cmy05ps7y002kw0lp77l5nqjn"
+    },
+    {
+      "id": "cmy05qblu000nn4lp7pp4vofv",
+      "title": "Object.freeze protects the value (shallowly)",
+      "code": "const frozen = Object.freeze({ n: 1, inner: { m: 1 } });\n\ntry {\n  frozen.n = 2;\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n\nfrozen.inner.m = 2;\nconsole.log(frozen);",
+      "language": "javascript",
+      "output": "TypeError: Cannot assign to read only property 'n' of object '#<Object>'\n{ n: 1, inner: { m: 2 } }",
+      "explanation": "A frozen object cannot be changed, and in strict mode an attempt throws. Freezing is **shallow**: the nested `inner` object is a separate object and is still changeable. (Outside strict mode the failed assignment is silently ignored.)",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.714Z",
+      "contentBlockId": "cmy05ps83002mw0lpeaj2v5hs"
+    },
+    {
+      "id": "cmy05qblz000on4lp6c9a0t73",
+      "title": "What you can read before the declaration",
+      "code": "console.log(hoisted);\nvar hoisted = \"now set\";\nconsole.log(hoisted);\n\ntry {\n  console.log(late);\n  let late = 1;\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n\nconsole.log(add(2, 3));\nfunction add(a, b) {\n  return a + b;\n}\n\ntry {\n  subtract(3, 1);\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\nvar subtract = function (a, b) {\n  return a - b;\n};",
+      "language": "javascript",
+      "output": "undefined\nnow set\nReferenceError: Cannot access 'late' before initialization\n5\nTypeError: subtract is not a function",
+      "explanation": "The `var` is hoisted with the value `undefined`, so the first line prints `undefined` instead of failing. The `let` is in its dead zone, so reading it throws. A function declaration is hoisted completely and can be called above its text. A function stored in a `var` is only a `var`: the name exists and holds `undefined`, so calling it gives a `TypeError`, not a `ReferenceError`.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.719Z",
+      "contentBlockId": "cmy05ps88002ow0lp47qp6bnr"
+    },
+    {
+      "id": "cmy05qbm5000pn4lpik8mxqum",
+      "title": "An inner name hides an outer one",
+      "code": "const level = \"global\";\n\nfunction outer() {\n  const level = \"outer\";\n  {\n    const level = \"block\";\n    console.log(level);\n  }\n  console.log(level);\n}\n\nouter();\nconsole.log(level);",
+      "language": "javascript",
+      "output": "block\nouter\nglobal",
+      "explanation": "Three different variables share one name. Each line sees the nearest one. Shadowing is legal and sometimes handy, and it is also a source of confusion, so use it with care.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.725Z",
+      "contentBlockId": "cmy05ps8c002qw0lp6y4ht6ut"
+    },
+    {
+      "id": "cmy05qbmb000qn4lpbnndrtyd",
+      "title": "var is shared, let is per iteration",
+      "code": "const withVar = [];\nfor (var i = 0; i < 3; i++) {\n  withVar.push(() => i);\n}\n\nconst withLet = [];\nfor (let j = 0; j < 3; j++) {\n  withLet.push(() => j);\n}\n\nconsole.log(withVar.map((fn) => fn()));\nconsole.log(withLet.map((fn) => fn()));",
+      "language": "javascript",
+      "output": "[ 3, 3, 3 ]\n[ 0, 1, 2 ]",
+      "explanation": "With `var` there is one `i`. By the time the functions are called the loop has finished and `i` is `3`, and all three functions see it. With `let`, each iteration has its own `j`, and each function remembers its own value. This is a first look at **closures**, which have their own lesson.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.731Z",
+      "contentBlockId": "cmy05ps8h002sw0lppbqhpjqd"
+    },
+    {
+      "id": "cmy05qbmg000rn4lpfx10dpma",
+      "title": "Names at the top of a module",
+      "code": "var topVar = 1;\nlet topLet = 2;\nconsole.log(globalThis.topVar, globalThis.topLet, typeof topVar);\n\ntry {\n  eval(\"let a = 1; let a = 2;\");\n} catch (error) {\n  console.log(`${error.name}: ${error.message}`);\n}\n\nif (true) {\n  function inBlock() {\n    return 1;\n  }\n}\nconsole.log(typeof inBlock);",
+      "language": "javascript",
+      "output": "undefined undefined number\nSyntaxError: Identifier 'a' has already been declared\nundefined",
+      "explanation": "In a module, even a top-level `var` stays in the module and does not become a property of the global object. (In an old-style browser script, a top-level `var` does become a property of `window`.) Declaring a `let` name twice in the same scope is a `SyntaxError`, so a typo cannot silently create a second variable. A function declared inside a block is block-scoped in strict code, so it is not visible outside the block.",
+      "order": 1,
+      "createdAt": "2026-12-23T13:17:15.736Z",
+      "contentBlockId": "cmy05ps8o002uw0lp263wmlsp"
     }
   ],
   "interviewQuestion": [

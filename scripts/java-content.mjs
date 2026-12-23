@@ -1,14 +1,20 @@
-// Java lesson pipeline.
-//   node scripts/java-content.mjs verify [slug...]  compile + run every Java sample, diff against shown output
-//   node scripts/java-content.mjs seed              upsert content/java/*.md into the database
+// Lesson pipeline for the Markdown tracks (Java by default, JavaScript with --lang=javascript).
+//   node scripts/java-content.mjs verify [slug...] [--lang=javascript]  run every sample, diff against shown output
+//   node scripts/java-content.mjs seed [--lang=javascript]              upsert content/<track>/*.md into the database
 import { loadLessons } from './lib/java-lessons.mjs';
-import { runFence, normalize } from './lib/java-runner.mjs';
+import { getTrack } from './lib/tracks.mjs';
 
-const mode = process.argv[2];
-const only = process.argv.slice(3);
+const args = process.argv.slice(2);
+const mode = args[0];
+const langArg = args.find((a) => a.startsWith('--lang='));
+const track = getTrack(langArg ? langArg.slice('--lang='.length) : 'java');
+const only = args.slice(1).filter((a) => !a.startsWith('--'));
+const { runFence, normalize } = await import(
+  track.codeLanguage === 'java' ? './lib/java-runner.mjs' : './lib/js-runner.mjs'
+);
 
 async function verify() {
-  const lessons = (await loadLessons()).filter((l) => only.length === 0 || only.includes(l.slug));
+  const lessons = (await loadLessons(track.codeLanguage)).filter((l) => only.length === 0 || only.includes(l.slug));
   let checked = 0;
   const failures = [];
   for (const lesson of lessons) {
@@ -30,7 +36,7 @@ async function verify() {
       }
     }
   }
-  console.log(`Checked ${checked} Java samples in ${lessons.length} lessons.`);
+  console.log(`Checked ${checked} ${track.name} samples in ${lessons.length} lessons.`);
   if (failures.length) {
     console.error(`\n${failures.length} FAILED:\n`);
     for (const f of failures) console.error(`* ${f}\n`);
@@ -48,19 +54,14 @@ async function seed() {
   loadEnv({ path: '.env.local', quiet: true });
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL must be set.');
 
-  const lessons = await loadLessons();
+  const lessons = await loadLessons(track.codeLanguage);
   const pool = new Pool({ connectionString: process.env.DATABASE_URL });
   const prisma = new PrismaClient({ adapter: new PrismaPg(pool) });
   try {
     const topic = await prisma.topic.upsert({
-      where: { title: 'Java Fundamentals' },
+      where: { title: track.topic.title },
       update: {},
-      create: {
-        title: 'Java Fundamentals',
-        description:
-          'Build a foundation in Java programs, types, control flow, classes, and collections.',
-        order: 12,
-      },
+      create: track.topic,
     });
 
     // Pass 1: lessons + ids, so lesson:slug links can be resolved in pass 2.
@@ -107,7 +108,7 @@ async function seed() {
               contentBlockId: block.id,
               title: ex.title,
               code: ex.code,
-              language: 'java',
+              language: track.codeLanguage,
               output: ex.output ?? null,
               explanation: ex.explanation ?? null,
               order: ei + 1,
@@ -118,7 +119,7 @@ async function seed() {
       // Lessons managed here own their blocks: drop ones removed from the file.
       await prisma.contentBlock.deleteMany({ where: { subtopicId, id: { notIn: keep } } });
     }
-    console.log(`Seeded ${lessons.length} Java lessons from content/java.`);
+    console.log(`Seeded ${lessons.length} ${track.name} lessons.`);
   } finally {
     await prisma.$disconnect();
     await pool.end();
@@ -128,6 +129,6 @@ async function seed() {
 if (mode === 'verify') await verify();
 else if (mode === 'seed') await seed();
 else {
-  console.error('Usage: node scripts/java-content.mjs <verify|seed> [slug...]');
+  console.error('Usage: node scripts/java-content.mjs <verify|seed> [slug...] [--lang=javascript]');
   process.exit(1);
 }

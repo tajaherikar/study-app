@@ -1,12 +1,9 @@
 // Parser for content/java/*.md lesson files. See content/java/README.md for the format.
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { getTrack } from './tracks.mjs';
 
-export const contentDir = path.resolve(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '../../content/java'
-);
+export const contentDir = getTrack('java').dir;
 
 // Lesson-template section heading -> ContentType enum value.
 const sectionTypes = [
@@ -68,7 +65,7 @@ export function parseInfo(info) {
  * following ```output fence is its expected output, and `> ` lines after that
  * are its explanation. Every other fence stays in the prose untouched.
  */
-function extractExamples(lines, file) {
+function extractExamples(lines, file, fenceLangs) {
   const prose = [];
   const examples = [];
   const fences = []; // every java fence, for verification
@@ -85,7 +82,7 @@ function extractExamples(lines, file) {
     const code = [];
     while (i < lines.length && !/^```\s*$/.test(lines[i])) code.push(lines[i++]);
     i++; // closing fence
-    if (info.lang !== 'java') {
+    if (!fenceLangs.includes(info.lang)) {
       prose.push(...lines.slice(start, i));
       continue;
     }
@@ -97,6 +94,8 @@ function extractExamples(lines, file) {
       jvm: info.attrs.jvm,
       deps: info.attrs.deps,
       junit: info.flags.has('junit'),
+      cjs: info.flags.has('cjs'),
+      lang: info.lang,
       noRun: info.flags.has('no-run'),
       preview: info.flags.has('preview'),
       allowFailure: info.flags.has('throws'),
@@ -149,7 +148,7 @@ function extractExamples(lines, file) {
   return { prose: prose.join('\n').trim(), examples, fences };
 }
 
-export function parseLesson(text, file) {
+export function parseLesson(text, file, fenceLangs = ['java']) {
   const { meta, body } = parseFrontMatter(text, file);
   const slug = path.basename(file, '.md').replace(/^\d+-/, '');
   const sections = [];
@@ -166,7 +165,7 @@ export function parseLesson(text, file) {
   const blocks = [];
   const fences = [];
   const addBlock = (title, type, lines) => {
-    const { prose, examples, fences: f } = extractExamples(lines, file);
+    const { prose, examples, fences: f } = extractExamples(lines, file, fenceLangs);
     fences.push(...f);
     if (!prose && examples.length === 0) return;
     if (blocks.some((b) => b.title === title)) {
@@ -209,11 +208,12 @@ function inFence(section) {
   return open;
 }
 
-export async function loadLessons() {
-  const files = (await readdir(contentDir)).filter((f) => /^\d+-.*\.md$/.test(f)).sort();
+export async function loadLessons(trackKey = 'java') {
+  const { dir, fenceLangs } = getTrack(trackKey);
+  const files = (await readdir(dir)).filter((f) => /^\d+-.*\.md$/.test(f)).sort();
   const lessons = [];
   for (const f of files) {
-    lessons.push(parseLesson(await readFile(path.join(contentDir, f), 'utf8'), f));
+    lessons.push(parseLesson(await readFile(path.join(dir, f), 'utf8'), f, fenceLangs));
   }
   const slugs = new Set();
   for (const l of lessons) {
