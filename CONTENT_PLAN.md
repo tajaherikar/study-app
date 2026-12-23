@@ -49,7 +49,8 @@ Known simplifications to revisit in later batches:
 | C2c | Level 2, part 3: enums, records, sealed classes and pattern matching for `switch`, composition vs inheritance, SOLID, Level 2 mini-project | Verified (5 new lessons, see below) |
 | C3a | Level 3, part 1: exceptions (2 lessons), generics | Verified (3 new lessons, see below) |
 | C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Verified (4 new lessons, see below) |
-| C4 | Level 3b: lambdas, streams, `Optional`, I/O and NIO.2, date/time, regex, wrappers | Not started |
+| C4a | Level 3b, part 1: lambdas, functional interfaces, streams, collectors, Gatherers, `Optional` | Verified (4 new lessons, see below) |
+| C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Not started |
 | C5 | Level 4: concurrency, JVM internals, reflection and annotations, patterns, JPMS | Not started |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
 
@@ -133,6 +134,18 @@ Difficulty: lessons 24-26 INTERMEDIATE.
 
 Total now 30 lessons. The verifier caught: a missing import, two missing output lines. Level 3 is complete.
 Existing lessons touched: generics (final "Next" link). Difficulty: lessons 27-30 INTERMEDIATE.
+
+### Batch C4a detail (Level 3b, part 1)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 31 | Lambdas and Functional Interfaces | Verified | Lambda forms, four method-reference kinds, `java.util.function` table, composition, effectively final capture, checked exceptions, what a lambda is at run time (hidden synthetic class, non-capturing reuse). |
+| 32 | Streams - Pipelines and Basic Operations | Verified | Source/intermediate/terminal, laziness shown with interleaved output, short-circuiting, primitive streams, single use, `toList()` immutability, loop vs stream. |
+| 33 | Streams - Collectors and Advanced Operations | Verified | `groupingBy` with downstream collectors, `partitioningBy`, `toMap` duplicates, `flatMap`, `reduce`, `teeing`, println inference gotcha, Gatherers (JEP 485, final in Java 24), parallel caution. |
+| 34 | Optional | Verified | Factories, `orElse` vs `orElseGet`, `map`/`flatMap`/`filter`/`or`/`stream`, primitive variants, anti-patterns, value-based class. |
+
+Total now 34 lessons. The verifier caught: duplicate block titles, `distinct()` order, a collect-into-println inference error (turned into a documented gotcha).
+Difficulty: lessons 31-34 INTERMEDIATE.
 
 ## Phase D: Interview Prep Track: Not started
 

@@ -736,7 +736,7 @@ Pass a reversed comparator, for example `new PriorityQueue<>(Comparator.reverseO
 * Typical uses: BFS (queue), DFS and bracket matching (stack), scheduling and top-K (priority queue), round-robin (deque).
 * Choose collections by the guarantees you need: order, uniqueness, lookup speed, sortedness, and who may modify them.
 
-That completes Level 3 (Core Java Depth: exceptions, generics, collections). Next level: lambdas, streams and `Optional`, then I/O, dates and regular expressions.
+That completes Level 3 (Core Java Depth: exceptions, generics, collections). Next: [Lambdas and Functional Interfaces](lesson:lambdas-and-functional-interfaces), then streams and `Optional`, followed by I/O, dates and regular expressions.
 
 ## References
 
