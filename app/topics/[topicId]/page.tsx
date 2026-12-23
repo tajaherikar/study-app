@@ -45,7 +45,7 @@ export default async function TopicDetailPage({
       <div className="page-container narrow-container">
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <Link href="/topics">
-            Topics
+            Languages
           </Link>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{topic.title}</span>

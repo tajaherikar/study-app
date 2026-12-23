@@ -5,8 +5,8 @@ import { prisma } from '@/lib/prisma';
 
 const routeStops = [
   {
-    title: 'Browse a topic',
-    detail: 'Choose from the available learning topics',
+    title: 'Pick a language',
+    detail: 'Choose from the available languages',
   },
   {
     title: 'Study a lesson',
@@ -73,7 +73,7 @@ export default async function Home() {
             </p>
             <div className="home-actions">
               <Link href="/topics" className="atlas-button atlas-button-primary">
-                Browse Topics
+                Choose a language
               </Link>
               <Link
                 href="/interview"
@@ -105,17 +105,17 @@ export default async function Home() {
 
         <section className="home-sections" aria-label="StudyHub activities">
           <div className="home-section">
-            <h2>Study a topic</h2>
+            <h2>Study a language</h2>
             <Link href="/roadmap" className="index-row">
               <strong>Java Roadmap</strong>
               <span>One path from zero to interview-ready, with your progress</span>
             </Link>
             <Link href="/topics" className="index-row">
-              <strong>Browse Topics</strong>
+              <strong>Browse Languages</strong>
               <span>Lessons, examples, and analogies</span>
             </Link>
             <Link href="/topics" className="index-row">
-              <strong>Choose a subtopic</strong>
+              <strong>Choose a lesson</strong>
               <span>Find a lesson to open</span>
             </Link>
           </div>

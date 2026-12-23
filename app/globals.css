@@ -2336,3 +2336,98 @@ textarea:focus-visible {
     transition: none;
   }
 }
+
+/* Languages page: one tab per language, coloured like the home picker */
+.lang-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.lang-tab {
+  display: grid;
+  gap: 2px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-bottom: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lang-tab:hover {
+  background: var(--tint);
+}
+
+.lang-tab[aria-selected='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.lang-tab:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.lang-tab-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.lang-tab-count {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.lang-panel[hidden] {
+  display: none;
+}
+
+.lang-panel-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--tint);
+}
+
+.lang-panel-intro {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: 20px 24px;
+}
+
+.lang-panel-intro p {
+  margin: 0;
+}
+
+.stage-flat {
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+}
+
+@media (max-width: 860px) {
+  .lang-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .lang-panel-head {
+    grid-template-columns: 1fr;
+  }
+  .lang-panel-head .language-mark {
+    justify-content: flex-start;
+    padding: 16px 20px;
+  }
+}

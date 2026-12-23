@@ -51,7 +51,7 @@ export default async function SubtopicPage({
     <div className="atlas-page">
       <div className="page-container narrow-container">
         <nav className="breadcrumb" aria-label="Breadcrumb">
-          <Link href="/topics">Topics</Link>
+          <Link href="/topics">Languages</Link>
           <span aria-hidden="true">/</span>
           <Link href={`/topics/${topicId}`}>
             {subtopic.topic.title}

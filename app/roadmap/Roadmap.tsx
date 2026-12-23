@@ -2,19 +2,7 @@
 
 import Link from 'next/link';
 import { useProgress } from '@/lib/progress';
-
-export interface Stage {
-  title: string;
-  goal: string;
-  lessons: {
-    id: string;
-    number: number;
-    title: string;
-    description: string;
-    difficulty: string;
-    minutes: number;
-  }[];
-}
+import StageList, { type Stage } from '@/components/StageList';
 
 export default function Roadmap({ topicId, stages }: { topicId: string; stages: Stage[] }) {
   const { state } = useProgress();
@@ -22,7 +10,6 @@ export default function Roadmap({ topicId, stages }: { topicId: string; stages: 
   const doneCount = all.filter((l) => state.completed[l.id]).length;
   const next = all.find((l) => !state.completed[l.id]);
   const remainingMinutes = all.filter((l) => !state.completed[l.id]).reduce((n, l) => n + l.minutes, 0);
-  const firstOpenStage = stages.findIndex((s) => s.lessons.some((l) => !state.completed[l.id]));
 
   const href = (id: string) => `/topics/${topicId}/subtopics/${id}`;
 
@@ -67,54 +54,7 @@ export default function Roadmap({ topicId, stages }: { topicId: string; stages: 
           )}
         </section>
 
-        <ol className="roadmap-stages">
-          {stages.map((stage, i) => {
-            const done = stage.lessons.filter((l) => state.completed[l.id]).length;
-            const finished = done === stage.lessons.length;
-            return (
-              <li key={stage.title} className="roadmap-stage">
-                <details open={i === firstOpenStage || undefined} className="surface-panel">
-                  <summary>
-                    <span className={`stage-badge${finished ? ' stage-badge-done' : ''}`} aria-hidden="true">
-                      {finished ? '\u2713' : i + 1}
-                    </span>
-                    <span className="stage-head">
-                      <strong>{stage.title}</strong>
-                      <span className="quiet-meta">{stage.goal}</span>
-                    </span>
-                    <span className="quiet-meta stage-count">
-                      {done}/{stage.lessons.length}
-                    </span>
-                  </summary>
-                  <ul className="stage-lessons">
-                    {stage.lessons.map((l) => {
-                      const isDone = Boolean(state.completed[l.id]);
-                      return (
-                        <li key={l.id}>
-                          <Link href={href(l.id)} className={`stage-lesson${next?.id === l.id ? ' stage-lesson-next' : ''}`}>
-                            <span className={`stage-check${isDone ? ' stage-check-done' : ''}`} aria-hidden="true">
-                              {isDone ? '\u2713' : ''}
-                            </span>
-                            <span>
-                              <strong>
-                                {l.number}. {l.title}
-                              </strong>
-                              <span className="sr-only">{isDone ? ' (completed)' : ''}</span>
-                            </span>
-                            <span className="quiet-meta">
-                              {l.difficulty.toLowerCase()}
-                              {l.minutes ? ` \u00b7 ${l.minutes} min` : ''}
-                            </span>
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </details>
-              </li>
-            );
-          })}
-        </ol>
+        <StageList topicId={topicId} stages={stages} />
       </div>
     </div>
   );
