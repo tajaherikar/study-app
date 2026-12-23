@@ -48,7 +48,7 @@ Known simplifications to revisit in later batches:
 | C2b | Level 2, part 2: `Object` contract (`equals`/`hashCode`/`toString`), nested/inner/local/anonymous classes, encapsulation and immutability | Verified |
 | C2c | Level 2, part 3: enums, records, sealed classes and pattern matching for `switch`, composition vs inheritance, SOLID, Level 2 mini-project | Verified (5 new lessons, see below) |
 | C3a | Level 3, part 1: exceptions (2 lessons), generics | Verified (3 new lessons, see below) |
-| C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Not started |
+| C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Verified (4 new lessons, see below) |
 | C4 | Level 3b: lambdas, streams, `Optional`, I/O and NIO.2, date/time, regex, wrappers | Not started |
 | C5 | Level 4: concurrency, JVM internals, reflection and annotations, patterns, JPMS | Not started |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
@@ -121,6 +121,18 @@ Existing lessons touched: encapsulation-and-immutability (final "Next" link). Di
 
 Total now 26 lessons, 364 samples checked in the last full run plus 46 new. Lesson 26 ends with a "coming up" line, to be linked when C3b exists.
 Difficulty: lessons 24-26 INTERMEDIATE.
+
+### Batch C3b detail (Level 3, part 2)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 27 | The Collections Framework and Lists | Verified | Hierarchy, `remove(int)` vs `remove(Object)`, views (`asList`, `subList`), safe removal, `ListIterator`, a miniature growing array (same 1.5x formula as ArrayList), Collections utilities, ArrayList vs LinkedList. |
+| 28 | Sets and Maps in Depth | Verified | Three sets, TreeSet navigation, a runnable mini hash table (buckets, collision "Aa"/"BB", resize), unspecified HashMap order, LRU via LinkedHashMap, TreeMap, merge/computeIfAbsent, null rules, views, two-sum. |
+| 29 | Sorting with Comparable and Comparator | Verified | Natural vs external order, comparator builders, subtraction overflow bug, stability, Arrays.sort, binarySearch, TreeSet comparator pitfall, sorting entries by value. |
+| 30 | Queues, Deques and Priority Queues | Verified | Two method families, ArrayDeque as queue and stack, PriorityQueue heap and non-sorted iteration, top-K, BFS, bracket matching, "choosing a collection" table. |
+
+Total now 30 lessons. The verifier caught: a missing import, two missing output lines. Level 3 is complete.
+Existing lessons touched: generics (final "Next" link). Difficulty: lessons 27-30 INTERMEDIATE.
 
 ## Phase D: Interview Prep Track: Not started
 

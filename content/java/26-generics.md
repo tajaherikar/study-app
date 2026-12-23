@@ -785,7 +785,7 @@ A generic class used without type arguments (`List` instead of `List<String>`). 
 * **Erasure** removes type arguments at compile time: no `new T()`, no generic arrays, no `instanceof List<String>`, and heap pollution is possible with raw types. Bridge methods keep overriding working.
 * Never use raw types, keep unchecked warnings to a minimum, and prefer lists to arrays for generic data.
 
-Next in this module (coming up): the Collections Framework in depth (`ArrayList`, `LinkedList`, `HashMap` internals, `TreeMap`), `Comparable` and `Comparator`, and queues.
+Next: [The Collections Framework and Lists](lesson:collections-framework-and-lists).
 
 ## References
 
