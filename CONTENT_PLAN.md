@@ -53,7 +53,7 @@ Known simplifications to revisit in later batches:
 | C4b | Level 3b, part 2: I/O and NIO.2, date/time, regex, wrapper classes | Verified (4 new lessons, see below) |
 | C5a | Level 4, part 1: concurrency (threads, synchronization and the memory model, executors and `CompletableFuture`, concurrent collections and synchronizers) | Verified (4 new lessons, see below) |
 | C5b | Level 4, part 2: JVM architecture and memory, garbage collection, reflection and annotations, design patterns | Verified (4 new lessons, see below) |
-| C5c | Level 4, part 3: modules (JPMS), plus remaining Level 4 topics (to be scoped) | Not started |
+| C5c | Level 4, part 3: modules (JPMS), packaging and tooling, networking and HTTP client, performance and profiling | Verified |
 | C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
 
 ### Batch C0 detail (Level 0)
@@ -182,6 +182,17 @@ Total now 42 lessons. Timing-dependent samples print only facts that always hold
 | 46 | Design Patterns in Java | Verified | Singleton (enum, holder), factory, builder, adapter, decorator, strategy, observer, template method, command, sealed-type visitor, constructor DI, JDK pattern table. |
 
 Total now 46 lessons. All four passed on the first verify run; GC lessons re-run twice for stability. JPMS was moved to C5c so the batch stays reviewable. Lessons 43-46 are ADVANCED.
+
+### Batch C5c detail
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 47 | Modules and the Java Platform Module System | Verified | Real modular project transcripts: module-info, exports/requires, not-visible errors, `jar --describe-module`, `jlink`; `ModuleDescriptor` and `ModuleLayer` in-JVM |
+| 48 | Packaging and Tooling | Verified | javac/jar/java, class path, manifest, `-jar`, `jdeps`, `--release`, `jshell`, JAR via `java.util.jar`, in-process compiler |
+| 49 | Networking and the HTTP Client | Verified | `URI`, sockets, loopback `HttpServer` + `HttpClient` (GET/POST/timeouts/async) on port 0 |
+| 50 | Performance, Profiling and Benchmarking | Verified | Operation counts instead of timings, allocation via `ThreadMXBean`, custom JFR event, JMH skeleton (not run) |
+
+Total now 50 lessons. Lessons 47-50 are ADVANCED. Timing-sensitive samples print only comparisons with wide margins.
 
 ## Phase D: Interview Prep Track: Not started
 

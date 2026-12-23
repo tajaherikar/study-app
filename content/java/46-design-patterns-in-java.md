@@ -872,7 +872,7 @@ They solve the same problem, adding operations over a fixed family of types, mor
 * Recognise patterns in the JDK (`java.io` decorators, `Comparator` strategy, `Executors` factories) and use them when they solve a real problem, not by default.
 * Every pattern costs some indirection; prefer the simplest design that works.
 
-Next: Modules (JPMS), covered in the following batch, together with more architecture topics.
+Next: [Modules and the Java Platform Module System](lesson:modules-and-jpms).
 
 ## References
 
