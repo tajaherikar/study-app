@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
 
 export interface InterviewQuestion {
@@ -11,8 +12,26 @@ export interface InterviewQuestion {
   category: string;
   followUps: string | null;
   tips: string | null;
+  frequency: string | null;
+  kind: string | null;
+  lessonPath: string | null;
+  lessonTitle: string | null;
   order: number;
 }
+
+const frequencyLabels: Record<string, string> = {
+  RARE: 'Rare',
+  COMMON: 'Common',
+  VERY_COMMON: 'Very common',
+};
+
+const kindLabels: Record<string, string> = {
+  CONCEPT: 'Concept',
+  CODING: 'Coding',
+  DESIGN: 'Design',
+  BEHAVIOURAL: 'Behavioural',
+  TRICK: 'Tricky',
+};
 
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
@@ -28,11 +47,19 @@ export default function InterviewQuestions({
 }) {
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [level, setLevel] = useState('');
+  const [frequency, setFrequency] = useState('');
+  const [kind, setKind] = useState('');
   const categories = [...new Set(questions.map((question) => question.category))];
 
-  const filteredQuestions = selectedCategory
-    ? questions.filter((question) => question.category === selectedCategory)
-    : questions;
+  const filteredQuestions = questions.filter(
+    (question) =>
+      (!selectedCategory || question.category === selectedCategory) &&
+      (!level || question.difficulty === level) &&
+      (!frequency || question.frequency === frequency) &&
+      (!kind || question.kind === kind)
+  );
+  const hasTags = questions.some((question) => question.frequency || question.kind);
 
   return (
     <div className="atlas-page">
@@ -74,6 +101,29 @@ export default function InterviewQuestions({
                 );
               })}
             </div>
+            {hasTags && (
+              <div className="filter-actions" role="group" aria-label="Refine questions">
+                <select aria-label="Level" value={level} onChange={(e) => setLevel(e.target.value)} className="filter-button">
+                  <option value="">Any level</option>
+                  <option value="BEGINNER">Beginner</option>
+                  <option value="INTERMEDIATE">Intermediate</option>
+                  <option value="ADVANCED">Advanced</option>
+                  <option value="EXPERT">Expert</option>
+                </select>
+                <select aria-label="How often asked" value={frequency} onChange={(e) => setFrequency(e.target.value)} className="filter-button">
+                  <option value="">Any frequency</option>
+                  {Object.entries(frequencyLabels).map(([value, label]) => (
+                    <option key={value} value={value}>{label}</option>
+                  ))}
+                </select>
+                <select aria-label="Kind of question" value={kind} onChange={(e) => setKind(e.target.value)} className="filter-button">
+                  <option value="">Any kind</option>
+                  {Object.entries(kindLabels).map(([value, label]) => (
+                    <option key={value} value={value}>{label}</option>
+                  ))}
+                </select>
+              </div>
+            )}
           </section>
         )}
 
@@ -82,12 +132,12 @@ export default function InterviewQuestions({
             <h2 id="questions-empty-title">
               {questions.length === 0
                 ? 'No interview questions available yet'
-                : 'No questions found for this category'}
+                : 'No questions match these filters'}
             </h2>
             <p>
               {questions.length === 0
                 ? 'Questions will appear here when they are available.'
-                : 'Choose another category or select All to see every question.'}
+                : 'Change or clear the filters to see more questions.'}
             </p>
           </section>
         ) : (
@@ -125,6 +175,16 @@ export default function InterviewQuestions({
                           {question.difficulty}
                         </span>
                         <span className="category-tag">{question.category}</span>
+                        {question.frequency && (
+                          <span className="category-tag">
+                            {frequencyLabels[question.frequency] ?? question.frequency}
+                          </span>
+                        )}
+                        {question.kind && (
+                          <span className="category-tag">
+                            {kindLabels[question.kind] ?? question.kind}
+                          </span>
+                        )}
                       </span>
                     </span>
                     <span className="question-chevron" aria-hidden="true">
@@ -183,6 +243,15 @@ export default function InterviewQuestions({
                           </ReactMarkdown>
                         </div>
                       </section>
+
+                      {question.lessonPath && (
+                        <section className="interview-note">
+                          <h3>Learn it</h3>
+                          <p>
+                            <Link href={question.lessonPath}>{question.lessonTitle ?? 'Open the lesson'}</Link>
+                          </p>
+                        </section>
+                      )}
 
                       {question.tips && (
                         <section className="interview-note">

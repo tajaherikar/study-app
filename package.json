@@ -19,7 +19,9 @@
     "content:export": "node scripts/content-snapshot.mjs export",
     "content:import": "node scripts/content-snapshot.mjs import",
     "java:verify": "node scripts/java-content.mjs verify",
-    "java:seed": "node scripts/java-content.mjs seed"
+    "java:seed": "node scripts/java-content.mjs seed",
+    "interview:check": "node scripts/interview-content.mjs check",
+    "interview:seed": "node scripts/interview-content.mjs seed"
   },
   "dependencies": {
     "@live-codes/clang-wasm": "0.3.0",

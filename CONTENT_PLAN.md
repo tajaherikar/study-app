@@ -17,7 +17,7 @@ Sources of truth: lessons in `content/java/*.md` (format in `content/java/README
 | Lessons written | **63**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones) |
 | Java samples compiled and run | **795** (JDK 25.0.5; lessons 59-63 add 23 samples; lesson 62 is verified through a real Maven build instead) |
 | Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `65d86ce` plus uncommitted C6c |
-| Phase D (Interview Prep Track) | Not started |
+| Phase D (Interview Prep Track) | **In progress**: D1 done (bank infrastructure + 51 questions) |
 | Phase E (app features) | Not started, needs approval |
 
 Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
@@ -35,7 +35,7 @@ Reminder after every batch: restart `npm run dev` (lesson route has `dynamicPara
 | Compile-and-run verification | Done | Checks compile + run + output diff; planted-mismatch test fails as it should. |
 | New block types | Done | `MISTAKES`, `UNDER_THE_HOOD`, `BEST_PRACTICES`, `PRACTICE`, `QUIZ`, `INTERVIEW` added to the `ContentType` enum (additive, `prisma db push`). |
 | Renderer: tables, lesson links, reveal blocks | Done | `remark-gfm`; `lesson:slug` links; `:::hint/solution/answer` collapsibles. |
-| Interview question columns (level, frequency, kind, linked lesson) | Not started | Part of Phase D. |
+| Interview question columns (frequency, kind, linked lesson; level is the existing `difficulty`) | Done (D1) | Additive `db push`. |
 | Syntax highlighting, progress, search, roadmap | Not started | Phase E, only if approved. |
 
 ## Phase B: Upgrade the existing five lessons
@@ -249,7 +249,23 @@ Total now 58 lessons. New dependency bundles `h2`, `hibernate`, `spring`, `boot`
 
 Phase C is complete: 63 lessons.
 
-## Phase D: Interview Prep Track: Not started
+## Phase D: Interview Prep Track: in progress
+
+### Batch D1 (done): infrastructure and first question bank
+
+* Schema: `InterviewQuestion` gained `frequency`, `kind`, `lessonPath`, `lessonTitle` (nullable, additive).
+* Bank format: `content/interview/java/NN-category.md` (see `content/interview/README.md`), parser `scripts/lib/interview-bank.mjs`, tooling `npm run interview:check` and `npm run interview:seed`. The bank owns its categories and removes questions deleted from the files.
+* UI: `/interview` has level, frequency and kind filters, tags on each question and a "Learn it" link to the lesson.
+* Content: 51 questions in Java Core (14), Collections & Streams (12), Concurrency & JVM (12), Spring & Backend (13); 14 beginner, 28 intermediate, 9 advanced; each linked to a lesson. Answers contain no code (coding problems come in D2, where the verifier checks them).
+
+### Remaining Phase D batches (proposed)
+
+* D2: coding problems with verified solutions (arrays, strings, hashing, recursion, trees, concurrency), same compile-and-run check.
+* D3: low-level design exercises and system-design basics.
+* D4: behavioural guidance and cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
+* D5: more questions (OOP deep dives, Java 8 to 25 features, exceptions, testing) up to about 150 total, plus a review pass.
+
+Original plan notes:
 
 Planned deliverables (each needs the user's go-ahead before starting):
 

@@ -116,6 +116,10 @@ model InterviewQuestion {
   category    String    // e.g., "JavaScript Fundamentals", "Performance"
   followUps   String?   // Additional related questions
   tips        String?   // Interview tips
+  frequency   String?   // RARE | COMMON | VERY_COMMON (how often it is asked)
+  kind        String?   // CONCEPT | CODING | DESIGN | BEHAVIOURAL | TRICK
+  lessonPath  String?   // app path of the lesson that teaches it
+  lessonTitle String?
   order       Int       @default(0)
   createdAt   DateTime  @default(now())
   updatedAt   DateTime  @updatedAt
