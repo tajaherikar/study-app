@@ -346,8 +346,8 @@ export default function PlaygroundPage() {
   const workerRef = useRef<Worker | null>(null);
   const workerTimeoutRef = useRef<number | null>(null);
   const runIdRef = useRef(0);
+  const releaseTabRef = useRef(false);
   const javaRuntimeRef = useRef<JavaRuntime | null>(null);
-  const javaRuntimePromiseRef = useRef<Promise<JavaRuntime> | null>(null);
 
   useEffect(
     () => () => {
@@ -433,15 +433,8 @@ export default function PlaygroundPage() {
               }
             },
           });
-          javaRuntimePromiseRef.current = pendingRuntime;
-          try {
-            runtime = await pendingRuntime;
-            javaRuntimeRef.current = runtime;
-          } finally {
-            if (javaRuntimePromiseRef.current === pendingRuntime) {
-              javaRuntimePromiseRef.current = null;
-            }
-          }
+          runtime = await pendingRuntime;
+          javaRuntimeRef.current = runtime;
         }
 
         if (runId !== runIdRef.current) return;
@@ -589,7 +582,19 @@ export default function PlaygroundPage() {
       e.preventDefault();
       runCode();
     }
-    if (e.key === 'Tab') {
+    if (e.key === 'Escape') {
+      // Let keyboard users leave the editor: the next Tab moves focus on.
+      releaseTabRef.current = true;
+      return;
+    }
+    if (
+      e.key === 'Tab' &&
+      !e.shiftKey &&
+      !e.ctrlKey &&
+      !e.altKey &&
+      !e.metaKey &&
+      !releaseTabRef.current
+    ) {
       e.preventDefault();
       const el = textareaRef.current!;
       const start = el.selectionStart;
@@ -668,8 +673,9 @@ export default function PlaygroundPage() {
               onClick={runCode}
               disabled={running}
               className="run-button"
+              aria-keyshortcuts="Control+Enter Meta+Enter"
             >
-              {running ? 'Running…' : 'Run code · ⌘ Enter'}
+              {running ? 'Running…' : 'Run code'}
             </button>
             <button
               type="button"
@@ -689,7 +695,7 @@ export default function PlaygroundPage() {
                 <label htmlFor="code-editor">
                   Editor · {LANGUAGE_LABELS[language]}
                 </label>
-                <span>Tab inserts two spaces</span>
+                <span>Tab inserts two spaces. Esc then Tab leaves the editor.</span>
               </div>
               <textarea
                 id="code-editor"
@@ -697,6 +703,9 @@ export default function PlaygroundPage() {
                 value={code}
                 onChange={(e) => setCode(e.target.value)}
                 onKeyDown={handleKeyDown}
+                onBlur={() => {
+                  releaseTabRef.current = false;
+                }}
                 spellCheck={false}
                 className="code-editor"
                 style={{ tabSize: 2 }}
@@ -730,9 +739,9 @@ export default function PlaygroundPage() {
           <div className="playground-status">
             <span>{LANGUAGE_LABELS[language]}</span>
             <span>Tab = 2 spaces</span>
-            <span>⌘ Enter to run</span>
+            <span>Ctrl or ⌘ + Enter to run</span>
             <span>Runs on this device</span>
-            <span role="status">{runtimeStatus}</span>
+            <span>{runtimeStatus}</span>
           </div>
         </section>
         <p className="playground-runtime-note">

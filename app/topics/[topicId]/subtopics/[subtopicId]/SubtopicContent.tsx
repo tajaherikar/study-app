@@ -1,8 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { LessonHighlighter, LessonNotesPanel } from '@/components/Annotations';
+import { CompleteButton } from '@/components/ProgressWidgets';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 interface CodeExample {
   id: string;
@@ -50,7 +53,118 @@ const typeLabels: Record<string, string> = {
   EXAMPLE: 'Example',
   REAL_LIFE_ANALOGY: 'Real-Life Analogy',
   KEY_POINTS: 'Key Points',
+  MISTAKES: 'Common Mistakes',
+  UNDER_THE_HOOD: 'Under the Hood',
+  BEST_PRACTICES: 'Best Practices',
+  PRACTICE: 'Practice',
+  QUIZ: 'Quick Quiz',
+  INTERVIEW: 'Interview Corner',
 };
+
+// Lesson sources can hide hints and answers with
+//   :::hint Title        (also :::solution, :::answer)
+//   ...markdown...
+//   :::
+type Segment =
+  | { kind: 'text'; text: string }
+  | { kind: 'reveal'; label: string; text: string };
+
+function splitReveals(content: string): Segment[] {
+  const segments: Segment[] = [];
+  let text: string[] = [];
+  let reveal: { label: string; lines: string[] } | null = null;
+  let inFence = false;
+  const flush = () => {
+    if (text.join('').trim()) segments.push({ kind: 'text', text: text.join('\n') });
+    text = [];
+  };
+  for (const line of content.split('\n')) {
+    if (line.startsWith('```')) inFence = !inFence;
+    const open: RegExpMatchArray | null =
+      !inFence && !reveal ? line.match(/^:::(hint|solution|answer)\s*(.*)$/) : null;
+    if (open) {
+      flush();
+      const kind: string = open[1][0].toUpperCase() + open[1].slice(1);
+      reveal = { label: open[2] ? `${kind}: ${open[2]}` : kind, lines: [] };
+    } else if (reveal && !inFence && line.trim() === ':::') {
+      segments.push({ kind: 'reveal', label: reveal.label, text: reveal.lines.join('\n') });
+      reveal = null;
+    } else if (reveal) {
+      reveal.lines.push(line);
+    } else {
+      text.push(line);
+    }
+  }
+  if (reveal) text.push(...reveal.lines);
+  flush();
+  return segments;
+}
+
+const markdownComponents: Components = {
+  pre: ({ children }) => <pre className="code-block">{children}</pre>,
+  a: ({ href, children }) =>
+    href?.startsWith('/') ? (
+      <Link href={href}>{children}</Link>
+    ) : (
+      <a href={href} target="_blank" rel="noreferrer">
+        {children}
+      </a>
+    ),
+};
+
+function LessonMarkdown({ content }: { content: string }) {
+  return (
+    <>
+      {splitReveals(content).map((segment, i) =>
+        segment.kind === 'text' ? (
+          <ReactMarkdown key={i} remarkPlugins={[remarkGfm]} components={markdownComponents}>
+            {segment.text}
+          </ReactMarkdown>
+        ) : (
+          <details key={i} className="reveal">
+            <summary>{segment.label}</summary>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+              {segment.text}
+            </ReactMarkdown>
+          </details>
+        )
+      )}
+    </>
+  );
+}
+
+// Sections people come back to after reading: they start closed (opened by the matching filter or the contents list).
+const COLLAPSED_TYPES = new Set(['PRACTICE', 'QUIZ', 'INTERVIEW']);
+
+function Contents({
+  blocks,
+  activeId,
+  onJump,
+}: {
+  blocks: ContentBlock[];
+  activeId: string | null;
+  onJump: (id: string) => void;
+}) {
+  return (
+    <ol className="toc-list">
+      {blocks.map((b, i) => (
+        <li key={b.id}>
+          <a
+            href={`#block-${b.id}`}
+            className="toc-link"
+            aria-current={activeId === b.id ? 'location' : undefined}
+            onClick={() => onJump(b.id)}
+          >
+            <span className="toc-number" aria-hidden="true">
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <span>{b.title}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
@@ -67,6 +181,17 @@ export default function SubtopicContent({
 }: Props) {
   const [activeTab, setActiveTab] = useState('all');
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [copyFailed, setCopyFailed] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
+  const [activeId, setActiveId] = useState<string | null>(null);
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(
+    () => () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    },
+    []
+  );
 
   const typeSet = [...new Set(subtopic.contentBlocks.map((block) => block.type))];
   const displayed =
@@ -74,14 +199,71 @@ export default function SubtopicContent({
       ? subtopic.contentBlocks
       : subtopic.contentBlocks.filter((block) => block.type === activeTab);
 
-  function copyCode(id: string, code: string) {
-    navigator.clipboard.writeText(code);
+  // Highlight the section being read in the contents list.
+  const displayedKey = displayed.map((b) => b.id).join(',');
+  useEffect(() => {
+    const els = displayedKey
+      .split(',')
+      .map((id) => document.getElementById(`block-${id}`))
+      .filter((el): el is HTMLElement => el !== null);
+    if (els.length === 0) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const hit = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (hit) setActiveId(hit.target.id.replace('block-', ''));
+      },
+      { rootMargin: '-15% 0px -70% 0px' }
+    );
+    els.forEach((el) => observer.observe(el));
+    return () => observer.disconnect();
+  }, [displayedKey]);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 1400);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  function jumpTo(id: string) {
+    const el = document.getElementById(`block-${id}`);
+    if (el instanceof HTMLDetailsElement) el.open = true;
+    setActiveId(id);
+  }
+
+  async function copyCode(id: string, code: string) {
+    let ok = true;
+    try {
+      await navigator.clipboard.writeText(code);
+    } catch {
+      ok = false;
+    }
+    setCopyFailed(!ok);
     setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
+    if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    copyTimerRef.current = window.setTimeout(() => {
+      setCopiedId(null);
+      setCopyFailed(false);
+    }, 2000);
   }
 
   return (
-    <>
+    <div className="lesson-layout">
+      {displayed.length > 1 && (
+        <aside className="lesson-toc" aria-label="On this page">
+          <details className="toc-mobile">
+            <summary>On this page ({displayed.length})</summary>
+            <Contents blocks={displayed} activeId={activeId} onJump={jumpTo} />
+          </details>
+          <nav className="toc-desktop" aria-label="On this page">
+            <h2>On this page</h2>
+            <Contents blocks={displayed} activeId={activeId} onJump={jumpTo} />
+          </nav>
+        </aside>
+      )}
+      <div className="lesson-main">
+      <div className="sr-only" role="status" aria-live="polite">
+        {copiedId ? (copyFailed ? 'Could not copy code' : 'Code copied') : ''}
+      </div>
       <header className="surface-panel lesson-head">
         <h1>{subtopic.title}</h1>
         {subtopic.description && <p>{subtopic.description}</p>}
@@ -131,42 +313,22 @@ export default function SubtopicContent({
       <div>
         {displayed.map((block, index) => {
           const label = typeLabels[block.type] ?? block.type;
-          return (
-            <article key={block.id} className="surface-panel content-block">
-              <header className="content-block-head">
-                <span className="route-number" aria-hidden="true">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <div>
-                  <h2>{block.title}</h2>
-                  <p>{label}</p>
-                </div>
-              </header>
-
-              <div className="content-block-body">
-                <div className="markdown-content">
-                  <ReactMarkdown
-                    components={{
-                      h1: ({ children }) => <h1>{children}</h1>,
-                      h2: ({ children }) => <h2>{children}</h2>,
-                      h3: ({ children }) => <h3>{children}</h3>,
-                      p: ({ children }) => <p>{children}</p>,
-                      ul: ({ children }) => <ul>{children}</ul>,
-                      li: ({ children }) => <li>{children}</li>,
-                      strong: ({ children }) => <strong>{children}</strong>,
-                      code: ({ children, className }) => (
-                        <code className={className}>{children}</code>
-                      ),
-                      pre: ({ children }) => (
-                        <pre className="code-block">{children}</pre>
-                      ),
-                      blockquote: ({ children }) => (
-                        <blockquote>{children}</blockquote>
-                      ),
-                    }}
-                  >
-                    {block.content}
-                  </ReactMarkdown>
+          const collapsible = COLLAPSED_TYPES.has(block.type);
+          const heading = (
+            <>
+              <span className="route-number" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div>
+                <h2>{block.title}</h2>
+                <p>{label}</p>
+              </div>
+            </>
+          );
+          const inner = (
+            <div className="content-block-body">
+                <div className="markdown-content" data-block-id={block.id}>
+                  <LessonMarkdown content={block.content} />
                 </div>
 
                 {block.codeExamples.length > 0 && (
@@ -185,7 +347,11 @@ export default function SubtopicContent({
                             onClick={() => copyCode(example.id, example.code)}
                             className="example-copy"
                           >
-                            {copiedId === example.id ? 'Copied' : 'Copy code'}
+                            {copiedId === example.id
+                              ? copyFailed
+                                ? 'Copy failed'
+                                : 'Copied'
+                              : 'Copy code'}
                           </button>
                         </header>
                         <pre className="code-block">
@@ -207,10 +373,37 @@ export default function SubtopicContent({
                     ))}
                   </section>
                 )}
-              </div>
+            </div>
+          );
+          return collapsible ? (
+            <details
+              key={block.id}
+              id={`block-${block.id}`}
+              className="surface-panel content-block block-collapsible"
+              open={activeTab === block.type || undefined}
+            >
+              <summary className="content-block-head">{heading}</summary>
+              {inner}
+            </details>
+          ) : (
+            <article key={block.id} id={`block-${block.id}`} className="surface-panel content-block">
+              <header className="content-block-head">{heading}</header>
+              {inner}
             </article>
           );
         })}
+      </div>
+
+      <LessonNotesPanel subtopicId={subtopic.id} topicId={topicId} title={subtopic.title} />
+      <LessonHighlighter
+        subtopicId={subtopic.id}
+        topicId={topicId}
+        title={subtopic.title}
+        renderKey={displayed.map((b) => b.id).join(',')}
+      />
+
+      <div className="lesson-complete">
+        <CompleteButton topicId={topicId} subtopicId={subtopic.id} title={subtopic.title} />
       </div>
 
       <nav className="lesson-nav" aria-label="Lesson navigation">
@@ -273,6 +466,16 @@ export default function SubtopicContent({
           </Link>
         )}
       </nav>
-    </>
+      </div>
+      {showTop && (
+        <button
+          type="button"
+          className="back-to-top"
+          onClick={() => window.scrollTo({ top: 0 })}
+        >
+          Back to top
+        </button>
+      )}
+    </div>
   );
 }

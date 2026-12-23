@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "StudyHub | Full-Stack Learning Path",
   description:
-    "Study development topics, practice JavaScript, Java, C, and C++, and prepare with interview questions and answers.",
+    "Study Java, JavaScript, C and C++ with lessons and practice, and prepare with interview questions and answers.",
 };
 
 export default function RootLayout({
@@ -39,7 +39,7 @@ export default function RootLayout({
           <div className="footer-inner">
             <span>StudyHub</span>
             <nav className="footer-links" aria-label="Footer navigation">
-              <Link href="/topics">Topics</Link>
+              <Link href="/topics">Languages</Link>
               <Link href="/interview">Interview Q&amp;A</Link>
               <Link href="/playground">Playground</Link>
             </nav>

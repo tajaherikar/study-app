@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState } from 'react';
+import { LogoMark, Wordmark } from '@/components/Logo';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -10,9 +11,13 @@ export default function Header() {
 
   const links = [
     { href: '/', label: 'Home' },
-    { href: '/topics', label: 'Topics' },
+    { href: '/roadmap', label: 'Roadmap' },
+    { href: '/topics', label: 'Languages' },
     { href: '/interview', label: 'Interview Q&A' },
+    { href: '/flashcards', label: 'Flashcards' },
     { href: '/playground', label: 'Playground' },
+    { href: '/notes', label: 'Notes' },
+    { href: '/search', label: 'Search' },
   ];
 
   function isCurrent(href: string) {
@@ -25,9 +30,9 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link href="/" className="brand" aria-label="StudyHub home">
-          <span className="brand-mark" aria-hidden="true" />
+          <LogoMark className="brand-mark" />
           <span className="brand-copy">
-            <span className="brand-name">StudyHub</span>
+            <Wordmark />
             <span className="brand-tagline">Full-stack learning path</span>
           </span>
         </Link>

@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated WebAssembly runtimes copied by prepare:playground-runtimes.
+    "public/playground/clang/**",
+    "public/playground/java-wasm/**",
   ]),
 ]);
 

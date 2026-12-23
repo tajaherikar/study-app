@@ -43,7 +43,10 @@ try {
   } else {
     const snapshot = JSON.parse(await readFile(snapshotPath, 'utf8'));
     for (const model of models) {
-      await prisma[model].createMany({ data: snapshot[model] });
+      await prisma[model].createMany({
+        data: snapshot[model],
+        skipDuplicates: true,
+      });
     }
     console.log('Imported prisma/content-snapshot.json.');
   }

@@ -1,9 +1,12 @@
 import Link from 'next/link';
+import { ResumeCard } from '@/components/ProgressWidgets';
+import LanguagePicker, { type LanguageSummary } from '@/components/LanguagePicker';
+import { prisma } from '@/lib/prisma';
 
 const routeStops = [
   {
-    title: 'Browse a topic',
-    detail: 'Choose from the available learning topics',
+    title: 'Pick a language',
+    detail: 'Choose from the available languages',
   },
   {
     title: 'Study a lesson',
@@ -19,10 +22,45 @@ const routeStops = [
   },
 ];
 
-export default function Home() {
+const LEVEL_ORDER = ['BEGINNER', 'INTERMEDIATE', 'ADVANCED', 'EXPERT'];
+
+async function loadLanguages() {
+  const topics = await prisma.topic.findMany({
+    include: { subtopics: { select: { estimatedTime: true, difficulty: true } } },
+  });
+  const summary = (title: string): LanguageSummary | null => {
+    const t = topics.find((x) => x.title === title);
+    if (!t || t.subtopics.length === 0) return null;
+    const ranks = t.subtopics.map((s) => LEVEL_ORDER.indexOf(s.difficulty));
+    const low = LEVEL_ORDER[Math.min(...ranks)].toLowerCase();
+    const high = LEVEL_ORDER[Math.max(...ranks)].toLowerCase();
+    return {
+      topicId: t.id,
+      lessons: t.subtopics.length,
+      minutes: t.subtopics.reduce((n, s) => n + (s.estimatedTime ?? 0), 0),
+      levels: low === high ? `${low[0].toUpperCase()}${low.slice(1)} level` : `${low[0].toUpperCase()}${low.slice(1)} to ${high}`,
+      description: t.description,
+    };
+  };
+  // Questions of the Java interview bank (the four older sample questions are filed under the topic names).
+  const javaQuestions = await prisma.interviewQuestion.count({
+    where: { category: { notIn: topics.map((t) => t.title) } },
+  });
+  return {
+    java: summary('Java Fundamentals'),
+    javascript: summary('JavaScript Fundamentals'),
+    c: summary('C Fundamentals'),
+    cpp: summary('C++ Fundamentals'),
+    javaQuestions,
+  };
+}
+
+export default async function Home() {
+  const languages = await loadLanguages();
   return (
     <div className="atlas-page">
       <div className="page-container">
+        <ResumeCard />
         <section className="home-hero" aria-labelledby="home-title">
           <div className="home-copy">
             <h1 id="home-title">
@@ -35,7 +73,7 @@ export default function Home() {
             </p>
             <div className="home-actions">
               <Link href="/topics" className="atlas-button atlas-button-primary">
-                Browse Topics
+                Choose a language
               </Link>
               <Link
                 href="/interview"
@@ -63,15 +101,21 @@ export default function Home() {
           </section>
         </section>
 
+        <LanguagePicker {...languages} />
+
         <section className="home-sections" aria-label="StudyHub activities">
           <div className="home-section">
-            <h2>Study a topic</h2>
+            <h2>Study a language</h2>
+            <Link href="/roadmap" className="index-row">
+              <strong>Java Roadmap</strong>
+              <span>One path from zero to interview-ready, with your progress</span>
+            </Link>
             <Link href="/topics" className="index-row">
-              <strong>Browse Topics</strong>
+              <strong>Browse Languages</strong>
               <span>Lessons, examples, and analogies</span>
             </Link>
             <Link href="/topics" className="index-row">
-              <strong>Choose a subtopic</strong>
+              <strong>Choose a lesson</strong>
               <span>Find a lesson to open</span>
             </Link>
           </div>

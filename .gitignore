@@ -21,6 +21,8 @@
 /build
 /public/playground/clang/
 /public/playground/java-wasm/
+/public/search-index.json
+/public/flashcards.json
 
 # misc
 .DS_Store
@@ -41,3 +43,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# downloaded jars for lesson samples
+/.java-deps/
