@@ -576,7 +576,7 @@ Typical questions (more in [Interview Q&A](/interview)):
 * Closures hold variables, not copies of values, and keep their environment alive while they are reachable.
 * Prefer small, pure functions, early returns and few parameters.
 
-Next: Strings and Template Literals, working with text.
+Next: [Strings and Template Literals](lesson:strings-and-template-literals), working with text.
 
 ## References
 

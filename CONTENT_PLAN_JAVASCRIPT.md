@@ -11,7 +11,7 @@ Sources of truth: lessons in `content/javascript/*.md` (format in `content/javas
 | Measure | Value |
 |---|---|
 | Phase JA (pipeline) | Done: tracks config, `--lang=javascript` verify/seed, Node runner, `npm run js:verify` / `js:seed` |
-| Phase JB-JC (lessons) | In progress: **8 of 66 written** (J1: lessons 1-4, J2: lessons 5-8), 97 samples run and matched on Node 26 |
+| Phase JB-JC (lessons) | In progress: **12 of 66 written** (J1: lessons 1-4, J2: 5-8, J3: 9-12), 156 samples run and matched on Node 26 |
 | Phase JD (interview bank) | Not started |
 | Phase JE (app: JavaScript stages on Languages/Roadmap pages, interview language) | Not started |
 
@@ -29,10 +29,10 @@ The four existing lessons keep their titles (database keys) and are rewritten to
 | | 6 | Operators and Equality Verified |
 | 2 Core language | 7 | Conditions and Loops Verified |
 | | 8 | Functions and Closures (existing) Verified |
-| | 9 | Strings and Template Literals | |
-| | 10 | Numbers, Math and BigInt | |
-| | 11 | Errors and Debugging | |
-| | 12 | Arrays and Objects (existing) | |
+| | 9 | Strings and Template Literals Verified |
+| | 10 | Numbers, Math and BigInt Verified |
+| | 11 | Errors and Debugging Verified |
+| | 12 | Arrays and Objects (existing) Verified |
 | 3 Data | 13 | Array Methods | |
 | | 14 | Objects in Depth | |
 | | 15 | Destructuring, Spread and Rest | |
@@ -88,6 +88,8 @@ The four existing lessons keep their titles (database keys) and are rewritten to
 | | 65 | Cheat Sheet: this, Closures and Prototypes | |
 | | 66 | Cheat Sheet: Modern JavaScript (ES2015 to ES2026) | |
 
-Batches: J1 = lessons 1-4 (done), J2 = 5-8 (done), J3 = 9-12, then stage by stage. Reminder after every batch: restart `npm run dev` (lesson route has `dynamicParams = false`).
+Batches: J1 = lessons 1-4 (done), J2 = 5-8 (done), J3 = 9-12 (done), then stage by stage. Reminder after every batch: restart `npm run dev` (lesson route has `dynamicParams = false`).
 
-Open items: lesson 8 ends with a plain-text "Next" (Strings and Template Literals) until lesson 9 exists; turn it into a `lesson:` link in batch J3. The two remaining old lessons (Arrays and Objects, Promises and Async Functions) keep their old content until their batch and have temporary final `order` values (12, 35).
+Open items: lesson 12 ends with a plain-text "Next" (Array Methods) until lesson 13 exists; turn it into a `lesson:` link in batch J4. The one remaining old lesson (Promises and Async Functions) keeps its old content until its batch and has the temporary final `order` 35.
+
+Authoring tip: `loadLessons` rejects duplicate block titles, so a `### Example` heading must not repeat the title of a `## Concept: ...` heading in the same lesson.
