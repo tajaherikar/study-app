@@ -17,7 +17,7 @@ Sources of truth: lessons in `content/java/*.md` (format in `content/java/README
 | Lessons written | **63**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones) |
 | Java samples compiled and run | **795** (JDK 25.0.5; lessons 59-63 add 23 samples; lesson 62 is verified through a real Maven build instead) |
 | Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `65d86ce` plus uncommitted C6c |
-| Phase D (Interview Prep Track) | **In progress**: D1, D2 done (71 questions, 20 verified coding problems) |
+| Phase D (Interview Prep Track) | **In progress**: D1 to D3 done (87 questions: 20 verified coding problems, 6 verified low-level designs, 9 system-design questions) |
 | Phase E (app features) | Not started, needs approval |
 
 Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
@@ -264,9 +264,14 @@ Phase C is complete: 63 lessons.
 * 20 problems in two categories: Arrays, Strings & Hashing (10: two sum, anagrams, palindrome, first unique char, longest unique substring, merge intervals, move zeroes, top-k, valid brackets, missing number) and Recursion, Trees & Concurrency (10: Fibonacci, reverse list, cycle detection, tree depth and BFS, validate BST, binary search, LRU cache, producer-consumer, odd-even threads, lazy singleton). Each has the idea, complexity, a verified solution, tips and follow-ups. Concurrency samples print only invariants and were re-run 4 times.
 * Bank now: 71 questions (25 beginner, 37 intermediate, 9 advanced; 20 coding).
 
+### Batch D3 (done): low-level and system design
+
+* Low-Level Design (6, verified code with an injected clock where time matters): parking lot, token-bucket rate limiter, vending machine (state), single elevator (SCAN), notification system (strategy), URL shortener (Base62).
+* System Design Basics (9, no code): approach, CAP, scaling databases, caching, load balancing, URL shortener at scale, REST API design, horizontal scaling, payments (idempotency, outbox, saga), monitoring.
+* Bank now: 87 questions (27 beginner, 49 intermediate, 11 advanced; 55 very common).
+
 ### Remaining Phase D batches (proposed)
 
-* D3: low-level design exercises (parking lot, elevator, rate limiter, vending machine) with verified code, and system-design basics.
 * D4: behavioural guidance and cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
 * D5: more questions (OOP deep dives, Java 8 to 25 features, exceptions, testing) up to about 150 total, plus a review pass.
 

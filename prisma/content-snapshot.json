@@ -19897,7 +19897,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1000,
       "createdAt": "2026-12-23T12:04:06.531Z",
-      "updatedAt": "2026-12-23T12:08:09.300Z"
+      "updatedAt": "2026-12-23T12:10:20.319Z"
     },
     {
       "id": "cmy0348wb0001z0lpbocvhg6c",
@@ -19913,7 +19913,7 @@
       "lessonTitle": "The Object Class",
       "order": 1001,
       "createdAt": "2026-12-23T12:04:06.539Z",
-      "updatedAt": "2026-12-23T12:08:09.310Z"
+      "updatedAt": "2026-12-23T12:10:20.328Z"
     },
     {
       "id": "cmy0348wh0002z0lpd79qypy0",
@@ -19929,7 +19929,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1002,
       "createdAt": "2026-12-23T12:04:06.545Z",
-      "updatedAt": "2026-12-23T12:08:09.319Z"
+      "updatedAt": "2026-12-23T12:10:20.335Z"
     },
     {
       "id": "cmy0348wo0003z0lpry9kul6c",
@@ -19945,7 +19945,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1003,
       "createdAt": "2026-12-23T12:04:06.552Z",
-      "updatedAt": "2026-12-23T12:08:09.325Z"
+      "updatedAt": "2026-12-23T12:10:20.340Z"
     },
     {
       "id": "cmy0348ws0004z0lpf1yb9yqn",
@@ -19961,7 +19961,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1004,
       "createdAt": "2026-12-23T12:04:06.556Z",
-      "updatedAt": "2026-12-23T12:08:09.329Z"
+      "updatedAt": "2026-12-23T12:10:20.344Z"
     },
     {
       "id": "cmy0348ww0005z0lpaemaiz2p",
@@ -19977,7 +19977,7 @@
       "lessonTitle": "The Object Class",
       "order": 1005,
       "createdAt": "2026-12-23T12:04:06.560Z",
-      "updatedAt": "2026-12-23T12:08:09.333Z"
+      "updatedAt": "2026-12-23T12:10:20.349Z"
     },
     {
       "id": "cmy0348x10006z0lpoqg64ob3",
@@ -19993,7 +19993,7 @@
       "lessonTitle": "Abstract Classes and Interfaces",
       "order": 1006,
       "createdAt": "2026-12-23T12:04:06.565Z",
-      "updatedAt": "2026-12-23T12:08:09.337Z"
+      "updatedAt": "2026-12-23T12:10:20.354Z"
     },
     {
       "id": "cmy0348x50007z0lp3iehr69q",
@@ -20009,7 +20009,7 @@
       "lessonTitle": "Polymorphism",
       "order": 1007,
       "createdAt": "2026-12-23T12:04:06.569Z",
-      "updatedAt": "2026-12-23T12:08:09.341Z"
+      "updatedAt": "2026-12-23T12:10:20.362Z"
     },
     {
       "id": "cmy0348x80008z0lppj18q4xk",
@@ -20025,7 +20025,7 @@
       "lessonTitle": "Exceptions",
       "order": 1008,
       "createdAt": "2026-12-23T12:04:06.572Z",
-      "updatedAt": "2026-12-23T12:08:09.344Z"
+      "updatedAt": "2026-12-23T12:10:20.366Z"
     },
     {
       "id": "cmy0348xc0009z0lp6w8df14a",
@@ -20041,7 +20041,7 @@
       "lessonTitle": "Exceptions",
       "order": 1009,
       "createdAt": "2026-12-23T12:04:06.576Z",
-      "updatedAt": "2026-12-23T12:08:09.348Z"
+      "updatedAt": "2026-12-23T12:10:20.371Z"
     },
     {
       "id": "cmy0348xg000az0lp8k6rvdtl",
@@ -20057,7 +20057,7 @@
       "lessonTitle": "Wrapper Classes and Autoboxing",
       "order": 1010,
       "createdAt": "2026-12-23T12:04:06.580Z",
-      "updatedAt": "2026-12-23T12:08:09.351Z"
+      "updatedAt": "2026-12-23T12:10:20.374Z"
     },
     {
       "id": "cmy0348xj000bz0lp8ljw00gy",
@@ -20073,7 +20073,7 @@
       "lessonTitle": "Encapsulation and Immutability",
       "order": 1011,
       "createdAt": "2026-12-23T12:04:06.583Z",
-      "updatedAt": "2026-12-23T12:08:09.354Z"
+      "updatedAt": "2026-12-23T12:10:20.378Z"
     },
     {
       "id": "cmy0348xm000cz0lpnks117ir",
@@ -20089,7 +20089,7 @@
       "lessonTitle": "Records",
       "order": 1012,
       "createdAt": "2026-12-23T12:04:06.586Z",
-      "updatedAt": "2026-12-23T12:08:09.359Z"
+      "updatedAt": "2026-12-23T12:10:20.381Z"
     },
     {
       "id": "cmy0348xq000dz0lpqp6p9zp2",
@@ -20105,7 +20105,7 @@
       "lessonTitle": "Exceptions",
       "order": 1013,
       "createdAt": "2026-12-23T12:04:06.590Z",
-      "updatedAt": "2026-12-23T12:08:09.362Z"
+      "updatedAt": "2026-12-23T12:10:20.384Z"
     },
     {
       "id": "cmy0348xu000ez0lp6u5qkd73",
@@ -20121,7 +20121,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1014,
       "createdAt": "2026-12-23T12:04:06.594Z",
-      "updatedAt": "2026-12-23T12:08:09.365Z"
+      "updatedAt": "2026-12-23T12:10:20.387Z"
     },
     {
       "id": "cmy0348xy000fz0lpjx1ak1e8",
@@ -20137,7 +20137,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1015,
       "createdAt": "2026-12-23T12:04:06.598Z",
-      "updatedAt": "2026-12-23T12:08:09.368Z"
+      "updatedAt": "2026-12-23T12:10:20.389Z"
     },
     {
       "id": "cmy0348y2000gz0lpgcvepyt0",
@@ -20153,7 +20153,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1016,
       "createdAt": "2026-12-23T12:04:06.602Z",
-      "updatedAt": "2026-12-23T12:08:09.371Z"
+      "updatedAt": "2026-12-23T12:10:20.392Z"
     },
     {
       "id": "cmy0348y5000hz0lpjiom34yx",
@@ -20169,7 +20169,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1017,
       "createdAt": "2026-12-23T12:04:06.605Z",
-      "updatedAt": "2026-12-23T12:08:09.375Z"
+      "updatedAt": "2026-12-23T12:10:20.395Z"
     },
     {
       "id": "cmy0348ya000iz0lp5rb3pd0g",
@@ -20185,7 +20185,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1018,
       "createdAt": "2026-12-23T12:04:06.610Z",
-      "updatedAt": "2026-12-23T12:08:09.382Z"
+      "updatedAt": "2026-12-23T12:10:20.398Z"
     },
     {
       "id": "cmy0348ye000jz0lpntfcwo0r",
@@ -20201,7 +20201,7 @@
       "lessonTitle": "Sorting with Comparable and Comparator",
       "order": 1019,
       "createdAt": "2026-12-23T12:04:06.614Z",
-      "updatedAt": "2026-12-23T12:08:09.385Z"
+      "updatedAt": "2026-12-23T12:10:20.401Z"
     },
     {
       "id": "cmy0348yh000kz0lptwgpq7qy",
@@ -20217,7 +20217,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1020,
       "createdAt": "2026-12-23T12:04:06.617Z",
-      "updatedAt": "2026-12-23T12:08:09.389Z"
+      "updatedAt": "2026-12-23T12:10:20.405Z"
     },
     {
       "id": "cmy0348yl000lz0lpydihjg33",
@@ -20233,7 +20233,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1021,
       "createdAt": "2026-12-23T12:04:06.621Z",
-      "updatedAt": "2026-12-23T12:08:09.392Z"
+      "updatedAt": "2026-12-23T12:10:20.408Z"
     },
     {
       "id": "cmy0348yo000mz0lpsm4bdx6f",
@@ -20249,7 +20249,7 @@
       "lessonTitle": "Streams - Collectors and Advanced Operations",
       "order": 1022,
       "createdAt": "2026-12-23T12:04:06.624Z",
-      "updatedAt": "2026-12-23T12:08:09.395Z"
+      "updatedAt": "2026-12-23T12:10:20.410Z"
     },
     {
       "id": "cmy0348ys000nz0lp3rqdflwy",
@@ -20265,7 +20265,7 @@
       "lessonTitle": "Optional",
       "order": 1023,
       "createdAt": "2026-12-23T12:04:06.628Z",
-      "updatedAt": "2026-12-23T12:08:09.398Z"
+      "updatedAt": "2026-12-23T12:10:20.414Z"
     },
     {
       "id": "cmy0348yw000oz0lpc7dmkr9w",
@@ -20281,7 +20281,7 @@
       "lessonTitle": "Generics",
       "order": 1024,
       "createdAt": "2026-12-23T12:04:06.632Z",
-      "updatedAt": "2026-12-23T12:08:09.402Z"
+      "updatedAt": "2026-12-23T12:10:20.417Z"
     },
     {
       "id": "cmy0348z0000pz0lpomaw37cu",
@@ -20297,7 +20297,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1025,
       "createdAt": "2026-12-23T12:04:06.636Z",
-      "updatedAt": "2026-12-23T12:08:09.406Z"
+      "updatedAt": "2026-12-23T12:10:20.420Z"
     },
     {
       "id": "cmy0348z3000qz0lpkq6153nm",
@@ -20313,7 +20313,7 @@
       "lessonTitle": "Threads and Concurrency Basics",
       "order": 1026,
       "createdAt": "2026-12-23T12:04:06.639Z",
-      "updatedAt": "2026-12-23T12:08:09.409Z"
+      "updatedAt": "2026-12-23T12:10:20.423Z"
     },
     {
       "id": "cmy0348z7000rz0lpm26072w5",
@@ -20329,7 +20329,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1027,
       "createdAt": "2026-12-23T12:04:06.643Z",
-      "updatedAt": "2026-12-23T12:08:09.412Z"
+      "updatedAt": "2026-12-23T12:10:20.427Z"
     },
     {
       "id": "cmy0348za000sz0lp2lyorzpm",
@@ -20345,7 +20345,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1028,
       "createdAt": "2026-12-23T12:04:06.646Z",
-      "updatedAt": "2026-12-23T12:08:09.415Z"
+      "updatedAt": "2026-12-23T12:10:20.430Z"
     },
     {
       "id": "cmy0348zc000tz0lpadyhpot0",
@@ -20361,7 +20361,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1029,
       "createdAt": "2026-12-23T12:04:06.648Z",
-      "updatedAt": "2026-12-23T12:08:09.417Z"
+      "updatedAt": "2026-12-23T12:10:20.433Z"
     },
     {
       "id": "cmy0348zg000uz0lp3448r57a",
@@ -20377,7 +20377,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1030,
       "createdAt": "2026-12-23T12:04:06.652Z",
-      "updatedAt": "2026-12-23T12:08:09.420Z"
+      "updatedAt": "2026-12-23T12:10:20.436Z"
     },
     {
       "id": "cmy0348zj000vz0lpzh4odpqz",
@@ -20393,7 +20393,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1031,
       "createdAt": "2026-12-23T12:04:06.655Z",
-      "updatedAt": "2026-12-23T12:08:09.423Z"
+      "updatedAt": "2026-12-23T12:10:20.439Z"
     },
     {
       "id": "cmy0348zn000wz0lpz425suy1",
@@ -20409,7 +20409,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1032,
       "createdAt": "2026-12-23T12:04:06.659Z",
-      "updatedAt": "2026-12-23T12:08:09.425Z"
+      "updatedAt": "2026-12-23T12:10:20.443Z"
     },
     {
       "id": "cmy0348zq000xz0lp8rkhqolh",
@@ -20425,7 +20425,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1033,
       "createdAt": "2026-12-23T12:04:06.662Z",
-      "updatedAt": "2026-12-23T12:08:09.428Z"
+      "updatedAt": "2026-12-23T12:10:20.447Z"
     },
     {
       "id": "cmy0348zt000yz0lpnji3whsp",
@@ -20441,7 +20441,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1034,
       "createdAt": "2026-12-23T12:04:06.665Z",
-      "updatedAt": "2026-12-23T12:08:09.430Z"
+      "updatedAt": "2026-12-23T12:10:20.451Z"
     },
     {
       "id": "cmy0348zv000zz0lpt44y0g25",
@@ -20457,7 +20457,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1035,
       "createdAt": "2026-12-23T12:04:06.668Z",
-      "updatedAt": "2026-12-23T12:08:09.432Z"
+      "updatedAt": "2026-12-23T12:10:20.455Z"
     },
     {
       "id": "cmy0348zz0010z0lpisz7i8kd",
@@ -20473,7 +20473,7 @@
       "lessonTitle": "Capstone 3 - A Concurrent Order Processor",
       "order": 1036,
       "createdAt": "2026-12-23T12:04:06.671Z",
-      "updatedAt": "2026-12-23T12:08:09.434Z"
+      "updatedAt": "2026-12-23T12:10:20.459Z"
     },
     {
       "id": "cmy0349020011z0lp4ellwyrt",
@@ -20489,7 +20489,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1037,
       "createdAt": "2026-12-23T12:04:06.674Z",
-      "updatedAt": "2026-12-23T12:08:09.437Z"
+      "updatedAt": "2026-12-23T12:10:20.462Z"
     },
     {
       "id": "cmy0349050012z0lplstmq9iu",
@@ -20505,7 +20505,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1038,
       "createdAt": "2026-12-23T12:04:06.677Z",
-      "updatedAt": "2026-12-23T12:08:09.439Z"
+      "updatedAt": "2026-12-23T12:10:20.465Z"
     },
     {
       "id": "cmy0349080013z0lpzdwfka9d",
@@ -20521,7 +20521,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1039,
       "createdAt": "2026-12-23T12:04:06.680Z",
-      "updatedAt": "2026-12-23T12:08:09.442Z"
+      "updatedAt": "2026-12-23T12:10:20.469Z"
     },
     {
       "id": "cmy03490b0014z0lpbgjcegod",
@@ -20537,7 +20537,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1040,
       "createdAt": "2026-12-23T12:04:06.683Z",
-      "updatedAt": "2026-12-23T12:08:09.444Z"
+      "updatedAt": "2026-12-23T12:10:20.472Z"
     },
     {
       "id": "cmy03490f0015z0lp17grago0",
@@ -20553,7 +20553,7 @@
       "lessonTitle": "Spring Boot and REST APIs",
       "order": 1041,
       "createdAt": "2026-12-23T12:04:06.687Z",
-      "updatedAt": "2026-12-23T12:08:09.447Z"
+      "updatedAt": "2026-12-23T12:10:20.475Z"
     },
     {
       "id": "cmy03490i0016z0lpu3784h6s",
@@ -20569,7 +20569,7 @@
       "lessonTitle": "Capstone 2 - A Task Manager REST API",
       "order": 1042,
       "createdAt": "2026-12-23T12:04:06.690Z",
-      "updatedAt": "2026-12-23T12:08:09.449Z"
+      "updatedAt": "2026-12-23T12:10:20.479Z"
     },
     {
       "id": "cmy03490l0017z0lpia8g2y03",
@@ -20585,7 +20585,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1043,
       "createdAt": "2026-12-23T12:04:06.693Z",
-      "updatedAt": "2026-12-23T12:08:09.451Z"
+      "updatedAt": "2026-12-23T12:10:20.483Z"
     },
     {
       "id": "cmy03490n0018z0lp242olaws",
@@ -20601,7 +20601,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1044,
       "createdAt": "2026-12-23T12:04:06.695Z",
-      "updatedAt": "2026-12-23T12:08:09.453Z"
+      "updatedAt": "2026-12-23T12:10:20.486Z"
     },
     {
       "id": "cmy03490q0019z0lpck25mst6",
@@ -20617,7 +20617,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1045,
       "createdAt": "2026-12-23T12:04:06.698Z",
-      "updatedAt": "2026-12-23T12:08:09.456Z"
+      "updatedAt": "2026-12-23T12:10:20.490Z"
     },
     {
       "id": "cmy03490s001az0lpx6q4jnrz",
@@ -20633,7 +20633,7 @@
       "lessonTitle": "JDBC and Relational Databases",
       "order": 1046,
       "createdAt": "2026-12-23T12:04:06.700Z",
-      "updatedAt": "2026-12-23T12:08:09.460Z"
+      "updatedAt": "2026-12-23T12:10:20.494Z"
     },
     {
       "id": "cmy03490u001bz0lpt3prvgf2",
@@ -20649,7 +20649,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1047,
       "createdAt": "2026-12-23T12:04:06.702Z",
-      "updatedAt": "2026-12-23T12:08:09.462Z"
+      "updatedAt": "2026-12-23T12:10:20.497Z"
     },
     {
       "id": "cmy03490x001cz0lpirqxdy0d",
@@ -20665,7 +20665,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1048,
       "createdAt": "2026-12-23T12:04:06.705Z",
-      "updatedAt": "2026-12-23T12:08:09.465Z"
+      "updatedAt": "2026-12-23T12:10:20.501Z"
     },
     {
       "id": "cmy034910001dz0lpdgr7ajp3",
@@ -20681,7 +20681,7 @@
       "lessonTitle": "Messaging, Containers and Deployment",
       "order": 1049,
       "createdAt": "2026-12-23T12:04:06.708Z",
-      "updatedAt": "2026-12-23T12:08:09.467Z"
+      "updatedAt": "2026-12-23T12:10:20.505Z"
     },
     {
       "id": "cmy034913001ez0lp5b77tlqk",
@@ -20697,7 +20697,7 @@
       "lessonTitle": "Mocking and Test Design with Mockito and AssertJ",
       "order": 1050,
       "createdAt": "2026-12-23T12:04:06.711Z",
-      "updatedAt": "2026-12-23T12:08:09.471Z"
+      "updatedAt": "2026-12-23T12:10:20.508Z"
     },
     {
       "id": "cmy039gcn00005clp31m3pgim",
@@ -20713,7 +20713,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1051,
       "createdAt": "2026-12-23T12:08:09.479Z",
-      "updatedAt": "2026-12-23T12:08:09.479Z"
+      "updatedAt": "2026-12-23T12:10:20.512Z"
     },
     {
       "id": "cmy039gcr00015clplwihhyij",
@@ -20729,7 +20729,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1052,
       "createdAt": "2026-12-23T12:08:09.483Z",
-      "updatedAt": "2026-12-23T12:08:09.483Z"
+      "updatedAt": "2026-12-23T12:10:20.515Z"
     },
     {
       "id": "cmy039gcw00025clpvmrl6qej",
@@ -20745,7 +20745,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1053,
       "createdAt": "2026-12-23T12:08:09.488Z",
-      "updatedAt": "2026-12-23T12:08:09.488Z"
+      "updatedAt": "2026-12-23T12:10:20.519Z"
     },
     {
       "id": "cmy039gd000035clpqus405bq",
@@ -20761,7 +20761,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1054,
       "createdAt": "2026-12-23T12:08:09.492Z",
-      "updatedAt": "2026-12-23T12:08:09.492Z"
+      "updatedAt": "2026-12-23T12:10:20.522Z"
     },
     {
       "id": "cmy039gd400045clpx39pdlge",
@@ -20777,7 +20777,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1055,
       "createdAt": "2026-12-23T12:08:09.496Z",
-      "updatedAt": "2026-12-23T12:08:09.496Z"
+      "updatedAt": "2026-12-23T12:10:20.527Z"
     },
     {
       "id": "cmy039gd600055clpc703kcjr",
@@ -20793,7 +20793,7 @@
       "lessonTitle": "Sorting with Comparable and Comparator",
       "order": 1056,
       "createdAt": "2026-12-23T12:08:09.498Z",
-      "updatedAt": "2026-12-23T12:08:09.498Z"
+      "updatedAt": "2026-12-23T12:10:20.531Z"
     },
     {
       "id": "cmy039gd900065clpcfrdltjc",
@@ -20809,7 +20809,7 @@
       "lessonTitle": "Arrays and Collections",
       "order": 1057,
       "createdAt": "2026-12-23T12:08:09.501Z",
-      "updatedAt": "2026-12-23T12:08:09.501Z"
+      "updatedAt": "2026-12-23T12:10:20.534Z"
     },
     {
       "id": "cmy039gdb00075clpu2qcn7ie",
@@ -20825,7 +20825,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1058,
       "createdAt": "2026-12-23T12:08:09.503Z",
-      "updatedAt": "2026-12-23T12:08:09.503Z"
+      "updatedAt": "2026-12-23T12:10:20.538Z"
     },
     {
       "id": "cmy039gdd00085clpui8gb5zm",
@@ -20841,7 +20841,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1059,
       "createdAt": "2026-12-23T12:08:09.505Z",
-      "updatedAt": "2026-12-23T12:08:09.505Z"
+      "updatedAt": "2026-12-23T12:10:20.541Z"
     },
     {
       "id": "cmy039gdg00095clpf5coghbl",
@@ -20857,7 +20857,7 @@
       "lessonTitle": "Operators and Expressions",
       "order": 1060,
       "createdAt": "2026-12-23T12:08:09.508Z",
-      "updatedAt": "2026-12-23T12:08:09.508Z"
+      "updatedAt": "2026-12-23T12:10:20.543Z"
     },
     {
       "id": "cmy039gdj000a5clp7my14y0q",
@@ -20873,7 +20873,7 @@
       "lessonTitle": "Conditions, Loops, and Methods",
       "order": 1061,
       "createdAt": "2026-12-23T12:08:09.511Z",
-      "updatedAt": "2026-12-23T12:08:09.511Z"
+      "updatedAt": "2026-12-23T12:10:20.545Z"
     },
     {
       "id": "cmy039gdl000b5clpgifgyodt",
@@ -20889,7 +20889,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1062,
       "createdAt": "2026-12-23T12:08:09.513Z",
-      "updatedAt": "2026-12-23T12:08:09.513Z"
+      "updatedAt": "2026-12-23T12:10:20.548Z"
     },
     {
       "id": "cmy039gdp000c5clpxwhzbkmi",
@@ -20905,7 +20905,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1063,
       "createdAt": "2026-12-23T12:08:09.517Z",
-      "updatedAt": "2026-12-23T12:08:09.517Z"
+      "updatedAt": "2026-12-23T12:10:20.551Z"
     },
     {
       "id": "cmy039gdt000d5clptxsts9fr",
@@ -20921,7 +20921,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1064,
       "createdAt": "2026-12-23T12:08:09.521Z",
-      "updatedAt": "2026-12-23T12:08:09.521Z"
+      "updatedAt": "2026-12-23T12:10:20.554Z"
     },
     {
       "id": "cmy039gdw000e5clpysabzche",
@@ -20937,7 +20937,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1065,
       "createdAt": "2026-12-23T12:08:09.524Z",
-      "updatedAt": "2026-12-23T12:08:09.524Z"
+      "updatedAt": "2026-12-23T12:10:20.558Z"
     },
     {
       "id": "cmy039ge0000f5clp9k05ayvj",
@@ -20953,7 +20953,7 @@
       "lessonTitle": "Arrays and Collections",
       "order": 1066,
       "createdAt": "2026-12-23T12:08:09.528Z",
-      "updatedAt": "2026-12-23T12:08:09.528Z"
+      "updatedAt": "2026-12-23T12:10:20.561Z"
     },
     {
       "id": "cmy039ge4000g5clp8ri6qfki",
@@ -20969,7 +20969,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1067,
       "createdAt": "2026-12-23T12:08:09.532Z",
-      "updatedAt": "2026-12-23T12:08:09.532Z"
+      "updatedAt": "2026-12-23T12:10:20.565Z"
     },
     {
       "id": "cmy039ge7000h5clpihm1zi0w",
@@ -20985,7 +20985,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1068,
       "createdAt": "2026-12-23T12:08:09.535Z",
-      "updatedAt": "2026-12-23T12:08:09.535Z"
+      "updatedAt": "2026-12-23T12:10:20.569Z"
     },
     {
       "id": "cmy039gea000i5clpesfa8u5w",
@@ -21001,7 +21001,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1069,
       "createdAt": "2026-12-23T12:08:09.538Z",
-      "updatedAt": "2026-12-23T12:08:09.538Z"
+      "updatedAt": "2026-12-23T12:10:20.572Z"
     },
     {
       "id": "cmy039gee000j5clprarigef3",
@@ -21017,7 +21017,263 @@
       "lessonTitle": "Design Patterns in Java",
       "order": 1070,
       "createdAt": "2026-12-23T12:08:09.543Z",
-      "updatedAt": "2026-12-23T12:08:09.543Z"
+      "updatedAt": "2026-12-23T12:10:20.575Z"
+    },
+    {
+      "id": "cmy03c9ie00002glp7huzhncu",
+      "question": "Design a parking lot.",
+      "answer": "**Approach.** Start by clarifying requirements: vehicle types (motorcycle, car, truck), slot sizes, multiple levels or one, pricing, entry and exit. Find the nouns: `Vehicle`, `Slot`, `Ticket`, `ParkingLot`. Keep the **allocation policy** (which slot to give) separate from the lot so it can change (nearest, cheapest, by size). Make the data model small and the rules explicit: a vehicle fits a slot of its size or larger. Money and time are inputs (a clock), never read inside the logic, so it is testable.\n\n```java\nimport java.time.Duration;\nimport java.time.Instant;\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.Optional;\n\npublic class Main {\n    enum Size { SMALL, MEDIUM, LARGE }\n\n    enum VehicleType {\n        MOTORCYCLE(Size.SMALL), CAR(Size.MEDIUM), TRUCK(Size.LARGE);\n\n        final Size needs;\n\n        VehicleType(Size needs) {\n            this.needs = needs;\n        }\n    }\n\n    record Ticket(int id, String plate, int slotNumber, Instant entered) {\n    }\n\n    static class Slot {\n        final int number;\n        final Size size;\n        boolean taken;\n\n        Slot(int number, Size size) {\n            this.number = number;\n            this.size = size;\n        }\n    }\n\n    static class ParkingLot {\n        private final List<Slot> slots = new ArrayList<>();\n        private int nextTicket = 1;\n\n        ParkingLot(int small, int medium, int large) {\n            int n = 1;\n            for (int i = 0; i < small; i++) slots.add(new Slot(n++, Size.SMALL));\n            for (int i = 0; i < medium; i++) slots.add(new Slot(n++, Size.MEDIUM));\n            for (int i = 0; i < large; i++) slots.add(new Slot(n++, Size.LARGE));\n        }\n\n        // Policy: the smallest free slot that fits, lowest number first.\n        Optional<Ticket> park(String plate, VehicleType type, Instant now) {\n            return slots.stream()\n                    .filter(s -> !s.taken && s.size.compareTo(type.needs) >= 0)\n                    .min((a, b) -> a.size != b.size ? a.size.compareTo(b.size) : Integer.compare(a.number, b.number))\n                    .map(s -> {\n                        s.taken = true;\n                        return new Ticket(nextTicket++, plate, s.number, now);\n                    });\n        }\n\n        // Pay per started hour, 2 per hour.\n        long leave(Ticket ticket, Instant now) {\n            slots.get(ticket.slotNumber() - 1).taken = false;\n            long minutes = Duration.between(ticket.entered(), now).toMinutes();\n            long hours = Math.max(1, (minutes + 59) / 60);\n            return hours * 2;\n        }\n    }\n\n    public static void main(String[] args) {\n        ParkingLot lot = new ParkingLot(1, 1, 1);\n        Instant t0 = Instant.parse(\"2026-01-01T10:00:00Z\");\n\n        Ticket bike = lot.park(\"B-1\", VehicleType.MOTORCYCLE, t0).orElseThrow();\n        Ticket car = lot.park(\"C-1\", VehicleType.CAR, t0).orElseThrow();\n        System.out.println(\"bike slot \" + bike.slotNumber() + \", car slot \" + car.slotNumber());\n\n        Optional<Ticket> second = lot.park(\"C-2\", VehicleType.CAR, t0);      // medium taken: falls back to the large one\n        System.out.println(\"second car gets slot \" + second.orElseThrow().slotNumber());\n        System.out.println(\"truck parks: \" + lot.park(\"T-1\", VehicleType.TRUCK, t0).isPresent());\n\n        System.out.println(\"bike pays \" + lot.leave(bike, t0.plus(Duration.ofMinutes(61))));\n        System.out.println(\"car pays \" + lot.leave(car, t0.plus(Duration.ofMinutes(10))));\n    }\n}\n```\n```output\nbike slot 1, car slot 2\nsecond car gets slot 3\ntruck parks: false\nbike pays 4\ncar pays 2\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Low-Level Design",
+      "followUps": "How would you add several pricing strategies? (A `PricingPolicy` interface.) How would you make it thread-safe? How would you support electric-vehicle slots?",
+      "tips": "Say what you left out on purpose (levels, payment methods, concurrency) and how each would be added. If several entrances park cars at the same time, `park` needs to be atomic (a lock or an atomic flag per slot).",
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nn000l2slpq324ffjf",
+      "lessonTitle": "Composition over Inheritance and SOLID",
+      "order": 1071,
+      "createdAt": "2026-12-23T12:10:20.582Z",
+      "updatedAt": "2026-12-23T12:10:20.582Z"
+    },
+    {
+      "id": "cmy03c9il00012glpfjk9fwl8",
+      "question": "Design a rate limiter.",
+      "answer": "**Approach.** Pick the algorithm and justify it. **Token bucket**: a bucket holds up to `capacity` tokens and refills at a fixed rate; each request takes one token or is rejected. It allows short bursts and a steady average rate, uses O(1) memory per client, and is what most APIs use. Alternatives: fixed window (simple, but double bursts at window edges), sliding window log (exact, more memory), leaky bucket (smooths output). Inject the clock so the behaviour is testable, and keep one bucket per client key in a `ConcurrentHashMap`.\n\n```java\nimport java.util.Map;\nimport java.util.concurrent.ConcurrentHashMap;\nimport java.util.function.LongSupplier;\n\npublic class Main {\n    static class TokenBucket {\n        private final long capacity;\n        private final double refillPerSecond;\n        private final LongSupplier nanoClock;\n        private double tokens;\n        private long lastRefill;\n\n        TokenBucket(long capacity, double refillPerSecond, LongSupplier nanoClock) {\n            this.capacity = capacity;\n            this.refillPerSecond = refillPerSecond;\n            this.nanoClock = nanoClock;\n            this.tokens = capacity;\n            this.lastRefill = nanoClock.getAsLong();\n        }\n\n        synchronized boolean tryAcquire() {\n            long now = nanoClock.getAsLong();\n            tokens = Math.min(capacity, tokens + (now - lastRefill) / 1e9 * refillPerSecond);\n            lastRefill = now;\n            if (tokens >= 1) {\n                tokens -= 1;\n                return true;\n            }\n            return false;\n        }\n    }\n\n    static class RateLimiter {\n        private final Map<String, TokenBucket> buckets = new ConcurrentHashMap<>();\n        private final long capacity;\n        private final double perSecond;\n        private final LongSupplier clock;\n\n        RateLimiter(long capacity, double perSecond, LongSupplier clock) {\n            this.capacity = capacity;\n            this.perSecond = perSecond;\n            this.clock = clock;\n        }\n\n        boolean allow(String client) {\n            return buckets.computeIfAbsent(client, k -> new TokenBucket(capacity, perSecond, clock)).tryAcquire();\n        }\n    }\n\n    public static void main(String[] args) {\n        long[] now = {0};                                              // fake time in nanoseconds\n        RateLimiter limiter = new RateLimiter(3, 1.0, () -> now[0]);   // burst of 3, then 1 request per second\n\n        StringBuilder sb = new StringBuilder();\n        for (int i = 0; i < 5; i++) {\n            sb.append(limiter.allow(\"alice\") ? 'Y' : 'N');\n        }\n        System.out.println(\"burst of 5:        \" + sb);\n\n        System.out.println(\"bob is separate:   \" + limiter.allow(\"bob\"));\n\n        now[0] += 2_000_000_000L;                                      // two seconds later\n        sb.setLength(0);\n        for (int i = 0; i < 4; i++) {\n            sb.append(limiter.allow(\"alice\") ? 'Y' : 'N');\n        }\n        System.out.println(\"after 2 seconds:   \" + sb);\n    }\n}\n```\n```output\nburst of 5:        YYYNN\nbob is separate:   true\nafter 2 seconds:   YYNN\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Low-Level Design",
+      "followUps": "How do you rate-limit across many servers? (A shared store with atomic operations, or approximate local limits.) How do you stop buckets from leaking memory? (Evict idle ones.)",
+      "tips": "Mention where the limiter runs (API gateway, per instance, or shared in Redis for a cluster) and what you return (HTTP 429 with a `Retry-After` header). `System.nanoTime()` is the right production clock (monotonic), never wall-clock time.",
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46x0015y4lpn4cviwb0",
+      "lessonTitle": "Concurrent Collections and Synchronizers",
+      "order": 1072,
+      "createdAt": "2026-12-23T12:10:20.589Z",
+      "updatedAt": "2026-12-23T12:10:20.589Z"
+    },
+    {
+      "id": "cmy03c9ip00022glpwkg10ucq",
+      "question": "Design a vending machine.",
+      "answer": "**Approach.** The classic **State pattern** question. The machine behaves differently depending on its state (idle, has money, dispensing), so model states explicitly and make illegal actions impossible or rejected. A modern, compact Java version uses an `enum` for the state and a `switch`, with inventory and cash kept in separate small classes. Tell the interviewer about the invariants: you never dispense without enough money, and you always return the right change.\n\n```java\nimport java.util.HashMap;\nimport java.util.Map;\n\npublic class Main {\n    enum State { IDLE, HAS_MONEY }\n\n    static class VendingMachine {\n        private final Map<String, Integer> prices = new HashMap<>();\n        private final Map<String, Integer> stock = new HashMap<>();\n        private State state = State.IDLE;\n        private int credit;\n\n        void load(String item, int price, int quantity) {\n            prices.put(item, price);\n            stock.merge(item, quantity, Integer::sum);\n        }\n\n        void insert(int coins) {\n            credit += coins;\n            state = State.HAS_MONEY;\n        }\n\n        String select(String item) {\n            if (state == State.IDLE) {\n                return \"insert money first\";\n            }\n            if (!prices.containsKey(item) || stock.get(item) == 0) {\n                return item + \" is sold out\";\n            }\n            int price = prices.get(item);\n            if (credit < price) {\n                return \"need \" + (price - credit) + \" more\";\n            }\n            stock.merge(item, -1, Integer::sum);\n            int change = credit - price;\n            credit = 0;\n            state = State.IDLE;\n            return \"dispensed \" + item + \", change \" + change;\n        }\n\n        int cancel() {\n            int refund = credit;\n            credit = 0;\n            state = State.IDLE;\n            return refund;\n        }\n    }\n\n    public static void main(String[] args) {\n        VendingMachine machine = new VendingMachine();\n        machine.load(\"cola\", 3, 1);\n        System.out.println(machine.select(\"cola\"));\n        machine.insert(2);\n        System.out.println(machine.select(\"cola\"));\n        machine.insert(2);\n        System.out.println(machine.select(\"cola\"));\n        machine.insert(5);\n        System.out.println(machine.select(\"cola\"));\n        System.out.println(\"refund \" + machine.cancel());\n    }\n}\n```\n```output\ninsert money first\nneed 1 more\ndispensed cola, change 1\ncola is sold out\nrefund 5\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Low-Level Design",
+      "followUps": null,
+      "tips": "Mention that with many states and behaviours you would switch to the full State pattern (a `State` interface with one class per state) to avoid giant `switch` statements, and that money should be stored as integer cents, never `double`.",
+      "frequency": "COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3z0019lolpje48uqgy",
+      "lessonTitle": "Design Patterns in Java",
+      "order": 1073,
+      "createdAt": "2026-12-23T12:10:20.593Z",
+      "updatedAt": "2026-12-23T12:10:20.593Z"
+    },
+    {
+      "id": "cmy03c9is00032glpkpxxgq4l",
+      "question": "Design an elevator system (single elevator).",
+      "answer": "**Approach.** Clarify first: one or many elevators, how requests are made (floor buttons with direction, cabin buttons), and what \"good\" means (low waiting time, no starvation). A simple correct policy for one elevator is the **SCAN** (\"elevator algorithm\"): keep moving in the current direction serving stops on the way, reverse only when nothing is left ahead. Keep stops in a `TreeSet`, which makes \"next stop above/below\" an O(log n) lookup. Separate the controller (policy) from the cabin (state).\n\n```java\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.TreeSet;\n\npublic class Main {\n    enum Direction { UP, DOWN, IDLE }\n\n    static class Elevator {\n        private int floor;\n        private Direction direction = Direction.IDLE;\n        private final TreeSet<Integer> stops = new TreeSet<>();\n\n        Elevator(int startFloor) {\n            this.floor = startFloor;\n        }\n\n        void request(int target) {\n            if (target != floor) {\n                stops.add(target);\n            }\n        }\n\n        // Moves one floor; returns the floor if a stop was served, or -1.\n        int step() {\n            if (stops.isEmpty()) {\n                direction = Direction.IDLE;\n                return -1;\n            }\n            if (direction == Direction.IDLE) {\n                Integer above = stops.ceiling(floor);                  // nearest stop above (or here)\n                Integer below = stops.floor(floor);                    // nearest stop below\n                boolean goUp = below == null || (above != null && above - floor <= floor - below);\n                direction = goUp ? Direction.UP : Direction.DOWN;      // start towards the nearest stop\n            }\n            // Reverse when nothing is left in the current direction.\n            if (direction == Direction.UP && stops.higher(floor) == null) {\n                direction = Direction.DOWN;\n            } else if (direction == Direction.DOWN && stops.lower(floor) == null) {\n                direction = Direction.UP;\n            }\n            floor += direction == Direction.UP ? 1 : -1;\n            return stops.remove(floor) ? floor : -1;\n        }\n    }\n\n    public static void main(String[] args) {\n        Elevator elevator = new Elevator(5);\n        elevator.request(8);\n        elevator.request(2);\n        elevator.request(6);\n        elevator.request(3);\n\n        List<Integer> served = new ArrayList<>();\n        for (int i = 0; i < 20; i++) {\n            int stop = elevator.step();\n            if (stop >= 0) {\n                served.add(stop);\n            }\n        }\n        System.out.println(\"served in order: \" + served);\n        System.out.println(\"ends \" + elevator.direction + \" at floor \" + elevator.floor);\n    }\n}\n```\n```output\nserved in order: [6, 8, 3, 2]\nends IDLE at floor 2\n```",
+      "difficulty": "ADVANCED",
+      "category": "Low-Level Design",
+      "followUps": "How would you handle several elevators? How do you prevent starvation? How would you test it? (Drive it with a fake clock or step function like above.)",
+      "tips": "The elevator sweeps up serving 6 and 8, reverses, then serves 3 and 2, instead of the wasteful first-come-first-served order 8, 2, 6, 3. For several elevators add a dispatcher that assigns each request to the elevator with the lowest cost (distance and direction), and protect the request queues with a lock or a single-threaded event loop.",
+      "frequency": "COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3z0019lolpje48uqgy",
+      "lessonTitle": "Design Patterns in Java",
+      "order": 1074,
+      "createdAt": "2026-12-23T12:10:20.596Z",
+      "updatedAt": "2026-12-23T12:10:20.596Z"
+    },
+    {
+      "id": "cmy03c9ix00042glp4lwdbxzu",
+      "question": "Design a notification system with several channels.",
+      "answer": "**Approach.** Separate *what happened* (an event) from *how users hear about it* (channels). Use the **Strategy** pattern for channels (`Channel` interface: email, SMS, push), the **Observer** pattern or a registry for subscribers, and keep user preferences as data. One failing channel must not stop the others. In a real system sending is asynchronous through a queue, with retries and idempotency, so delivery survives crashes.\n\n```java\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.Map;\n\npublic class Main {\n    interface Channel {\n        String name();\n\n        void send(String user, String message);\n    }\n\n    record Preferences(boolean email, boolean sms) {\n    }\n\n    static class NotificationService {\n        private final Channel email;\n        private final Channel sms;\n        private final Map<String, Preferences> prefs;\n        private final List<String> failures = new ArrayList<>();\n\n        NotificationService(Channel email, Channel sms, Map<String, Preferences> prefs) {\n            this.email = email;\n            this.sms = sms;\n            this.prefs = prefs;\n        }\n\n        void notifyUser(String user, String message) {\n            Preferences p = prefs.getOrDefault(user, new Preferences(true, false));\n            List<Channel> chosen = new ArrayList<>();\n            if (p.email()) chosen.add(email);\n            if (p.sms()) chosen.add(sms);\n            for (Channel channel : chosen) {\n                try {\n                    channel.send(user, message);\n                } catch (RuntimeException e) {                      // one broken channel must not block the rest\n                    failures.add(channel.name() + \" failed for \" + user + \": \" + e.getMessage());\n                }\n            }\n        }\n    }\n\n    public static void main(String[] args) {\n        List<String> log = new ArrayList<>();\n        Channel email = new Channel() {\n            public String name() { return \"email\"; }\n            public void send(String user, String message) { log.add(\"email to \" + user + \": \" + message); }\n        };\n        Channel brokenSms = new Channel() {\n            public String name() { return \"sms\"; }\n            public void send(String user, String message) { throw new IllegalStateException(\"gateway down\"); }\n        };\n\n        NotificationService service = new NotificationService(email, brokenSms,\n                Map.of(\"ann\", new Preferences(true, true), \"bo\", new Preferences(false, true)));\n        service.notifyUser(\"ann\", \"Your order shipped\");\n        service.notifyUser(\"bo\", \"Your order shipped\");\n        service.notifyUser(\"cy\", \"Welcome\");\n\n        log.forEach(System.out::println);\n        service.failures.forEach(System.out::println);\n    }\n}\n```\n```output\nemail to ann: Your order shipped\nemail to cy: Welcome\nsms failed for ann: gateway down\nsms failed for bo: gateway down\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Low-Level Design",
+      "followUps": "How do you avoid sending a notification twice after a retry? (Idempotency key per notification and channel.) How do you throttle or batch? How do you add a new channel without touching the service? (Register channels in a map by type.)",
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3z0019lolpje48uqgy",
+      "lessonTitle": "Design Patterns in Java",
+      "order": 1075,
+      "createdAt": "2026-12-23T12:10:20.601Z",
+      "updatedAt": "2026-12-23T12:10:20.601Z"
+    },
+    {
+      "id": "cmy03c9j000052glpowmoj2lf",
+      "question": "Design a URL shortener (the code level).",
+      "answer": "**Approach.** The core is a bijection between a number and a short string. Give every new URL an increasing id (from a database sequence), and encode the id in **Base62** (`0-9a-zA-Z`); 7 characters already cover 62⁷ ≈ 3.5 trillion URLs. Look up the long URL by decoding the short code back to the id. No collisions and no randomness to check, which is why it beats hashing the URL and truncating it. Store both directions (`id → url`, and optionally `url → id` to reuse codes). The system-design side (database, cache, redirects) is in the system design questions.\n\n```java\nimport java.util.HashMap;\nimport java.util.Map;\n\npublic class Main {\n    static final String ALPHABET = \"0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\";\n\n    static String encode(long id) {\n        if (id == 0) {\n            return \"0\";\n        }\n        StringBuilder sb = new StringBuilder();\n        while (id > 0) {\n            sb.append(ALPHABET.charAt((int) (id % 62)));\n            id /= 62;\n        }\n        return sb.reverse().toString();\n    }\n\n    static long decode(String code) {\n        long id = 0;\n        for (char c : code.toCharArray()) {\n            id = id * 62 + ALPHABET.indexOf(c);\n        }\n        return id;\n    }\n\n    static class Shortener {\n        private final Map<Long, String> urls = new HashMap<>();\n        private long nextId = 125;                 // pretend the database sequence has reached 125\n\n        String shorten(String url) {\n            long id = nextId++;\n            urls.put(id, url);\n            return encode(id);\n        }\n\n        String resolve(String code) {\n            return urls.get(decode(code));\n        }\n    }\n\n    public static void main(String[] args) {\n        Shortener s = new Shortener();\n        String code = s.shorten(\"https://example.com/a/very/long/path?x=1\");\n        System.out.println(code + \" -> \" + s.resolve(code));\n        System.out.println(encode(61) + \" \" + encode(62) + \" \" + encode(3_521_614_606_207L));\n        System.out.println(decode(encode(987_654_321L)));\n    }\n}\n```\n```output\n21 -> https://example.com/a/very/long/path?x=1\nZ 10 ZZZZZZZ\n987654321\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Low-Level Design",
+      "followUps": null,
+      "tips": "Be ready for: custom aliases, expiry, analytics, abuse (malicious URLs), and why sequential ids leak how many links exist (add a shuffle or use a random id range if that matters).",
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1076,
+      "createdAt": "2026-12-23T12:10:20.604Z",
+      "updatedAt": "2026-12-23T12:10:20.604Z"
+    },
+    {
+      "id": "cmy03c9j400062glpxsqw93jb",
+      "question": "How do you approach a system design interview question?",
+      "answer": "Follow a repeatable structure and say it out loud:\n\n1. **Clarify requirements**: functional (what must it do) and non-functional (scale, latency, availability, consistency). Ask for numbers: users, requests per second, data size, read/write ratio.\n2. **Estimate**: back-of-the-envelope load and storage (for example 100 million writes a day is roughly 1,200 writes per second on average, several times that at peak).\n3. **Sketch the API and data model**, then a simple end-to-end design that works for one user.\n4. **Scale the bottlenecks**: cache, replicate, partition, queue; name the trade-off of each choice.\n5. **Cover failure and operations**: what happens when a node, a dependency or a region fails; monitoring; security.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": "Interviewers grade your reasoning and trade-offs, not a \"correct\" diagram. Start simple, make decisions explicit (\"I choose X because reads dominate, the cost is Y\") and invite their steering.",
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1077,
+      "createdAt": "2026-12-23T12:10:20.608Z",
+      "updatedAt": "2026-12-23T12:10:20.608Z"
+    },
+    {
+      "id": "cmy03c9j700072glp93xspm8i",
+      "question": "Explain the CAP theorem and what it means in practice.",
+      "answer": "In a distributed data store, during a **network partition** you must choose between **consistency** (every read sees the latest write, or an error) and **availability** (every request gets an answer, possibly stale). Partitions cannot be ruled out in a real network, so the real choice is C or A *when a partition happens*. A refinement, **PACELC**: even without partitions there is a trade-off between latency and consistency. Practical reading: payment ledgers favour consistency (reject rather than be wrong); shopping-cart browsing, feeds and counters often favour availability with **eventual consistency**.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1078,
+      "createdAt": "2026-12-23T12:10:20.612Z",
+      "updatedAt": "2026-12-23T12:10:20.612Z"
+    },
+    {
+      "id": "cmy03c9jb00082glplr7yjhgq",
+      "question": "How would you scale a database?",
+      "answer": "Climb the ladder only as far as needed: (1) **indexes and query tuning**, and bigger hardware (vertical scaling); (2) **caching** hot reads; (3) **read replicas** to spread reads (replication lag means reads can be slightly stale, so read your own writes from the primary); (4) **partitioning / sharding** by a key (user id, tenant) to spread writes and data, at the cost of cross-shard queries and transactions, and rebalancing; (5) separate stores for separate needs (search engine, analytics warehouse, object storage for files). Pick shard keys that spread load evenly and match the main access pattern; avoid hot keys.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy01jph3001ieglp9duism6s",
+      "lessonTitle": "JDBC and Relational Databases",
+      "order": 1079,
+      "createdAt": "2026-12-23T12:10:20.615Z",
+      "updatedAt": "2026-12-23T12:10:20.615Z"
+    },
+    {
+      "id": "cmy03c9je00092glp3sddhcju",
+      "question": "What are the common caching strategies and their risks?",
+      "answer": "**Cache-aside** (most common): the application checks the cache, on a miss reads the database and fills the cache. **Write-through**: writes go to the cache and the database together (consistent, slower writes). **Write-behind**: write to the cache and persist later (fast, risk of loss). Always set a **TTL** and decide how to **invalidate** on updates (the hard part). Risks: stale data, **cache stampede** (many requests rebuild an expired hot key at once; fix with request coalescing, locks or jittered TTLs), **cache penetration** (queries for keys that do not exist; cache the \"not found\" result), and treating the cache as the source of truth.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1080,
+      "createdAt": "2026-12-23T12:10:20.618Z",
+      "updatedAt": "2026-12-23T12:10:20.618Z"
+    },
+    {
+      "id": "cmy03c9jj000a2glpf7d39t3k",
+      "question": "What does a load balancer do, and what algorithms does it use?",
+      "answer": "A load balancer spreads requests over several servers, removes unhealthy ones using **health checks**, and lets you deploy and scale without downtime. Common algorithms: round robin, weighted round robin, **least connections**, and hashing (by client or key, for stickiness). It can work at layer 4 (TCP) or layer 7 (HTTP, with routing by path or header and TLS termination). For stateless services any server can answer; if state is kept in the server's memory (\"sticky sessions\") scaling and failover get harder, so keep state in a shared store. The balancer itself must not be a single point of failure (run several).",
+      "difficulty": "BEGINNER",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1081,
+      "createdAt": "2026-12-23T12:10:20.623Z",
+      "updatedAt": "2026-12-23T12:10:20.623Z"
+    },
+    {
+      "id": "cmy03c9jm000b2glp4h58ssyj",
+      "question": "Design a URL shortener at scale.",
+      "answer": "**Requirements**: create a short link, redirect fast, 100 million new links a month, reads about 100 times writes (about 40,000 redirects per second at the peak is plausible). **API**: `POST /links {url}` and `GET /{code}` answering `301/302`. **Data**: `code → url` (key-value; tiny rows). **Code generation**: Base62 of a unique id (see the code-level design question); get ids from a database sequence, or have each app server lease a block of ids so it needs no coordination per request. **Reads**: put a **cache** (most traffic hits a small set of hot links) in front of the store; use `302` if you need analytics or expiry, `301` lets browsers cache. **Scaling**: shard the key-value store by code, replicate for availability. **Extras**: expiry, custom aliases, abuse scanning, click counting through an asynchronous queue so redirects are never slowed.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": "How do you avoid guessable codes? What if one link goes viral? (Cache and CDN.) How would you count clicks reliably?",
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1082,
+      "createdAt": "2026-12-23T12:10:20.626Z",
+      "updatedAt": "2026-12-23T12:10:20.626Z"
+    },
+    {
+      "id": "cmy03c9jp000c2glpb25s6onr",
+      "question": "How do you design a REST API well?",
+      "answer": "Model **resources** with nouns and plural names (`/tasks`, `/tasks/42`), use HTTP methods for the verbs, and return the right status codes (`201` + `Location` on create, `400` for invalid input, `404`, `409` for conflicts, `422` for semantic validation problems if you use it). Be consistent with one error format (`application/problem+json`). Make **writes idempotent** where retries are likely, **paginate** list endpoints (page or cursor, with a maximum size), allow filtering and sorting through query parameters, and **version** deliberately (a path or header) so that you can evolve. Validate at the boundary, never expose entities directly (use DTOs), authenticate and authorise every call, and rate-limit.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9m001p04lpzw6l1e5t",
+      "lessonTitle": "Capstone 2 - A Task Manager REST API",
+      "order": 1083,
+      "createdAt": "2026-12-23T12:10:20.629Z",
+      "updatedAt": "2026-12-23T12:10:20.629Z"
+    },
+    {
+      "id": "cmy03c9jt000d2glpf94zhqah",
+      "question": "What is the difference between horizontal and vertical scaling, and what makes a service easy to scale horizontally?",
+      "answer": "**Vertical**: a bigger machine (simple, but limited and a single point of failure). **Horizontal**: more machines behind a load balancer (nearly unlimited, adds redundancy, but needs a distributed design). A service scales horizontally when it is **stateless** (session and data in shared stores, not local memory or disk), instances are interchangeable and disposable (configuration from the environment, fast start, graceful shutdown), and work is divided without a global lock (partitioned data, queues).",
+      "difficulty": "BEGINNER",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1084,
+      "createdAt": "2026-12-23T12:10:20.633Z",
+      "updatedAt": "2026-12-23T12:10:20.633Z"
+    },
+    {
+      "id": "cmy03c9jx000e2glpytuqsbkn",
+      "question": "How would you design a system that must not lose or duplicate payments?",
+      "answer": "Treat every step as something that can fail and be retried. Give each payment a client-generated **idempotency key** and store it with the result in the same database transaction as the state change, so a retry returns the original outcome instead of charging again. Record state transitions in a durable log or table (`CREATED → AUTHORISED → CAPTURED`), and use the **outbox pattern** to publish events atomically with the state change. For several services use a **saga** with compensating actions (refund) rather than distributed transactions. Add **reconciliation** jobs that compare your records with the payment provider's, because timeouts leave the true outcome unknown. Store money as integer minor units, and audit everything.",
+      "difficulty": "ADVANCED",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9i001n04lpinzvkmx1",
+      "lessonTitle": "Messaging, Containers and Deployment",
+      "order": 1085,
+      "createdAt": "2026-12-23T12:10:20.637Z",
+      "updatedAt": "2026-12-23T12:10:20.637Z"
+    },
+    {
+      "id": "cmy03c9k0000f2glpf73qqkgv",
+      "question": "What should you monitor in a production service?",
+      "answer": "Cover the three pillars: **metrics** (numbers over time), **logs** (events with context, structured, with a correlation id), and **traces** (one request across services). Start with the **four golden signals**: latency (watch percentiles such as p95 and p99, not just the average), traffic, errors and saturation (CPU, memory, thread pools, connection pools, queue depth). For a JVM service add heap use and GC pauses, thread counts, and connection-pool usage. Alert on symptoms users feel (error rate, latency against an SLO), not on every internal cause, and keep runbooks for each alert. Add health endpoints (liveness and readiness) for the orchestrator.",
+      "difficulty": "INTERMEDIATE",
+      "category": "System Design Basics",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkpx001gg4lpr0hldsas",
+      "lessonTitle": "Logging in Java",
+      "order": 1086,
+      "createdAt": "2026-12-23T12:10:20.640Z",
+      "updatedAt": "2026-12-23T12:10:20.640Z"
     }
   ]
 }
