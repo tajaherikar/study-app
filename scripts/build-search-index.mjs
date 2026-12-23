@@ -1,4 +1,4 @@
-// Builds public/search-index.json from the database (lessons and interview questions).
+// Builds public/search-index.json (search) and public/flashcards.json (flashcards) from the database.
 // Runs before dev and build; the file is gitignored and loaded by the /search page on demand.
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -60,6 +60,33 @@ try {
   const file = path.join(root, 'public/search-index.json');
   await writeFile(file, JSON.stringify(index));
   console.log(`search index: ${index.lessons.length} lessons, ${index.questions.length} questions`);
+
+  // Flashcards: every interview question, plus every "**n.** question / :::answer" pair of a lesson quiz.
+  const cards = questions.map((q) => ({
+    id: `q:${q.id}`,
+    deck: `Interview: ${q.category}`,
+    front: q.question,
+    back: q.answer,
+    level: q.difficulty,
+    link: '/interview/#q-' + q.id,
+  }));
+  for (const s of subtopics) {
+    for (const b of s.contentBlocks.filter((x) => x.type === 'QUIZ')) {
+      const re = /\*\*(\d+)\.\*\*\s*([\s\S]*?)\n+:::answer\s*\n([\s\S]*?)\n:::/g;
+      for (const m of b.content.matchAll(re)) {
+        cards.push({
+          id: `z:${s.id}:${m[1]}`,
+          deck: `Quiz: ${s.title}`,
+          front: m[2].trim(),
+          back: m[3].trim(),
+          level: s.difficulty,
+          link: `/topics/${s.topic.id}/subtopics/${s.id}`,
+        });
+      }
+    }
+  }
+  await writeFile(path.join(root, 'public/flashcards.json'), JSON.stringify(cards));
+  console.log(`flashcards: ${cards.length} cards`);
 } finally {
   await prisma.$disconnect();
   await pool.end();

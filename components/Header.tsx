@@ -13,6 +13,7 @@ export default function Header() {
     { href: '/roadmap', label: 'Roadmap' },
     { href: '/topics', label: 'Topics' },
     { href: '/interview', label: 'Interview Q&A' },
+    { href: '/flashcards', label: 'Flashcards' },
     { href: '/playground', label: 'Playground' },
     { href: '/search', label: 'Search' },
   ];

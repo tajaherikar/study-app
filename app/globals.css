@@ -2040,3 +2040,44 @@ textarea:focus-visible {
   border-color: var(--blue);
   color: #fff;
 }
+
+/* Flashcards */
+.flash-setup {
+  display: grid;
+  gap: 14px;
+  padding: 20px 22px;
+}
+
+.flash-stats {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flash-stats strong {
+  font-size: 1.4rem;
+}
+
+.flash-card {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+}
+
+.flash-front {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.flash-back {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+.flash-rate {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

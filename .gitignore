@@ -22,6 +22,7 @@
 /public/playground/clang/
 /public/playground/java-wasm/
 /public/search-index.json
+/public/flashcards.json
 
 # misc
 .DS_Store
