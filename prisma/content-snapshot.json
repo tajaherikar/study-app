@@ -20842,7 +20842,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1000,
       "createdAt": "2026-12-23T12:04:06.531Z",
-      "updatedAt": "2026-12-23T12:17:23.358Z"
+      "updatedAt": "2026-12-23T12:21:08.999Z"
     },
     {
       "id": "cmy0348wb0001z0lpbocvhg6c",
@@ -20858,7 +20858,7 @@
       "lessonTitle": "The Object Class",
       "order": 1001,
       "createdAt": "2026-12-23T12:04:06.539Z",
-      "updatedAt": "2026-12-23T12:17:23.389Z"
+      "updatedAt": "2026-12-23T12:21:09.009Z"
     },
     {
       "id": "cmy0348wh0002z0lpd79qypy0",
@@ -20874,7 +20874,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1002,
       "createdAt": "2026-12-23T12:04:06.545Z",
-      "updatedAt": "2026-12-23T12:17:23.393Z"
+      "updatedAt": "2026-12-23T12:21:09.017Z"
     },
     {
       "id": "cmy0348wo0003z0lpry9kul6c",
@@ -20890,7 +20890,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1003,
       "createdAt": "2026-12-23T12:04:06.552Z",
-      "updatedAt": "2026-12-23T12:17:23.398Z"
+      "updatedAt": "2026-12-23T12:21:09.023Z"
     },
     {
       "id": "cmy0348ws0004z0lpf1yb9yqn",
@@ -20906,7 +20906,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1004,
       "createdAt": "2026-12-23T12:04:06.556Z",
-      "updatedAt": "2026-12-23T12:17:23.402Z"
+      "updatedAt": "2026-12-23T12:21:09.028Z"
     },
     {
       "id": "cmy0348ww0005z0lpaemaiz2p",
@@ -20922,7 +20922,7 @@
       "lessonTitle": "The Object Class",
       "order": 1005,
       "createdAt": "2026-12-23T12:04:06.560Z",
-      "updatedAt": "2026-12-23T12:17:23.405Z"
+      "updatedAt": "2026-12-23T12:21:09.031Z"
     },
     {
       "id": "cmy0348x10006z0lpoqg64ob3",
@@ -20938,7 +20938,7 @@
       "lessonTitle": "Abstract Classes and Interfaces",
       "order": 1006,
       "createdAt": "2026-12-23T12:04:06.565Z",
-      "updatedAt": "2026-12-23T12:17:23.410Z"
+      "updatedAt": "2026-12-23T12:21:09.035Z"
     },
     {
       "id": "cmy0348x50007z0lp3iehr69q",
@@ -20954,7 +20954,7 @@
       "lessonTitle": "Polymorphism",
       "order": 1007,
       "createdAt": "2026-12-23T12:04:06.569Z",
-      "updatedAt": "2026-12-23T12:17:23.413Z"
+      "updatedAt": "2026-12-23T12:21:09.038Z"
     },
     {
       "id": "cmy0348x80008z0lppj18q4xk",
@@ -20970,7 +20970,7 @@
       "lessonTitle": "Exceptions",
       "order": 1008,
       "createdAt": "2026-12-23T12:04:06.572Z",
-      "updatedAt": "2026-12-23T12:17:23.415Z"
+      "updatedAt": "2026-12-23T12:21:09.041Z"
     },
     {
       "id": "cmy0348xc0009z0lp6w8df14a",
@@ -20986,7 +20986,7 @@
       "lessonTitle": "Exceptions",
       "order": 1009,
       "createdAt": "2026-12-23T12:04:06.576Z",
-      "updatedAt": "2026-12-23T12:17:23.417Z"
+      "updatedAt": "2026-12-23T12:21:09.044Z"
     },
     {
       "id": "cmy0348xg000az0lp8k6rvdtl",
@@ -21002,7 +21002,7 @@
       "lessonTitle": "Wrapper Classes and Autoboxing",
       "order": 1010,
       "createdAt": "2026-12-23T12:04:06.580Z",
-      "updatedAt": "2026-12-23T12:17:23.419Z"
+      "updatedAt": "2026-12-23T12:21:09.048Z"
     },
     {
       "id": "cmy0348xj000bz0lp8ljw00gy",
@@ -21018,7 +21018,7 @@
       "lessonTitle": "Encapsulation and Immutability",
       "order": 1011,
       "createdAt": "2026-12-23T12:04:06.583Z",
-      "updatedAt": "2026-12-23T12:17:23.422Z"
+      "updatedAt": "2026-12-23T12:21:09.051Z"
     },
     {
       "id": "cmy0348xm000cz0lpnks117ir",
@@ -21034,7 +21034,7 @@
       "lessonTitle": "Records",
       "order": 1012,
       "createdAt": "2026-12-23T12:04:06.586Z",
-      "updatedAt": "2026-12-23T12:17:23.424Z"
+      "updatedAt": "2026-12-23T12:21:09.053Z"
     },
     {
       "id": "cmy0348xq000dz0lpqp6p9zp2",
@@ -21050,7 +21050,7 @@
       "lessonTitle": "Exceptions",
       "order": 1013,
       "createdAt": "2026-12-23T12:04:06.590Z",
-      "updatedAt": "2026-12-23T12:17:23.427Z"
+      "updatedAt": "2026-12-23T12:21:09.056Z"
     },
     {
       "id": "cmy0348xu000ez0lp6u5qkd73",
@@ -21066,7 +21066,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1014,
       "createdAt": "2026-12-23T12:04:06.594Z",
-      "updatedAt": "2026-12-23T12:17:23.429Z"
+      "updatedAt": "2026-12-23T12:21:09.059Z"
     },
     {
       "id": "cmy0348xy000fz0lpjx1ak1e8",
@@ -21082,7 +21082,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1015,
       "createdAt": "2026-12-23T12:04:06.598Z",
-      "updatedAt": "2026-12-23T12:17:23.432Z"
+      "updatedAt": "2026-12-23T12:21:09.063Z"
     },
     {
       "id": "cmy0348y2000gz0lpgcvepyt0",
@@ -21098,7 +21098,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1016,
       "createdAt": "2026-12-23T12:04:06.602Z",
-      "updatedAt": "2026-12-23T12:17:23.434Z"
+      "updatedAt": "2026-12-23T12:21:09.065Z"
     },
     {
       "id": "cmy0348y5000hz0lpjiom34yx",
@@ -21114,7 +21114,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1017,
       "createdAt": "2026-12-23T12:04:06.605Z",
-      "updatedAt": "2026-12-23T12:17:23.436Z"
+      "updatedAt": "2026-12-23T12:21:09.068Z"
     },
     {
       "id": "cmy0348ya000iz0lp5rb3pd0g",
@@ -21130,7 +21130,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1018,
       "createdAt": "2026-12-23T12:04:06.610Z",
-      "updatedAt": "2026-12-23T12:17:23.440Z"
+      "updatedAt": "2026-12-23T12:21:09.070Z"
     },
     {
       "id": "cmy0348ye000jz0lpntfcwo0r",
@@ -21146,7 +21146,7 @@
       "lessonTitle": "Sorting with Comparable and Comparator",
       "order": 1019,
       "createdAt": "2026-12-23T12:04:06.614Z",
-      "updatedAt": "2026-12-23T12:17:23.442Z"
+      "updatedAt": "2026-12-23T12:21:09.073Z"
     },
     {
       "id": "cmy0348yh000kz0lptwgpq7qy",
@@ -21162,7 +21162,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1020,
       "createdAt": "2026-12-23T12:04:06.617Z",
-      "updatedAt": "2026-12-23T12:17:23.445Z"
+      "updatedAt": "2026-12-23T12:21:09.076Z"
     },
     {
       "id": "cmy0348yl000lz0lpydihjg33",
@@ -21178,7 +21178,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1021,
       "createdAt": "2026-12-23T12:04:06.621Z",
-      "updatedAt": "2026-12-23T12:17:23.448Z"
+      "updatedAt": "2026-12-23T12:21:09.079Z"
     },
     {
       "id": "cmy0348yo000mz0lpsm4bdx6f",
@@ -21194,7 +21194,7 @@
       "lessonTitle": "Streams - Collectors and Advanced Operations",
       "order": 1022,
       "createdAt": "2026-12-23T12:04:06.624Z",
-      "updatedAt": "2026-12-23T12:17:23.451Z"
+      "updatedAt": "2026-12-23T12:21:09.082Z"
     },
     {
       "id": "cmy0348ys000nz0lp3rqdflwy",
@@ -21210,7 +21210,7 @@
       "lessonTitle": "Optional",
       "order": 1023,
       "createdAt": "2026-12-23T12:04:06.628Z",
-      "updatedAt": "2026-12-23T12:17:23.453Z"
+      "updatedAt": "2026-12-23T12:21:09.085Z"
     },
     {
       "id": "cmy0348yw000oz0lpc7dmkr9w",
@@ -21226,7 +21226,7 @@
       "lessonTitle": "Generics",
       "order": 1024,
       "createdAt": "2026-12-23T12:04:06.632Z",
-      "updatedAt": "2026-12-23T12:17:23.456Z"
+      "updatedAt": "2026-12-23T12:21:09.090Z"
     },
     {
       "id": "cmy0348z0000pz0lpomaw37cu",
@@ -21242,7 +21242,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1025,
       "createdAt": "2026-12-23T12:04:06.636Z",
-      "updatedAt": "2026-12-23T12:17:23.459Z"
+      "updatedAt": "2026-12-23T12:21:09.092Z"
     },
     {
       "id": "cmy0348z3000qz0lpkq6153nm",
@@ -21258,7 +21258,7 @@
       "lessonTitle": "Threads and Concurrency Basics",
       "order": 1026,
       "createdAt": "2026-12-23T12:04:06.639Z",
-      "updatedAt": "2026-12-23T12:17:23.461Z"
+      "updatedAt": "2026-12-23T12:21:09.096Z"
     },
     {
       "id": "cmy0348z7000rz0lpm26072w5",
@@ -21274,7 +21274,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1027,
       "createdAt": "2026-12-23T12:04:06.643Z",
-      "updatedAt": "2026-12-23T12:17:23.464Z"
+      "updatedAt": "2026-12-23T12:21:09.099Z"
     },
     {
       "id": "cmy0348za000sz0lp2lyorzpm",
@@ -21290,7 +21290,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1028,
       "createdAt": "2026-12-23T12:04:06.646Z",
-      "updatedAt": "2026-12-23T12:17:23.467Z"
+      "updatedAt": "2026-12-23T12:21:09.101Z"
     },
     {
       "id": "cmy0348zc000tz0lpadyhpot0",
@@ -21306,7 +21306,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1029,
       "createdAt": "2026-12-23T12:04:06.648Z",
-      "updatedAt": "2026-12-23T12:17:23.469Z"
+      "updatedAt": "2026-12-23T12:21:09.104Z"
     },
     {
       "id": "cmy0348zg000uz0lp3448r57a",
@@ -21322,7 +21322,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1030,
       "createdAt": "2026-12-23T12:04:06.652Z",
-      "updatedAt": "2026-12-23T12:17:23.471Z"
+      "updatedAt": "2026-12-23T12:21:09.106Z"
     },
     {
       "id": "cmy0348zj000vz0lpzh4odpqz",
@@ -21338,7 +21338,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1031,
       "createdAt": "2026-12-23T12:04:06.655Z",
-      "updatedAt": "2026-12-23T12:17:23.473Z"
+      "updatedAt": "2026-12-23T12:21:09.108Z"
     },
     {
       "id": "cmy0348zn000wz0lpz425suy1",
@@ -21354,7 +21354,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1032,
       "createdAt": "2026-12-23T12:04:06.659Z",
-      "updatedAt": "2026-12-23T12:17:23.475Z"
+      "updatedAt": "2026-12-23T12:21:09.111Z"
     },
     {
       "id": "cmy0348zq000xz0lp8rkhqolh",
@@ -21370,7 +21370,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1033,
       "createdAt": "2026-12-23T12:04:06.662Z",
-      "updatedAt": "2026-12-23T12:17:23.480Z"
+      "updatedAt": "2026-12-23T12:21:09.113Z"
     },
     {
       "id": "cmy0348zt000yz0lpnji3whsp",
@@ -21386,7 +21386,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1034,
       "createdAt": "2026-12-23T12:04:06.665Z",
-      "updatedAt": "2026-12-23T12:17:23.482Z"
+      "updatedAt": "2026-12-23T12:21:09.115Z"
     },
     {
       "id": "cmy0348zv000zz0lpt44y0g25",
@@ -21402,7 +21402,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1035,
       "createdAt": "2026-12-23T12:04:06.668Z",
-      "updatedAt": "2026-12-23T12:17:23.484Z"
+      "updatedAt": "2026-12-23T12:21:09.118Z"
     },
     {
       "id": "cmy0348zz0010z0lpisz7i8kd",
@@ -21418,7 +21418,7 @@
       "lessonTitle": "Capstone 3 - A Concurrent Order Processor",
       "order": 1036,
       "createdAt": "2026-12-23T12:04:06.671Z",
-      "updatedAt": "2026-12-23T12:17:23.485Z"
+      "updatedAt": "2026-12-23T12:21:09.120Z"
     },
     {
       "id": "cmy0349020011z0lp4ellwyrt",
@@ -21434,7 +21434,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1037,
       "createdAt": "2026-12-23T12:04:06.674Z",
-      "updatedAt": "2026-12-23T12:17:23.487Z"
+      "updatedAt": "2026-12-23T12:21:09.122Z"
     },
     {
       "id": "cmy0349050012z0lplstmq9iu",
@@ -21450,7 +21450,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1038,
       "createdAt": "2026-12-23T12:04:06.677Z",
-      "updatedAt": "2026-12-23T12:17:23.489Z"
+      "updatedAt": "2026-12-23T12:21:09.124Z"
     },
     {
       "id": "cmy0349080013z0lpzdwfka9d",
@@ -21466,7 +21466,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1039,
       "createdAt": "2026-12-23T12:04:06.680Z",
-      "updatedAt": "2026-12-23T12:17:23.491Z"
+      "updatedAt": "2026-12-23T12:21:09.126Z"
     },
     {
       "id": "cmy03490b0014z0lpbgjcegod",
@@ -21482,7 +21482,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1040,
       "createdAt": "2026-12-23T12:04:06.683Z",
-      "updatedAt": "2026-12-23T12:17:23.492Z"
+      "updatedAt": "2026-12-23T12:21:09.129Z"
     },
     {
       "id": "cmy03490f0015z0lp17grago0",
@@ -21498,7 +21498,7 @@
       "lessonTitle": "Spring Boot and REST APIs",
       "order": 1041,
       "createdAt": "2026-12-23T12:04:06.687Z",
-      "updatedAt": "2026-12-23T12:17:23.494Z"
+      "updatedAt": "2026-12-23T12:21:09.131Z"
     },
     {
       "id": "cmy03490i0016z0lpu3784h6s",
@@ -21514,7 +21514,7 @@
       "lessonTitle": "Capstone 2 - A Task Manager REST API",
       "order": 1042,
       "createdAt": "2026-12-23T12:04:06.690Z",
-      "updatedAt": "2026-12-23T12:17:23.495Z"
+      "updatedAt": "2026-12-23T12:21:09.133Z"
     },
     {
       "id": "cmy03490l0017z0lpia8g2y03",
@@ -21530,7 +21530,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1043,
       "createdAt": "2026-12-23T12:04:06.693Z",
-      "updatedAt": "2026-12-23T12:17:23.496Z"
+      "updatedAt": "2026-12-23T12:21:09.135Z"
     },
     {
       "id": "cmy03490n0018z0lp242olaws",
@@ -21546,7 +21546,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1044,
       "createdAt": "2026-12-23T12:04:06.695Z",
-      "updatedAt": "2026-12-23T12:17:23.498Z"
+      "updatedAt": "2026-12-23T12:21:09.137Z"
     },
     {
       "id": "cmy03490q0019z0lpck25mst6",
@@ -21562,7 +21562,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1045,
       "createdAt": "2026-12-23T12:04:06.698Z",
-      "updatedAt": "2026-12-23T12:17:23.500Z"
+      "updatedAt": "2026-12-23T12:21:09.140Z"
     },
     {
       "id": "cmy03490s001az0lpx6q4jnrz",
@@ -21578,7 +21578,7 @@
       "lessonTitle": "JDBC and Relational Databases",
       "order": 1046,
       "createdAt": "2026-12-23T12:04:06.700Z",
-      "updatedAt": "2026-12-23T12:17:23.501Z"
+      "updatedAt": "2026-12-23T12:21:09.142Z"
     },
     {
       "id": "cmy03490u001bz0lpt3prvgf2",
@@ -21594,7 +21594,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1047,
       "createdAt": "2026-12-23T12:04:06.702Z",
-      "updatedAt": "2026-12-23T12:17:23.503Z"
+      "updatedAt": "2026-12-23T12:21:09.144Z"
     },
     {
       "id": "cmy03490x001cz0lpirqxdy0d",
@@ -21610,7 +21610,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1048,
       "createdAt": "2026-12-23T12:04:06.705Z",
-      "updatedAt": "2026-12-23T12:17:23.507Z"
+      "updatedAt": "2026-12-23T12:21:09.148Z"
     },
     {
       "id": "cmy034910001dz0lpdgr7ajp3",
@@ -21626,7 +21626,7 @@
       "lessonTitle": "Messaging, Containers and Deployment",
       "order": 1049,
       "createdAt": "2026-12-23T12:04:06.708Z",
-      "updatedAt": "2026-12-23T12:17:23.509Z"
+      "updatedAt": "2026-12-23T12:21:09.152Z"
     },
     {
       "id": "cmy034913001ez0lp5b77tlqk",
@@ -21642,7 +21642,7 @@
       "lessonTitle": "Mocking and Test Design with Mockito and AssertJ",
       "order": 1050,
       "createdAt": "2026-12-23T12:04:06.711Z",
-      "updatedAt": "2026-12-23T12:17:23.511Z"
+      "updatedAt": "2026-12-23T12:21:09.155Z"
     },
     {
       "id": "cmy039gcn00005clp31m3pgim",
@@ -21658,7 +21658,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1051,
       "createdAt": "2026-12-23T12:08:09.479Z",
-      "updatedAt": "2026-12-23T12:17:23.513Z"
+      "updatedAt": "2026-12-23T12:21:09.158Z"
     },
     {
       "id": "cmy039gcr00015clplwihhyij",
@@ -21674,7 +21674,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1052,
       "createdAt": "2026-12-23T12:08:09.483Z",
-      "updatedAt": "2026-12-23T12:17:23.516Z"
+      "updatedAt": "2026-12-23T12:21:09.162Z"
     },
     {
       "id": "cmy039gcw00025clpvmrl6qej",
@@ -21690,7 +21690,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1053,
       "createdAt": "2026-12-23T12:08:09.488Z",
-      "updatedAt": "2026-12-23T12:17:23.518Z"
+      "updatedAt": "2026-12-23T12:21:09.165Z"
     },
     {
       "id": "cmy039gd000035clpqus405bq",
@@ -21706,7 +21706,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1054,
       "createdAt": "2026-12-23T12:08:09.492Z",
-      "updatedAt": "2026-12-23T12:17:23.520Z"
+      "updatedAt": "2026-12-23T12:21:09.167Z"
     },
     {
       "id": "cmy039gd400045clpx39pdlge",
@@ -21722,7 +21722,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1055,
       "createdAt": "2026-12-23T12:08:09.496Z",
-      "updatedAt": "2026-12-23T12:17:23.522Z"
+      "updatedAt": "2026-12-23T12:21:09.172Z"
     },
     {
       "id": "cmy039gd600055clpc703kcjr",
@@ -21738,7 +21738,7 @@
       "lessonTitle": "Sorting with Comparable and Comparator",
       "order": 1056,
       "createdAt": "2026-12-23T12:08:09.498Z",
-      "updatedAt": "2026-12-23T12:17:23.525Z"
+      "updatedAt": "2026-12-23T12:21:09.175Z"
     },
     {
       "id": "cmy039gd900065clpcfrdltjc",
@@ -21754,7 +21754,7 @@
       "lessonTitle": "Arrays and Collections",
       "order": 1057,
       "createdAt": "2026-12-23T12:08:09.501Z",
-      "updatedAt": "2026-12-23T12:17:23.526Z"
+      "updatedAt": "2026-12-23T12:21:09.178Z"
     },
     {
       "id": "cmy039gdb00075clpu2qcn7ie",
@@ -21770,7 +21770,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1058,
       "createdAt": "2026-12-23T12:08:09.503Z",
-      "updatedAt": "2026-12-23T12:17:23.529Z"
+      "updatedAt": "2026-12-23T12:21:09.180Z"
     },
     {
       "id": "cmy039gdd00085clpui8gb5zm",
@@ -21786,7 +21786,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1059,
       "createdAt": "2026-12-23T12:08:09.505Z",
-      "updatedAt": "2026-12-23T12:17:23.531Z"
+      "updatedAt": "2026-12-23T12:21:09.183Z"
     },
     {
       "id": "cmy039gdg00095clpf5coghbl",
@@ -21802,7 +21802,7 @@
       "lessonTitle": "Operators and Expressions",
       "order": 1060,
       "createdAt": "2026-12-23T12:08:09.508Z",
-      "updatedAt": "2026-12-23T12:17:23.534Z"
+      "updatedAt": "2026-12-23T12:21:09.186Z"
     },
     {
       "id": "cmy039gdj000a5clp7my14y0q",
@@ -21818,7 +21818,7 @@
       "lessonTitle": "Conditions, Loops, and Methods",
       "order": 1061,
       "createdAt": "2026-12-23T12:08:09.511Z",
-      "updatedAt": "2026-12-23T12:17:23.537Z"
+      "updatedAt": "2026-12-23T12:21:09.189Z"
     },
     {
       "id": "cmy039gdl000b5clpgifgyodt",
@@ -21834,7 +21834,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1062,
       "createdAt": "2026-12-23T12:08:09.513Z",
-      "updatedAt": "2026-12-23T12:17:23.539Z"
+      "updatedAt": "2026-12-23T12:21:09.191Z"
     },
     {
       "id": "cmy039gdp000c5clpxwhzbkmi",
@@ -21850,7 +21850,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1063,
       "createdAt": "2026-12-23T12:08:09.517Z",
-      "updatedAt": "2026-12-23T12:17:23.541Z"
+      "updatedAt": "2026-12-23T12:21:09.193Z"
     },
     {
       "id": "cmy039gdt000d5clptxsts9fr",
@@ -21866,7 +21866,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1064,
       "createdAt": "2026-12-23T12:08:09.521Z",
-      "updatedAt": "2026-12-23T12:17:23.543Z"
+      "updatedAt": "2026-12-23T12:21:09.196Z"
     },
     {
       "id": "cmy039gdw000e5clpysabzche",
@@ -21882,7 +21882,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1065,
       "createdAt": "2026-12-23T12:08:09.524Z",
-      "updatedAt": "2026-12-23T12:17:23.545Z"
+      "updatedAt": "2026-12-23T12:21:09.199Z"
     },
     {
       "id": "cmy039ge0000f5clp9k05ayvj",
@@ -21898,7 +21898,7 @@
       "lessonTitle": "Arrays and Collections",
       "order": 1066,
       "createdAt": "2026-12-23T12:08:09.528Z",
-      "updatedAt": "2026-12-23T12:17:23.549Z"
+      "updatedAt": "2026-12-23T12:21:09.201Z"
     },
     {
       "id": "cmy039ge4000g5clp8ri6qfki",
@@ -21914,7 +21914,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1067,
       "createdAt": "2026-12-23T12:08:09.532Z",
-      "updatedAt": "2026-12-23T12:17:23.552Z"
+      "updatedAt": "2026-12-23T12:21:09.204Z"
     },
     {
       "id": "cmy039ge7000h5clpihm1zi0w",
@@ -21930,7 +21930,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1068,
       "createdAt": "2026-12-23T12:08:09.535Z",
-      "updatedAt": "2026-12-23T12:17:23.554Z"
+      "updatedAt": "2026-12-23T12:21:09.207Z"
     },
     {
       "id": "cmy039gea000i5clpesfa8u5w",
@@ -21946,7 +21946,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1069,
       "createdAt": "2026-12-23T12:08:09.538Z",
-      "updatedAt": "2026-12-23T12:17:23.556Z"
+      "updatedAt": "2026-12-23T12:21:09.210Z"
     },
     {
       "id": "cmy039gee000j5clprarigef3",
@@ -21962,7 +21962,7 @@
       "lessonTitle": "Design Patterns in Java",
       "order": 1070,
       "createdAt": "2026-12-23T12:08:09.543Z",
-      "updatedAt": "2026-12-23T12:17:23.558Z"
+      "updatedAt": "2026-12-23T12:21:09.213Z"
     },
     {
       "id": "cmy03c9ie00002glp7huzhncu",
@@ -21978,7 +21978,7 @@
       "lessonTitle": "Composition over Inheritance and SOLID",
       "order": 1071,
       "createdAt": "2026-12-23T12:10:20.582Z",
-      "updatedAt": "2026-12-23T12:17:23.560Z"
+      "updatedAt": "2026-12-23T12:21:09.215Z"
     },
     {
       "id": "cmy03c9il00012glpfjk9fwl8",
@@ -21994,7 +21994,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1072,
       "createdAt": "2026-12-23T12:10:20.589Z",
-      "updatedAt": "2026-12-23T12:17:23.563Z"
+      "updatedAt": "2026-12-23T12:21:09.217Z"
     },
     {
       "id": "cmy03c9ip00022glpwkg10ucq",
@@ -22010,7 +22010,7 @@
       "lessonTitle": "Design Patterns in Java",
       "order": 1073,
       "createdAt": "2026-12-23T12:10:20.593Z",
-      "updatedAt": "2026-12-23T12:17:23.567Z"
+      "updatedAt": "2026-12-23T12:21:09.219Z"
     },
     {
       "id": "cmy03c9is00032glpkpxxgq4l",
@@ -22026,7 +22026,7 @@
       "lessonTitle": "Design Patterns in Java",
       "order": 1074,
       "createdAt": "2026-12-23T12:10:20.596Z",
-      "updatedAt": "2026-12-23T12:17:23.570Z"
+      "updatedAt": "2026-12-23T12:21:09.222Z"
     },
     {
       "id": "cmy03c9ix00042glp4lwdbxzu",
@@ -22042,7 +22042,7 @@
       "lessonTitle": "Design Patterns in Java",
       "order": 1075,
       "createdAt": "2026-12-23T12:10:20.601Z",
-      "updatedAt": "2026-12-23T12:17:23.573Z"
+      "updatedAt": "2026-12-23T12:21:09.225Z"
     },
     {
       "id": "cmy03c9j000052glpowmoj2lf",
@@ -22058,7 +22058,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1076,
       "createdAt": "2026-12-23T12:10:20.604Z",
-      "updatedAt": "2026-12-23T12:17:23.576Z"
+      "updatedAt": "2026-12-23T12:21:09.228Z"
     },
     {
       "id": "cmy03c9j400062glpxsqw93jb",
@@ -22074,7 +22074,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1077,
       "createdAt": "2026-12-23T12:10:20.608Z",
-      "updatedAt": "2026-12-23T12:17:23.578Z"
+      "updatedAt": "2026-12-23T12:21:09.231Z"
     },
     {
       "id": "cmy03c9j700072glp93xspm8i",
@@ -22090,7 +22090,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1078,
       "createdAt": "2026-12-23T12:10:20.612Z",
-      "updatedAt": "2026-12-23T12:17:23.581Z"
+      "updatedAt": "2026-12-23T12:21:09.233Z"
     },
     {
       "id": "cmy03c9jb00082glplr7yjhgq",
@@ -22106,7 +22106,7 @@
       "lessonTitle": "JDBC and Relational Databases",
       "order": 1079,
       "createdAt": "2026-12-23T12:10:20.615Z",
-      "updatedAt": "2026-12-23T12:17:23.583Z"
+      "updatedAt": "2026-12-23T12:21:09.235Z"
     },
     {
       "id": "cmy03c9je00092glp3sddhcju",
@@ -22122,7 +22122,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1080,
       "createdAt": "2026-12-23T12:10:20.618Z",
-      "updatedAt": "2026-12-23T12:17:23.585Z"
+      "updatedAt": "2026-12-23T12:21:09.237Z"
     },
     {
       "id": "cmy03c9jj000a2glpf7d39t3k",
@@ -22138,7 +22138,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1081,
       "createdAt": "2026-12-23T12:10:20.623Z",
-      "updatedAt": "2026-12-23T12:17:23.586Z"
+      "updatedAt": "2026-12-23T12:21:09.239Z"
     },
     {
       "id": "cmy03c9jm000b2glp4h58ssyj",
@@ -22154,7 +22154,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1082,
       "createdAt": "2026-12-23T12:10:20.626Z",
-      "updatedAt": "2026-12-23T12:17:23.588Z"
+      "updatedAt": "2026-12-23T12:21:09.241Z"
     },
     {
       "id": "cmy03c9jp000c2glpb25s6onr",
@@ -22170,7 +22170,7 @@
       "lessonTitle": "Capstone 2 - A Task Manager REST API",
       "order": 1083,
       "createdAt": "2026-12-23T12:10:20.629Z",
-      "updatedAt": "2026-12-23T12:17:23.591Z"
+      "updatedAt": "2026-12-23T12:21:09.243Z"
     },
     {
       "id": "cmy03c9jt000d2glpf94zhqah",
@@ -22186,7 +22186,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1084,
       "createdAt": "2026-12-23T12:10:20.633Z",
-      "updatedAt": "2026-12-23T12:17:23.592Z"
+      "updatedAt": "2026-12-23T12:21:09.246Z"
     },
     {
       "id": "cmy03c9jx000e2glpytuqsbkn",
@@ -22202,7 +22202,7 @@
       "lessonTitle": "Messaging, Containers and Deployment",
       "order": 1085,
       "createdAt": "2026-12-23T12:10:20.637Z",
-      "updatedAt": "2026-12-23T12:17:23.594Z"
+      "updatedAt": "2026-12-23T12:21:09.247Z"
     },
     {
       "id": "cmy03c9k0000f2glpf73qqkgv",
@@ -22218,7 +22218,727 @@
       "lessonTitle": "Logging in Java",
       "order": 1086,
       "createdAt": "2026-12-23T12:10:20.640Z",
-      "updatedAt": "2026-12-23T12:17:23.596Z"
+      "updatedAt": "2026-12-23T12:21:09.249Z"
+    },
+    {
+      "id": "cmy03paxf0000gclpk27jrbqu",
+      "question": "What are the four pillars of object-oriented programming?",
+      "answer": "**Encapsulation**: keep state private and expose behaviour, so invariants are enforced in one place. **Abstraction**: expose *what* something does through interfaces and abstract types, hiding *how*. **Inheritance**: a subclass reuses and specialises a superclass (\"is-a\"). **Polymorphism**: the same call behaves differently depending on the actual object (method overriding, interface implementations). Show you know the modern bias: prefer **composition over inheritance** and keep inheritance hierarchies shallow.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0db000b2on005gtya62",
+      "lessonTitle": "Classes and Objects",
+      "order": 1087,
+      "createdAt": "2026-12-23T12:20:28.947Z",
+      "updatedAt": "2026-12-23T12:21:09.251Z"
+    },
+    {
+      "id": "cmy03paxh0001gclp4c6dbfxp",
+      "question": "What is the difference between composition and inheritance, and which do you prefer?",
+      "answer": "Inheritance couples a subclass to the implementation details of its parent and is fixed at compile time; composition (\"has-a\") holds a reference to another object and delegates to it, and can be changed at run time and tested with fakes. Prefer composition and interfaces; use inheritance only for a true, stable \"is-a\" relationship that the parent was designed for (or mark classes `final`). Joshua Bloch's rule: \"design and document for inheritance or else prohibit it\".",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nn000l2slpq324ffjf",
+      "lessonTitle": "Composition over Inheritance and SOLID",
+      "order": 1088,
+      "createdAt": "2026-12-23T12:20:28.949Z",
+      "updatedAt": "2026-12-23T12:21:09.252Z"
+    },
+    {
+      "id": "cmy03paxj0002gclpx159s1ru",
+      "question": "Explain the SOLID principles with one example each.",
+      "answer": "**S**ingle responsibility: a class has one reason to change (separate parsing from persistence). **O**pen/closed: extend behaviour by adding code, not editing tested code (a new `PricingPolicy` implementation instead of another `if`). **L**iskov substitution: a subtype must be usable wherever the parent is expected without surprising callers (a `Square` that breaks `Rectangle`'s width/height contract violates it). **I**nterface segregation: many small interfaces beat one fat one. **D**ependency inversion: depend on abstractions and inject implementations (constructor injection).",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nn000l2slpq324ffjf",
+      "lessonTitle": "Composition over Inheritance and SOLID",
+      "order": 1089,
+      "createdAt": "2026-12-23T12:20:28.951Z",
+      "updatedAt": "2026-12-23T12:21:09.254Z"
+    },
+    {
+      "id": "cmy03paxl0003gclptwyt85n9",
+      "question": "What is polymorphism, and what is the difference between compile-time and run-time polymorphism?",
+      "answer": "Polymorphism lets code written against a type work with many concrete types. **Compile-time** (static): overloading, resolved by the compiler from the declared argument types. **Run-time** (dynamic): overriding, resolved by the JVM from the object's actual class when the method is called (virtual dispatch through the class's method table). Fields and static methods are *not* polymorphic: they are chosen by the declared type.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzt2g5g000dv4lpl4ogfxwa",
+      "lessonTitle": "Polymorphism",
+      "order": 1090,
+      "createdAt": "2026-12-23T12:20:28.953Z",
+      "updatedAt": "2026-12-23T12:21:09.255Z"
+    },
+    {
+      "id": "cmy03paxm0004gclpdks99l54",
+      "question": "What are access modifiers in Java?",
+      "answer": "`private`: the class only. Package-private (no modifier): the same package. `protected`: the same package plus subclasses. `public`: everywhere. Since Java 9, modules add another layer: a package must also be *exported* by its module to be visible outside. Use the narrowest access that works; it keeps the public surface small.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzt2g52000bv4lphjp7bldk",
+      "lessonTitle": "Packages, Imports and Access Modifiers",
+      "order": 1091,
+      "createdAt": "2026-12-23T12:20:28.954Z",
+      "updatedAt": "2026-12-23T12:21:09.257Z"
+    },
+    {
+      "id": "cmy03paxo0005gclp09v95jzd",
+      "question": "What are sealed classes and interfaces, and why were they added?",
+      "answer": "A sealed type (final in Java 17) restricts which classes may extend or implement it, using `permits` (or by living in the same file). Subclasses must be `final`, `sealed` or `non-sealed`. This models a closed set of alternatives (an algebraic data type), and lets the compiler check `switch` for **exhaustiveness** without a `default`, so adding a new variant produces compile errors where it is not handled.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nk000k2slp293um1ml",
+      "lessonTitle": "Sealed Types and Pattern Matching",
+      "order": 1092,
+      "createdAt": "2026-12-23T12:20:28.956Z",
+      "updatedAt": "2026-12-23T12:21:09.258Z"
+    },
+    {
+      "id": "cmy03paxq0006gclpfhl75dsw",
+      "question": "What is pattern matching for `instanceof` and `switch`?",
+      "answer": "`if (o instanceof String s && s.length() > 3)` tests and binds in one step (Java 16), removing the cast. `switch` with **type patterns** (Java 21) selects by type and can add `when` guards, deconstruct records (`case Point(int x, int y)`) and, with sealed types, be exhaustive; `null` can be a case. It replaces long `if/else instanceof` chains and the visitor pattern in many places.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nk000k2slp293um1ml",
+      "lessonTitle": "Sealed Types and Pattern Matching",
+      "order": 1093,
+      "createdAt": "2026-12-23T12:20:28.959Z",
+      "updatedAt": "2026-12-23T12:21:09.261Z"
+    },
+    {
+      "id": "cmy03paxt0007gclpx567xlmg",
+      "question": "Which Java features, version by version, should a modern developer know?",
+      "answer": "**8**: lambdas, streams, `Optional`, default methods, `java.time`. **9**: modules, `List.of`, private interface methods. **10**: `var`. **11** (LTS): `String` helpers (`isBlank`, `lines`, `repeat`), `HttpClient`, single-file launch. **14-16**: switch expressions, text blocks, records, pattern `instanceof`. **17** (LTS): sealed classes. **21** (LTS): virtual threads, pattern matching for `switch`, record patterns, sequenced collections. **25** (LTS): the current LTS, with finalised features such as compact source files and instance `main`, and scoped values. Mention that LTS releases come every two years and that you check the JEP page for what is final or still preview.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": "Be ready to name a feature you actually use and why; interviewers dislike memorised lists without opinions.",
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzw4vtu000uzclpu50x0hxz",
+      "lessonTitle": "Lambdas and Functional Interfaces",
+      "order": 1094,
+      "createdAt": "2026-12-23T12:20:28.961Z",
+      "updatedAt": "2026-12-23T12:21:09.263Z"
+    },
+    {
+      "id": "cmy03paxv0008gclphhp8cpwb",
+      "question": "What is `var` and when should you not use it?",
+      "answer": "`var` (Java 10) lets the compiler infer the type of a **local** variable from its initialiser; the variable is still statically typed. Use it when the type is obvious from the right-hand side (`var users = new ArrayList<User>()`). Avoid it when it hides information (`var result = service.process()`), for fields, parameters and return types (not allowed), and with `null` or lambdas without a target type.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0cl00052on045hmsqbm",
+      "lessonTitle": "Variables and Types",
+      "order": 1095,
+      "createdAt": "2026-12-23T12:20:28.963Z",
+      "updatedAt": "2026-12-23T12:21:09.264Z"
+    },
+    {
+      "id": "cmy03paxx0009gclp6h7sdwco",
+      "question": "What are text blocks and switch expressions?",
+      "answer": "**Text blocks** (Java 15) are multi-line string literals in `\"\"\"...\"\"\"` that keep line breaks, strip common indentation and need no escaping of quotes, ideal for JSON, SQL and HTML. **Switch expressions** (Java 14) produce a value (`int days = switch (month) { case 2 -> 28; default -> 31; };`), use arrows with no fall-through, and must be exhaustive.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0d100082on0aska5eti",
+      "lessonTitle": "Conditions, Loops, and Methods",
+      "order": 1096,
+      "createdAt": "2026-12-23T12:20:28.965Z",
+      "updatedAt": "2026-12-23T12:21:09.266Z"
+    },
+    {
+      "id": "cmy03paxy000agclpx009fvrl",
+      "question": "What are default methods in interfaces and why do they exist?",
+      "answer": "A `default` method has a body inside an interface (Java 8). It lets library authors **add methods to an existing interface without breaking implementers** (that is how `Collection.stream()` and `List.sort` were added). If a class inherits two defaults with the same signature, it must override and choose one with `A.super.method()`. A class method always wins over an interface default.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzt2g5j000ev4lpq43irxac",
+      "lessonTitle": "Abstract Classes and Interfaces",
+      "order": 1097,
+      "createdAt": "2026-12-23T12:20:28.966Z",
+      "updatedAt": "2026-12-23T12:21:09.267Z"
+    },
+    {
+      "id": "cmy03pay0000bgclpnq8qc0pm",
+      "question": "What is the difference between an inner class, a static nested class, a local class and an anonymous class?",
+      "answer": "A **static nested** class is just a class scoped inside another (no outer instance). An **inner** class is bound to an instance of the outer class and can access its members; it silently holds a reference to the outer object (a leak risk). A **local** class is declared in a method and may capture effectively final variables. An **anonymous** class is a one-off, unnamed implementation; most are now lambdas. Prefer static nested classes unless you really need the outer instance.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxztvnx1000gf8lp3nkyte0u",
+      "lessonTitle": "Nested, Inner, Local and Anonymous Classes",
+      "order": 1098,
+      "createdAt": "2026-12-23T12:20:28.968Z",
+      "updatedAt": "2026-12-23T12:21:09.269Z"
+    },
+    {
+      "id": "cmy03pay1000cgclp5lnyrsun",
+      "question": "What are enums in Java and what can they do that constants cannot?",
+      "answer": "An enum is a class with a fixed set of instances: type-safe constants that can have fields, constructors, methods and even per-constant behaviour, implement interfaces, work in `switch` and in `EnumMap`/`EnumSet` (very fast). `values()` and `valueOf()` are generated; `ordinal()` should not be persisted. A single-element enum is the safest singleton.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuo3nc000i2slpbhye5w43",
+      "lessonTitle": "Enums",
+      "order": 1099,
+      "createdAt": "2026-12-23T12:20:28.969Z",
+      "updatedAt": "2026-12-23T12:21:09.271Z"
+    },
+    {
+      "id": "cmy03pay3000dgclpt5yv12kz",
+      "question": "What is the `Object` class and which of its methods should you know?",
+      "answer": "Every class extends `Object`. Know: `equals`, `hashCode` (identity by default), `toString` (class name and hash by default), `getClass`, `wait`/`notify`/`notifyAll` (monitor coordination), and the protected `clone` (awkward: prefer copy constructors or records) and deprecated `finalize`. Overriding `toString` for logging and `equals`/`hashCode` for value semantics is standard practice.",
+      "difficulty": "BEGINNER",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxztvnwu000ff8lpu3qv3vro",
+      "lessonTitle": "The Object Class",
+      "order": 1100,
+      "createdAt": "2026-12-23T12:20:28.971Z",
+      "updatedAt": "2026-12-23T12:21:09.273Z"
+    },
+    {
+      "id": "cmy03pay5000egclpfajqgr7x",
+      "question": "What is a marker interface and what replaced it?",
+      "answer": "A marker interface has no methods and only tags a class (`Serializable`, `Cloneable`). Annotations now serve this role for most new code, since they can carry parameters and be read at compile or run time. A marker interface still has one advantage: it creates a *type* that methods can require in their signature.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "RARE",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3v0018lolp8l2njkld",
+      "lessonTitle": "Reflection and Annotations",
+      "order": 1101,
+      "createdAt": "2026-12-23T12:20:28.973Z",
+      "updatedAt": "2026-12-23T12:21:09.275Z"
+    },
+    {
+      "id": "cmy03pay7000fgclpg2afxi28",
+      "question": "What are the design patterns you have used in Java, and where?",
+      "answer": "Give real examples, not a list: **Builder** (`StringBuilder`, `HttpRequest.newBuilder`), **Factory** (`List.of`, `Executors`), **Strategy** (`Comparator`, a pricing policy), **Observer** (listeners, `Flow`), **Decorator** (`BufferedReader` wrapping a reader), **Singleton** (managed by DI, or the holder idiom), **Template method** (`AbstractList`), **Adapter** (`Arrays.asList`), **Proxy** (Spring `@Transactional`), **Iterator** (`for-each`). Add the caution that patterns solve recurring problems; they are not goals.",
+      "difficulty": "INTERMEDIATE",
+      "category": "OOP & Modern Java",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3z0019lolpje48uqgy",
+      "lessonTitle": "Design Patterns in Java",
+      "order": 1102,
+      "createdAt": "2026-12-23T12:20:28.975Z",
+      "updatedAt": "2026-12-23T12:21:09.278Z"
+    },
+    {
+      "id": "cmy03pay8000ggclp9n5uddp9",
+      "question": "What is try-with-resources, and what are suppressed exceptions?",
+      "answer": "`try (var in = Files.newBufferedReader(path)) { ... }` closes every resource that implements `AutoCloseable` automatically, in reverse order, even when an exception is thrown. If the body throws and `close()` also throws, the body's exception is the main one and the close exception is attached to it as a **suppressed** exception (`getSuppressed()`), instead of replacing it as happened with hand-written `finally` blocks. It is the right way to handle streams, connections and statements.",
+      "difficulty": "BEGINNER",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuxqz7000niolphmni1urt",
+      "lessonTitle": "Exceptions",
+      "order": 1103,
+      "createdAt": "2026-12-23T12:20:28.976Z",
+      "updatedAt": "2026-12-23T12:21:09.281Z"
+    },
+    {
+      "id": "cmy03paya000hgclpf63egunh",
+      "question": "Can `finally` override a `return` or swallow an exception?",
+      "answer": "Yes, and that is why you should not `return` or `throw` inside `finally`: a `return` there replaces the value (or the exception) from the `try` block, silently discarding a real failure. `finally` runs after the `try` return value has been computed but before the method returns, and only `System.exit`, a crashing JVM or an endless loop prevent it from running.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuxqz7000niolphmni1urt",
+      "lessonTitle": "Exceptions",
+      "order": 1104,
+      "createdAt": "2026-12-23T12:20:28.978Z",
+      "updatedAt": "2026-12-23T12:21:09.283Z"
+    },
+    {
+      "id": "cmy03payc000igclppyh6ybes",
+      "question": "How should you design custom exceptions and handle errors in a layered application?",
+      "answer": "Create a small hierarchy that expresses *domain* failures (`TaskNotFoundException`, `IllegalTransitionException`), usually unchecked, carrying a useful message and the **cause** when wrapping. Catch at the layer that can act (retry, compensate, translate); translate low-level exceptions (`SQLException`) into domain ones at boundaries; never catch `Exception` just to hide it; log once, where it is handled, not at every layer; and convert to a consistent API error (HTTP status and body) in a single place such as `@RestControllerAdvice`.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuxqza000oiolp05ny2o2y",
+      "lessonTitle": "Custom Exceptions and Robust Error Handling",
+      "order": 1105,
+      "createdAt": "2026-12-23T12:20:28.980Z",
+      "updatedAt": "2026-12-23T12:21:09.285Z"
+    },
+    {
+      "id": "cmy03payd000jgclpkherqxeg",
+      "question": "What is the difference between `Error` and `Exception`, and what is `Throwable`?",
+      "answer": "`Throwable` is the root of everything that can be thrown. `Exception` represents conditions an application may handle. `Error` represents serious problems of the JVM or environment (`OutOfMemoryError`, `StackOverflowError`, `NoClassDefFoundError`) that applications should not normally catch because recovery is unreliable. `RuntimeException` and `Error` are unchecked.",
+      "difficulty": "BEGINNER",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuxqz7000niolphmni1urt",
+      "lessonTitle": "Exceptions",
+      "order": 1106,
+      "createdAt": "2026-12-23T12:20:28.981Z",
+      "updatedAt": "2026-12-23T12:21:09.287Z"
+    },
+    {
+      "id": "cmy03payf000kgclp0up8sbs0",
+      "question": "What is the difference between byte streams and character streams, and why use NIO.2?",
+      "answer": "Byte streams (`InputStream`/`OutputStream`) move raw bytes; character streams (`Reader`/`Writer`) decode and encode text with a **charset** (always specify UTF-8 explicitly in older APIs). NIO.2 (`java.nio.file`: `Path`, `Files`) replaced `java.io.File` with a clearer API: `Files.readString`, `Files.lines`, `Files.walk`, atomic moves, file attributes, symbolic links and proper exceptions. Always close streams (try-with-resources), and use `Files.lines` or `walk` inside a try-with-resources because they hold open handles.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzwhorq000y2slp1o6v49pd",
+      "lessonTitle": "Files and IO with NIO.2",
+      "order": 1107,
+      "createdAt": "2026-12-23T12:20:28.983Z",
+      "updatedAt": "2026-12-23T12:21:09.289Z"
+    },
+    {
+      "id": "cmy03payg000lgclpodglikj3",
+      "question": "What is serialization and why is it considered risky?",
+      "answer": "Java serialization turns an object graph into bytes (`Serializable`). Problems: it bypasses constructors and invariants, ties the byte format to class internals (`serialVersionUID`), and **deserialising untrusted data can execute attacker-chosen code paths** (a long history of vulnerabilities). Prefer explicit formats such as JSON or Protocol Buffers with validation, and if you must use Java serialization, apply deserialization filters (`ObjectInputFilter`).",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzwhorq000y2slp1o6v49pd",
+      "lessonTitle": "Files and IO with NIO.2",
+      "order": 1108,
+      "createdAt": "2026-12-23T12:20:28.984Z",
+      "updatedAt": "2026-12-23T12:21:09.291Z"
+    },
+    {
+      "id": "cmy03payi000mgclpk50whev4",
+      "question": "What is the difference between `LocalDate`, `LocalDateTime`, `ZonedDateTime` and `Instant`?",
+      "answer": "`LocalDate` is a date without time or zone, `LocalDateTime` a date and time without zone (a wall-clock reading, not a point in time), `ZonedDateTime` a date-time with a time zone and rules (daylight saving), `Instant` a point on the UTC timeline. Store and exchange **instants** (or UTC) and convert to a zone for display; use `Duration` for time-based and `Period` for date-based amounts; inject a `Clock` so that time-dependent code is testable. All `java.time` types are immutable and thread-safe, unlike `Date` and `SimpleDateFormat`.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzwhorv000z2slp4fn4gzyq",
+      "lessonTitle": "Dates and Times with java.time",
+      "order": 1109,
+      "createdAt": "2026-12-23T12:20:28.986Z",
+      "updatedAt": "2026-12-23T12:21:09.294Z"
+    },
+    {
+      "id": "cmy03payj000ngclpm8gj3tmk",
+      "question": "What makes a good unit test?",
+      "answer": "Fast, isolated, repeatable and self-checking, testing one behaviour with a name that states it (`rejectsPaymentWhenBalanceIsTooLow`). Structure: arrange, act, assert. Test behaviour through the public API rather than private details, include edge cases and failure paths, avoid dependencies on time, the network, random numbers and test order, and keep one logical assertion per test. Tests are the specification and the safety net for refactoring.",
+      "difficulty": "BEGINNER",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkpo001eg4lpa7gu9yho",
+      "lessonTitle": "Unit Testing with JUnit 5",
+      "order": 1110,
+      "createdAt": "2026-12-23T12:20:28.987Z",
+      "updatedAt": "2026-12-23T12:21:09.297Z"
+    },
+    {
+      "id": "cmy03payk000ogclpofgytzze",
+      "question": "What is the difference between a mock, a stub and a fake?",
+      "answer": "A **stub** returns canned answers. A **mock** also records interactions so that the test can verify them (`verify(repo).save(task)`). A **fake** is a simple working implementation (an in-memory repository). Prefer fakes and stubs for state-based tests; verify interactions only when the call itself is the behaviour (sending an email). Over-mocking couples tests to implementation and makes refactoring painful.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkpu001fg4lpxqw2hyhu",
+      "lessonTitle": "Mocking and Test Design with Mockito and AssertJ",
+      "order": 1111,
+      "createdAt": "2026-12-23T12:20:28.988Z",
+      "updatedAt": "2026-12-23T12:21:09.299Z"
+    },
+    {
+      "id": "cmy03paym000pgclpkcjti1o7",
+      "question": "What is test-driven development and what are its trade-offs?",
+      "answer": "TDD cycles through red (write a failing test), green (make it pass in the simplest way) and refactor. It drives small designs with clear interfaces and leaves a regression suite. Trade-offs: slower start, tests can calcify a poor design, and it fits less well for exploratory work or UI. A pragmatic stance: use it where the logic is clear and valuable (domain rules, bug fixes: write the failing test first), not as dogma.",
+      "difficulty": "INTERMEDIATE",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkpo001eg4lpa7gu9yho",
+      "lessonTitle": "Unit Testing with JUnit 5",
+      "order": 1112,
+      "createdAt": "2026-12-23T12:20:28.990Z",
+      "updatedAt": "2026-12-23T12:21:09.301Z"
+    },
+    {
+      "id": "cmy03payn000qgclpj3xq8i16",
+      "question": "How does logging differ from `System.out.println`, and what are log levels for?",
+      "answer": "A logging framework (SLF4J with Logback or Log4j 2) adds levels, timestamps, thread names, configurable destinations and formats (including JSON), per-package control and runtime changes, at low cost when a level is disabled. Levels: `ERROR` (needs action), `WARN` (unexpected but handled), `INFO` (business events), `DEBUG`/`TRACE` (diagnostics, off in production). Use parameterised messages (`log.info(\"order {} shipped\", id)`), never log secrets or personal data, log an exception with its stack trace once, and add a correlation id for requests.",
+      "difficulty": "BEGINNER",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkpx001gg4lpr0hldsas",
+      "lessonTitle": "Logging in Java",
+      "order": 1113,
+      "createdAt": "2026-12-23T12:20:28.991Z",
+      "updatedAt": "2026-12-23T12:21:09.303Z"
+    },
+    {
+      "id": "cmy03payo000rgclptqurwjwi",
+      "question": "What is the difference between Maven and Gradle, and what is a dependency scope?",
+      "answer": "Maven is declarative (XML `pom.xml`, a fixed lifecycle: validate, compile, test, package, verify, install, deploy) and convention-driven. Gradle uses a Groovy or Kotlin DSL with a task graph, incremental builds and caching, and is more flexible and often faster. Both resolve dependencies (and their transitive dependencies) from repositories such as Maven Central. Scopes/configurations control visibility: compile-time vs runtime vs test (`test`, `testImplementation`), `provided`/`compileOnly` for things the container supplies. Use a BOM or dependency management to keep versions aligned.",
+      "difficulty": "BEGINNER",
+      "category": "Exceptions, I/O & Testing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzzpkq0001hg4lpxcsuowal",
+      "lessonTitle": "Build Tools - Maven and Gradle",
+      "order": 1114,
+      "createdAt": "2026-12-23T12:20:28.992Z",
+      "updatedAt": "2026-12-23T12:21:09.305Z"
+    },
+    {
+      "id": "cmy03payr000sgclplw4bygwk",
+      "question": "What does this print: string pool and `==`?",
+      "answer": "String literals are interned in the **string pool**, so equal literals are the same object; `new String(...)` always creates a new object; `intern()` returns the pooled one; compile-time constant concatenation is folded into a literal, but concatenation with a non-constant happens at run time.\n\n```java\npublic class Main {\n    public static void main(String[] args) {\n        String a = \"java\";\n        String b = \"java\";\n        String c = new String(\"java\");\n        String part = \"ja\";\n        String d = part + \"va\";\n        String e = \"ja\" + \"va\";\n\n        System.out.println(a == b);\n        System.out.println(a == c);\n        System.out.println(a.equals(c));\n        System.out.println(a == c.intern());\n        System.out.println(a == d);\n        System.out.println(a == e);\n    }\n}\n```\n```output\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\n```",
+      "difficulty": "BEGINNER",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": "The takeaway to say: compare strings with `equals`; `==` only tells you about identity, and the pool is an optimisation, not something to rely on.",
+      "frequency": "VERY_COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzsgo3o000948lpo9x2t9cm",
+      "lessonTitle": "Strings and Text",
+      "order": 1115,
+      "createdAt": "2026-12-23T12:20:28.995Z",
+      "updatedAt": "2026-12-23T12:21:09.307Z"
+    },
+    {
+      "id": "cmy03payt000tgclpehagyzks",
+      "question": "What does this print: `finally` and `return`?",
+      "answer": "The `try` block computes its return value first, `finally` then runs, and a `return` inside `finally` overrides everything (a `finally` that merely modifies a local variable does not change the already computed primitive return value).\n\n```java\npublic class Main {\n    @SuppressWarnings(\"finally\")\n    static int overrides() {\n        try {\n            return 1;\n        } finally {\n            return 2;                    // replaces the value from try (never do this)\n        }\n    }\n\n    static int keepsValue() {\n        int x = 1;\n        try {\n            return x;                    // the value 1 is already copied for the return\n        } finally {\n            x = 99;\n        }\n    }\n\n    @SuppressWarnings(\"finally\")\n    static String swallows() {\n        try {\n            throw new IllegalStateException(\"lost\");\n        } finally {\n            return \"exception swallowed\";\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(overrides());\n        System.out.println(keepsValue());\n        System.out.println(swallows());\n    }\n}\n```\n```output\n2\n1\nexception swallowed\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzuxqz7000niolphmni1urt",
+      "lessonTitle": "Exceptions",
+      "order": 1116,
+      "createdAt": "2026-12-23T12:20:28.997Z",
+      "updatedAt": "2026-12-23T12:21:09.310Z"
+    },
+    {
+      "id": "cmy03payw000ugclp7bjukqra",
+      "question": "What does this print: `Integer` caching and unboxing?",
+      "answer": "`Integer.valueOf` caches -128 to 127, so `==` on boxed values is true only inside that range. Comparing a boxed value with a primitive unboxes it and compares numbers.\n\n```java\npublic class Main {\n    public static void main(String[] args) {\n        Integer a = 127;\n        Integer b = 127;\n        Integer c = 128;\n        Integer d = 128;\n        System.out.println(a == b);\n        System.out.println(c == d);\n        System.out.println(c.equals(d));\n        System.out.println(c == 128);                      // unboxed: compares values\n        Long big = 128L;\n        System.out.println(big.equals(128));               // Long.equals(Integer) is false\n        System.out.println(big.equals(128L));\n    }\n}\n```\n```output\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzwhos100112slpsrquaorm",
+      "lessonTitle": "Wrapper Classes and Autoboxing",
+      "order": 1117,
+      "createdAt": "2026-12-23T12:20:29.000Z",
+      "updatedAt": "2026-12-23T12:21:09.313Z"
+    },
+    {
+      "id": "cmy03payy000vgclp6pr9q8hv",
+      "question": "What does this print: the order of static blocks, instance blocks and constructors?",
+      "answer": "Class initialisation (static fields and blocks) happens once, the first time the class is used, parent before child. For each `new`, the parent's instance initialisers and constructor run before the child's. Calling an overridable method from a constructor is dangerous: it can run before the subclass fields are initialised.\n\n```java\npublic class Main {\n    static class Parent {\n        static {\n            System.out.println(\"Parent static\");\n        }\n\n        {\n            System.out.println(\"Parent instance block\");\n        }\n\n        Parent() {\n            System.out.println(\"Parent constructor\");\n            show();                                         // virtual call from a constructor\n        }\n\n        void show() {\n            System.out.println(\"Parent show\");\n        }\n    }\n\n    static class Child extends Parent {\n        private String name = \"child\";\n\n        static {\n            System.out.println(\"Child static\");\n        }\n\n        {\n            System.out.println(\"Child instance block\");\n        }\n\n        Child() {\n            System.out.println(\"Child constructor\");\n        }\n\n        @Override\n        void show() {\n            System.out.println(\"Child show, name = \" + name);\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(\"start\");\n        new Child();\n        System.out.println(\"---\");\n        new Child();\n    }\n}\n```\n```output\nstart\nParent static\nChild static\nParent instance block\nParent constructor\nChild show, name = null\nChild instance block\nChild constructor\n---\nParent instance block\nParent constructor\nChild show, name = null\nChild instance block\nChild constructor\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": "Why is `name` null in `Child show`? (The subclass field initialiser has not run yet when the parent constructor calls the overridden method.)",
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzt2g5c000cv4lp4saqu3xp",
+      "lessonTitle": "Inheritance",
+      "order": 1118,
+      "createdAt": "2026-12-23T12:20:29.002Z",
+      "updatedAt": "2026-12-23T12:21:09.315Z"
+    },
+    {
+      "id": "cmy03paz0000wgclpb5fy1nev",
+      "question": "What does this print: overloading versus overriding?",
+      "answer": "Overloads are chosen at **compile time** by the declared types of the arguments; overrides are chosen at **run time** by the receiver's actual class.\n\n```java\npublic class Main {\n    static class Animal {\n        String sound() {\n            return \"...\";\n        }\n    }\n\n    static class Dog extends Animal {\n        @Override\n        String sound() {\n            return \"woof\";\n        }\n    }\n\n    static String describe(Animal a) {\n        return \"an animal\";\n    }\n\n    static String describe(Dog d) {\n        return \"a dog\";\n    }\n\n    public static void main(String[] args) {\n        Animal pet = new Dog();\n        System.out.println(pet.sound());                    // run time: Dog.sound\n        System.out.println(describe(pet));                  // compile time: the declared type is Animal\n        System.out.println(describe((Dog) pet));\n        Object o = \"text\";\n        System.out.println(String.valueOf((Object) null) + \" \" + o.getClass().getSimpleName());\n    }\n}\n```\n```output\nwoof\nan animal\na dog\nnull String\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzt2g5g000dv4lpl4ogfxwa",
+      "lessonTitle": "Polymorphism",
+      "order": 1119,
+      "createdAt": "2026-12-23T12:20:29.004Z",
+      "updatedAt": "2026-12-23T12:21:09.317Z"
+    },
+    {
+      "id": "cmy03paz2000xgclpsl4kis6e",
+      "question": "What does this print: arithmetic traps?",
+      "answer": "Integer division truncates; `int` overflow wraps around silently; `char` arithmetic promotes to `int`; floating point cannot represent most decimals exactly; the ternary operator applies numeric promotion to both branches.\n\n```java\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(7 / 2);\n        System.out.println(-7 / 2);\n        System.out.println(-7 % 3);\n        System.out.println(Integer.MAX_VALUE + 1);\n        System.out.println(0.1 + 0.2);\n        System.out.println(0.1 + 0.2 == 0.3);\n        System.out.println('a' + 1);\n        System.out.println((char) ('a' + 1));\n        System.out.println(\"x\" + 1 + 2);\n        System.out.println(1 + 2 + \"x\");\n        System.out.println(true ? 1 : 2.0);                 // both branches are promoted to double\n        System.out.println(5 / 2.0);\n        System.out.println(Math.abs(Integer.MIN_VALUE));    // there is no positive counterpart\n    }\n}\n```\n```output\n3\n-3\n-1\n-2147483648\n0.30000000000000004\nfalse\n98\nb\nx12\n3x\n1.0\n2.5\n-2147483648\n```",
+      "difficulty": "BEGINNER",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzs274w00044klp4dnfuzjl",
+      "lessonTitle": "Operators and Expressions",
+      "order": 1120,
+      "createdAt": "2026-12-23T12:20:29.006Z",
+      "updatedAt": "2026-12-23T12:21:09.320Z"
+    },
+    {
+      "id": "cmy03paz4000ygclp9txep9y3",
+      "question": "What does this print: modifying a collection while iterating?",
+      "answer": "Structural modification inside a for-each loop makes the iterator fail fast. There is one famous exception: removing the second-to-last element happens to end the loop without an exception, which is why you must not rely on the behaviour. Use `removeIf` or `Iterator.remove`.\n\n```java\nimport java.util.ArrayList;\nimport java.util.Iterator;\nimport java.util.List;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> numbers = new ArrayList<>(List.of(1, 2, 3, 4, 5));\n        try {\n            for (Integer n : numbers) {\n                if (n == 2) {\n                    numbers.remove(n);\n                }\n            }\n        } catch (java.util.ConcurrentModificationException e) {\n            System.out.println(\"ConcurrentModificationException\");\n        }\n        System.out.println(numbers);\n\n        Iterator<Integer> it = numbers.iterator();\n        while (it.hasNext()) {\n            if (it.next() % 2 == 1) {\n                it.remove();                                // the safe way\n            }\n        }\n        System.out.println(numbers);\n\n        List<Integer> more = new ArrayList<>(List.of(1, 2, 3, 4, 5, 6));\n        more.removeIf(n -> n % 3 == 0);\n        System.out.println(more);\n    }\n}\n```\n```output\nConcurrentModificationException\n[1, 3, 4, 5]\n[4]\n[1, 2, 4, 5]\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejp9000q7slp5l7la0g0",
+      "lessonTitle": "The Collections Framework and Lists",
+      "order": 1121,
+      "createdAt": "2026-12-23T12:20:29.008Z",
+      "updatedAt": "2026-12-23T12:21:09.322Z"
+    },
+    {
+      "id": "cmy03paz5000zgclpebnrv3oc",
+      "question": "What does this print: lambdas, effectively final variables and streams?",
+      "answer": "A lambda can capture only **effectively final** locals (so you cannot change a counter from inside it; use an `AtomicInteger` or a collector). Streams are lazy: nothing runs until a terminal operation, and each element goes through the whole pipeline before the next.\n\n```java\nimport java.util.List;\nimport java.util.concurrent.atomic.AtomicInteger;\nimport java.util.stream.Stream;\n\npublic class Main {\n    public static void main(String[] args) {\n        AtomicInteger counter = new AtomicInteger();\n        List.of(\"a\", \"b\", \"c\").forEach(s -> counter.incrementAndGet());\n        System.out.println(counter.get());\n\n        Stream<String> pipeline = Stream.of(\"one\", \"two\", \"three\", \"four\")\n                .filter(s -> {\n                    System.out.println(\"filter \" + s);\n                    return s.length() == 3;\n                })\n                .map(s -> {\n                    System.out.println(\"map \" + s);\n                    return s.toUpperCase();\n                });\n        System.out.println(\"pipeline built\");\n        System.out.println(pipeline.findFirst().orElse(\"none\"));\n    }\n}\n```\n```output\n3\npipeline built\nfilter one\nmap one\nONE\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "What Does This Print?",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "TRICK",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzw4vtu000uzclpu50x0hxz",
+      "lessonTitle": "Lambdas and Functional Interfaces",
+      "order": 1122,
+      "createdAt": "2026-12-23T12:20:29.009Z",
+      "updatedAt": "2026-12-23T12:21:09.324Z"
+    },
+    {
+      "id": "cmy03q6360000rglpj1tfshiu",
+      "question": "Why does double-checked locking need `volatile`?",
+      "answer": "In `if (instance == null) { synchronized (...) { if (instance == null) instance = new Holder(); } }`, creating an object is several steps: allocate, run the constructor, publish the reference. Without a happens-before edge, the compiler or CPU may reorder the publish before the constructor finishes, so another thread passing the *unsynchronised* first check can see a non-null reference to a **partially constructed object**. Declaring the field `volatile` forbids that reordering and makes the write visible. The simpler alternatives are the initialization-on-demand holder class or an `enum`.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46u0013y4lpr3hwnjvp",
+      "lessonTitle": "Synchronization and the Java Memory Model",
+      "order": 1123,
+      "createdAt": "2026-12-23T12:21:09.330Z",
+      "updatedAt": "2026-12-23T12:21:09.330Z"
+    },
+    {
+      "id": "cmy03q6380001rglp2had6d6l",
+      "question": "How does the JIT compiler make Java fast, and what are warm-up and deoptimisation?",
+      "answer": "The JVM starts by **interpreting** bytecode and profiles it. Hot methods are compiled by **tiered compilation**: quickly with C1 (light optimisation, with profiling), then with C2 (aggressive optimisation) based on the collected profile. Optimisations include inlining, **escape analysis** (an object that never escapes a method may be allocated on the stack or eliminated entirely), loop unrolling and removal of dead branches. Because many optimisations are speculative (\"this branch was never taken\", \"this call site only saw one class\"), the JVM **deoptimises** back to the interpreter when an assumption breaks. Consequences: code is slow at first (warm-up), benchmarks must warm up and use JMH, and performance can change when a new subclass is loaded.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3m0016lolp4vljlb2l",
+      "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
+      "order": 1124,
+      "createdAt": "2026-12-23T12:21:09.332Z",
+      "updatedAt": "2026-12-23T12:21:09.332Z"
+    },
+    {
+      "id": "cmy03q63a0002rglpxdpb3arr",
+      "question": "What is the difference between G1, ZGC and Parallel GC, and how do you choose?",
+      "answer": "**Parallel** maximises throughput with stop-the-world young and old collections: batch jobs. **G1** (default) splits the heap into regions, collects the regions with most garbage first, does much marking concurrently, and tries to meet a pause-time goal: a balanced default for most services. **ZGC** (generational by default in recent JDKs) does almost all work concurrently using coloured pointers and load barriers, giving sub-millisecond pauses even on very large heaps, at some throughput and memory cost: latency-sensitive services. Choose with measurements: GC logs, pause histograms against your latency target, and allocation rate. Many problems are fixed by reducing allocation, not by changing collector.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3s0017lolpjg2isrug",
+      "lessonTitle": "Garbage Collection",
+      "order": 1125,
+      "createdAt": "2026-12-23T12:21:09.334Z",
+      "updatedAt": "2026-12-23T12:21:09.334Z"
+    },
+    {
+      "id": "cmy03q63b0003rglprtd7szgm",
+      "question": "How does `ConcurrentHashMap` achieve thread safety without a single lock?",
+      "answer": "Since Java 8 it uses an array of bins. Reads (`get`) are lock-free thanks to volatile reads of table slots and node fields. Inserting into an **empty** bin uses a compare-and-set; otherwise it `synchronized`-locks only the **first node of that bin**, so threads touching different bins do not block each other. Resizing is cooperative: several threads help to transfer bins. Bins can become red-black trees when long. `size()` is computed from striped counters, so it is an estimate under concurrent updates. Compound operations (`compute`, `merge`) are atomic per key, which is why they are the tools for check-then-act.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46x0015y4lpn4cviwb0",
+      "lessonTitle": "Concurrent Collections and Synchronizers",
+      "order": 1126,
+      "createdAt": "2026-12-23T12:21:09.335Z",
+      "updatedAt": "2026-12-23T12:21:09.335Z"
+    },
+    {
+      "id": "cmy03q63d0004rglpl0kr8w46",
+      "question": "What is optimistic versus pessimistic locking, and how does JPA support both?",
+      "answer": "**Pessimistic**: lock the data when you read it (`SELECT ... FOR UPDATE`, `LockModeType.PESSIMISTIC_WRITE`), so others wait; safe under high contention but holds locks and risks deadlocks. **Optimistic**: assume conflicts are rare; read freely and detect a conflict at write time. In JPA add a `@Version` field: Hibernate adds `WHERE id = ? AND version = ?` to the update and increments the version; if no row matched, it throws `OptimisticLockException` and the caller retries or reports the conflict. Optimistic locking scales better and works across user think time (web forms); choose pessimistic for short, highly contended critical updates such as stock decrements.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy01jph7001jeglpiavzzz88",
+      "lessonTitle": "JPA and Hibernate",
+      "order": 1127,
+      "createdAt": "2026-12-23T12:21:09.337Z",
+      "updatedAt": "2026-12-23T12:21:09.337Z"
+    },
+    {
+      "id": "cmy03q63e0005rglpk1e1b5sv",
+      "question": "How do Java dynamic proxies and CGLIB-style subclass proxies work, and where does Spring use them?",
+      "answer": "A **JDK dynamic proxy** (`Proxy.newProxyInstance`) creates, at run time, a class that implements given interfaces and routes every call to an `InvocationHandler`, where you can add behaviour (transactions, logging, security) before and after delegating. Class-based proxies (CGLIB, ByteBuddy in Spring and Hibernate) generate a **subclass** and override methods, so they work without interfaces but cannot proxy `final` classes or methods. Spring wraps beans in proxies for `@Transactional`, `@Async`, `@Cacheable` and method security, and Hibernate uses them for lazy entities. Limits that follow: self-invocation bypasses the proxy, and `private` or `final` methods are not intercepted.",
+      "difficulty": "ADVANCED",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3v0018lolp8l2njkld",
+      "lessonTitle": "Reflection and Annotations",
+      "order": 1128,
+      "createdAt": "2026-12-23T12:21:09.338Z",
+      "updatedAt": "2026-12-23T12:21:09.338Z"
+    },
+    {
+      "id": "cmy03q63h0006rglpa6dg22hb",
+      "question": "How would you find and fix a memory leak caused by a class loader?",
+      "answer": "A class loader can be collected only when nothing references it, its classes or their instances. In application servers and plugin systems, a redeployed application leaves the old loader alive if any long-lived object points into it: a static field of a shared library holding an application class, a `ThreadLocal` value in a pooled thread, a JDBC driver registered with `DriverManager`, a thread started by the application and not stopped, or a shutdown hook. Symptoms: `OutOfMemoryError: Metaspace` after repeated redeploys. Diagnose with a heap dump: find duplicate instances of `ClassLoader` and the shortest path to GC roots from the old one (Eclipse MAT \"Duplicate classes\" and \"Path to GC Roots\"). Fix by cleaning up in shutdown callbacks (deregister drivers, stop threads, remove thread-locals), and restarting the process instead of hot redeploying where possible.",
+      "difficulty": "EXPERT",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "RARE",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3m0016lolp4vljlb2l",
+      "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
+      "order": 1129,
+      "createdAt": "2026-12-23T12:21:09.341Z",
+      "updatedAt": "2026-12-23T12:21:09.341Z"
+    },
+    {
+      "id": "cmy03q63k0007rglpu0ljkolc",
+      "question": "What are scoped values, structured concurrency and why were they introduced next to virtual threads?",
+      "answer": "With millions of cheap virtual threads, the old tools show strain. **`ThreadLocal`** is mutable, can leak, and is copied expensively to child threads. **Scoped values** (final in Java 25) bind an immutable value to a bounded scope, readable by code and child tasks inside it, and automatically unbound afterwards: safe context passing (a user, a request id) without leaks. **Structured concurrency** treats a group of related tasks as one unit of work with a clear lifetime: subtasks are forked inside a scope that waits for them, errors and cancellation propagate, and no task outlives its parent, which avoids orphaned threads and makes failures easier to reason about. Check the current JEP status for the exact API, because structured concurrency has been evolving across releases.",
+      "difficulty": "EXPERT",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "RARE",
+      "kind": "CONCEPT",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46w0014y4lpohaturj9",
+      "lessonTitle": "Executors, Futures and CompletableFuture",
+      "order": 1130,
+      "createdAt": "2026-12-23T12:21:09.344Z",
+      "updatedAt": "2026-12-23T12:21:09.344Z"
+    },
+    {
+      "id": "cmy03q63m0008rglpwg59zj2z",
+      "question": "How would you design a safe, retryable, distributed job scheduler (only one node runs a job)?",
+      "answer": "Do not rely on clocks or in-memory flags. Use a shared store as the arbiter: a `jobs` table with a status and a **lease** (`locked_until`), and claim a job with one atomic statement (`UPDATE jobs SET owner=?, locked_until=now()+interval WHERE id=? AND (owner IS NULL OR locked_until < now())`; claimed if one row changed), or `SELECT ... FOR UPDATE SKIP LOCKED`. The owner **renews** the lease while working; if a node dies the lease expires and another claims the job, so jobs must be **idempotent** (at-least-once). Add a fencing token or version so a slow, expired owner cannot write results after losing the lease. Libraries (ShedLock, Quartz clustering) implement the pattern; a coordinator such as ZooKeeper or etcd is the alternative for leader election.",
+      "difficulty": "EXPERT",
+      "category": "Advanced Deep Dives",
+      "followUps": null,
+      "tips": null,
+      "frequency": "RARE",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmy02yx9f001m04lpxohikrqm",
+      "lessonTitle": "Microservices and Distributed Systems Basics",
+      "order": 1131,
+      "createdAt": "2026-12-23T12:21:09.346Z",
+      "updatedAt": "2026-12-23T12:21:09.346Z"
     }
   ]
 }

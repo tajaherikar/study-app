@@ -17,7 +17,7 @@ Sources of truth: lessons in `content/java/*.md` (format in `content/java/README
 | Lessons written | **69**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones, interview guide and five cheat sheets) |
 | Java samples compiled and run | **811** lesson samples (JDK 25.0.5; last full verify 795 samples in 63 lessons passed, lessons 64-69 add 16) plus 26 verified interview samples |
 | Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `65d86ce` plus uncommitted C6c |
-| Phase D (Interview Prep Track) | **In progress**: D1 to D4 done (87 questions: 20 verified coding problems, 6 verified low-level designs, 9 system-design questions) |
+| Phase D (Interview Prep Track) | **Done** (D1 to D5): 132 interview questions (34 verified code samples), lessons 64-69 (behavioural guide and five cheat sheets) |
 | Phase E (app features) | Not started, needs approval |
 
 Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
@@ -267,7 +267,7 @@ Phase C is complete: 63 lessons.
 ### Batch D3 (done): low-level and system design
 
 * Low-Level Design (6, verified code with an injected clock where time matters): parking lot, token-bucket rate limiter, vending machine (state), single elevator (SCAN), notification system (strategy), URL shortener (Base62).
-* System Design Basics (9, no code): approach, CAP, scaling databases, caching, load balancing, URL shortener at scale, REST API design, horizontal scaling, payments (idempotency, outbox, saga), monitoring.
+* System Design Basics (10, no code): approach, CAP, scaling databases, caching, load balancing, URL shortener at scale, REST API design, horizontal scaling, payments (idempotency, outbox, saga), monitoring.
 * Bank now: 87 questions (27 beginner, 49 intermediate, 11 advanced; 55 very common).
 
 ### Batch D4 (done): behavioural guidance and cheat sheets, as lessons in the Java topic
@@ -281,9 +281,11 @@ Phase C is complete: 63 lessons.
 | 68 | Cheat Sheet: Spring and JPA | Annotation tables, pitfalls; verified hand-written DI container (annotation tables are reference text) |
 | 69 | Cheat Sheet: JVM Flags and Diagnostic Tools | Flags, tools, symptom-to-tool table; verified samples run with `jvm=` flags (heap limit, Serial GC) |
 
-### Remaining Phase D batches (proposed)
+### Batch D5 (done): more questions and a review pass
 
-* D5: more questions (OOP deep dives, Java 8 to 25 features, exceptions, testing) up to about 150 total, plus a review pass.
+* New categories: OOP & Modern Java (16), Exceptions, I/O & Testing (12), What Does This Print? (8 tricky-output questions, all verified), Advanced Deep Dives (8: double-checked locking, JIT, GC choice, ConcurrentHashMap, optimistic locking, proxies, class-loader leaks, scoped values and structured concurrency, distributed job scheduler).
+* Review pass: unique questions enforced by the parser; every question links to a lesson; all 34 interview code samples re-verified twice; the level mix was too thin at the top, so the Advanced Deep Dives file was added (advanced 17, expert 3).
+* **Final bank: 132 questions** (41 beginner, 71 intermediate, 17 advanced, 3 expert; 66 very common, 62 common, 4 rare; 80 concept, 20 coding, 19 design, 13 tricky). This is below the "about 150" estimate; quality and verification were preferred over count. Further questions can be added by dropping markdown into `content/interview/java/`.
 
 Original plan notes:
 
