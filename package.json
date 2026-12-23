@@ -17,7 +17,9 @@
     "db:seed:languages": "ts-node prisma/seed-languages.ts",
     "db:studio": "prisma studio",
     "content:export": "node scripts/content-snapshot.mjs export",
-    "content:import": "node scripts/content-snapshot.mjs import"
+    "content:import": "node scripts/content-snapshot.mjs import",
+    "java:verify": "node scripts/java-content.mjs verify",
+    "java:seed": "node scripts/java-content.mjs seed"
   },
   "dependencies": {
     "@live-codes/clang-wasm": "0.3.0",
@@ -28,7 +30,8 @@
     "pg": "^8.20.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "react-markdown": "^10.1.0"
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

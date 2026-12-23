@@ -874,6 +874,86 @@ textarea:focus-visible {
   padding-left: 1.4em;
 }
 
+.markdown-content ol {
+  margin: 0 0 1em;
+  padding-left: 1.5em;
+  list-style: decimal;
+}
+
+.markdown-content ul {
+  list-style: disc;
+}
+
+.markdown-content table {
+  display: block;
+  max-width: 100%;
+  margin: 0 0 1.2em;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.markdown-content th,
+.markdown-content td {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.markdown-content th {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.markdown-content a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.markdown-content .code-block {
+  margin: 0 0 1.2em;
+  border: 1px solid #34495c;
+  border-radius: 8px;
+  background: #14283b;
+}
+
+.markdown-content .code-block code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+}
+
+.reveal {
+  margin: 0 0 1em;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+}
+
+.reveal > summary {
+  padding: 8px 14px;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reveal[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.reveal > :not(summary) {
+  margin-right: 14px;
+  margin-left: 14px;
+}
+
+.reveal > summary + * {
+  margin-top: 12px;
+}
+
 .markdown-content li {
   margin: 0.3em 0;
 }

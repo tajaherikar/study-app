@@ -1,0 +1,127 @@
+# Java course content plan
+
+Status values: Not started / Draft / Verified / Done.
+**Verified** = every Java sample compiled and ran on JDK 25 (Temurin 25.0.5) with output matching what the lesson shows (`npm run java:verify`).
+**Done** = Verified, plus reviewed by a human and seeded/exported into the snapshot.
+
+Baseline: **Java 25 (LTS)**. Features are marked by version in the text ("Java 14+", "Java 21+", and so on).
+Sources of truth: lessons in `content/java/*.md` (format in `content/java/README.md`); Java interview questions are still in `prisma/language-curricula.ts` until the Interview Track phase.
+
+## Phase A: Foundations
+
+| Item | Status | Notes |
+|---|---|---|
+| JDK 25 for verification | Done | Temurin 25.0.5 in `C:\Users\inssi4\jdk` (user folder, no admin). Run with `JAVA_HOME` pointing to it. |
+| Markdown lesson pipeline | Done | `scripts/lib/java-lessons.mjs` (parser), `scripts/java-content.mjs` (`verify`, `seed`); `npm run java:verify`, `npm run java:seed`. |
+| Compile-and-run verification | Done | Checks compile + run + output diff; planted-mismatch test fails as it should. |
+| New block types | Done | `MISTAKES`, `UNDER_THE_HOOD`, `BEST_PRACTICES`, `PRACTICE`, `QUIZ`, `INTERVIEW` added to the `ContentType` enum (additive, `prisma db push`). |
+| Renderer: tables, lesson links, reveal blocks | Done | `remark-gfm`; `lesson:slug` links; `:::hint/solution/answer` collapsibles. |
+| Interview question columns (level, frequency, kind, linked lesson) | Not started | Part of Phase D. |
+| Syntax highlighting, progress, search, roadmap | Not started | Phase E, only if approved. |
+
+## Phase B: Upgrade the existing five lessons
+
+All five now follow the 11-part lesson template. Titles and database IDs are unchanged, so existing URLs still work.
+
+| # | Lesson | Status | Changes |
+|---|---|---|---|
+| 3 | Your First Java Program | Verified | Was one paragraph. Now covers how Java runs (javac, bytecode, JVM, JDK/JRE), setup, anatomy of `main`, compile errors, `javap`, Java 25 compact source files (JEP 512). The "class named Main" rule is now explained as a file-name rule, not a Playground convention. |
+| 4 | Variables and Types | Verified | Was one paragraph. Adds the eight primitives, literals, integer division, floating-point error, casting, overflow, `var`, `final`, comments, naming. |
+| 7 | Conditions, Loops, and Methods | Verified | Adds logic operators and short-circuiting, ternary, classic and arrow `switch` (Java 14+), all loops, `break`/`continue`, overloading, pass-by-value, recursion and stack frames. |
+| 8 | Classes and Objects | Verified | Adds constructors, `this`, encapsulation, access modifiers, references and `null`, helpful NPE message (Java 14+), `static`, records (Java 16+). |
+| 9 | Arrays and Collections | Verified | Difficulty changed INTERMEDIATE to BEGINNER. Adds arrays, `Arrays`, 2D arrays, `ArrayList`, `Set`, `Map`, immutable collections, removal traps, internals preview. |
+
+Course positions shown in the first column are after batch C0 inserted four lessons. Counts after Phase B: 5 lessons, 65 Java samples, all verified. The old single examples are kept (same titles and output) inside the new lessons.
+
+Known simplifications to revisit in later batches:
+* `String` is not yet its own lesson (batch C1).
+* Lessons 3 and 5 use arrays and lambdas briefly before their dedicated lessons; they say so where it happens.
+* Interview corner entries are plain text. They get links once the Interview Track exists.
+
+## Phase C: Gap-fill (one module per batch)
+
+| Batch | Scope | Status |
+|---|---|---|
+| C0 | Level 0: what programming is, install/IDE, operators, input and output (type casting, comments and naming were already covered in Variables and Types) | Verified (4 new lessons, see below) |
+| C1 | Level 1: Strings (immutability, pool, `StringBuilder`, text blocks), debugging and stack traces. Control flow, loops, switch, arrays, methods and recursion were already in lessons 7 and 9. | Verified (2 new lessons, see below) |
+| C2a | Level 2, part 1: packages and access, inheritance, polymorphism, abstract classes and interfaces | Verified (4 new lessons, see below) |
+| C2b | Level 2, part 2: `Object` contract (`equals`/`hashCode`/`toString`), nested/inner/local/anonymous classes, encapsulation and immutability | Verified |
+| C2c | Level 2, part 3: enums, records, sealed classes and pattern matching for `switch`, composition vs inheritance, SOLID, Level 2 mini-project | Verified (5 new lessons, see below) |
+| C3a | Level 3, part 1: exceptions (2 lessons), generics | Verified (3 new lessons, see below) |
+| C3b | Level 3, part 2: collections internals (`ArrayList`, `LinkedList`, `HashMap`, `TreeMap`), `Comparable`/`Comparator`, queues and deques | Not started |
+| C4 | Level 3b: lambdas, streams, `Optional`, I/O and NIO.2, date/time, regex, wrappers | Not started |
+| C5 | Level 4: concurrency, JVM internals, reflection and annotations, patterns, JPMS | Not started |
+| C6 | Level 4/5: testing, build tools, logging, Spring Boot, JPA, JDBC, microservices, projects | Not started |
+
+### Batch C0 detail (Level 0)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 1 | What Is Programming? | Verified | Programs, algorithms, CPU/memory, compiled vs interpreted, three error kinds, pseudocode. |
+| 2 | Setting Up Java and an IDE | Verified | Distributions, LTS cadence, install commands, PATH/JAVA_HOME, IDE choices (IntelliJ unified distribution since 2025.3), troubleshooting. Install commands and release facts checked against Adoptium, Oracle roadmap and JetBrains pages. |
+| 5 | Operators and Expressions | Verified | All operator groups, precedence table, evaluation order, numeric promotion, bitwise, NaN/Infinity, `Math`. |
+| 6 | Input and Output | Verified | `printf`/format table, locale trap, `Scanner` (including the `nextInt`/`nextLine` trap), `IO.readln` (Java 25+), `args`, `BufferedReader`. |
+
+Existing lessons touched: first-program (prerequisites, pointer to the setup lesson), variables-and-types (next-lesson link and wording), conditions-loops-methods (prerequisite). Orders shifted; titles and database IDs unchanged.
+Verifier extended with `args="..."` for command-line arguments. 9 lessons, 106 samples, all verified.
+
+### Batch C1 detail (Level 1)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 10 | Strings and Text | Verified | API tour, immutability, pool and `==`/`equals`, `compareTo`, null-safety, `StringBuilder`, text blocks (Java 15+), Unicode and code points, parsing, `split`/regex preview, `hashCode`. Under the hood: compact strings (JEP 254), indy concat (JEP 280). Six coding warm-ups with solutions. |
+| 11 | Debugging and Reading Stack Traces | Verified | Debugging method, reading traces (real traces from JDK 25), `Caused by`, common exceptions table, print debugging, assertions (`-ea`), IDE debugger, hand-made checks, helpful NPE messages and `-g`. |
+
+Verifier extended with `jvm="..."` for JVM options. Total now 11 lessons and 140 verified samples. The verifier caught two mistakes of mine in the Strings lesson (a `print` that should be `println`, and a digit miscount) before publishing.
+Existing lessons touched: conditions-loops-methods and arrays-and-collections (links to the new lessons).
+
+### Batch C2a detail (Level 2, part 1)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 12 | Packages, Imports and Access Modifiers | Verified | Packages, imports, static imports, the four access levels with a table, multi-package compile and run, real access-error messages, modules preview. |
+| 13 | Inheritance | Verified | `extends`/`super`, constructor chaining, overriding rules, initialisation order, field hiding, constructor trap, flexible constructor bodies (Java 25, JEP 513 checked against openjdk.org). |
+| 14 | Polymorphism | Verified | Static vs dynamic type, dynamic dispatch, overloading resolved at compile time, downcasting, pattern matching for `instanceof` (Java 16), array covariance trap, `javap` evidence. |
+| 15 | Abstract Classes and Interfaces | Verified | Abstract classes and template method, interface members (default/static/private), conflict rules, `Comparable`, skeletal implementation, abstract vs interface table. |
+
+Verifier extended: samples that declare a `package` are run as `package.Main`. Total now 15 lessons and 190 verified samples. The verifier caught one more mistake of mine (a wrong expected output in lesson 12).
+Existing lessons touched: debugging-and-stack-traces (final "Next" link). Difficulty: lessons 12 is BEGINNER, 13-15 INTERMEDIATE.
+
+### Batch C2b detail (Level 2, part 2)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 16 | The Object Class | Verified | Method table, `toString`, `equals` contract, `hashCode` contract, broken-without-hashCode demo, symmetry trap with inheritance, mutable-key bug, `getClass`, shallow vs deep copy and array `clone`, records preview, `BigDecimal` equals vs compareTo, `finalize` deprecated for removal (JEP 421). |
+| 17 | Nested, Inner, Local and Anonymous Classes | Verified | Four kinds, builder, inner iterator, `Outer.this`, static members in inner classes (Java 16), local and anonymous classes, anonymous vs lambda `this`, generated class names and `this$0`, captured-variable errors with real compiler messages, nest-based access (JEP 181). |
+| 18 | Encapsulation and Immutability | Verified | Invariants, leaky getters, defensive copies, immutable class recipe, `final` vs immutable, `List.of` / `copyOf` / `unmodifiableList`, validate-before-`super` (Java 25, JEP 513), record version, `final` field memory-model guarantee. |
+
+Total now 18 lessons. The verifier caught three more mistakes of mine (wrong size printed, a missing synthetic field because javac 18+ omits an unused `this$0`, a class-only sample that needed `no-run`).
+Existing lessons touched: abstract-classes-and-interfaces (final "Next" link). Difficulty: lessons 16-18 INTERMEDIATE.
+
+### Batch C2c detail (Level 2, part 3)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 19 | Enums | Verified | Constants as instances, fields and constructors, constant-specific bodies, interfaces, safe parsing, state machine, `EnumMap`/`EnumSet`, ordinal pitfall, what `javac` generates (implicitly sealed with bodies). |
+| 20 | Records | Verified | Generated members, compact constructors, extra constructors and static members, shallow immutability, array component trap, interfaces, local records, record patterns preview, real compiler errors. |
+| 21 | Sealed Types and Pattern Matching | Verified | Sealed/final/non-sealed, pattern `switch` (Java 21), guards, `case null`, record patterns, unnamed `_` (Java 22), exhaustiveness, dominance, `MatchException`, `typeSwitch`. Primitive patterns noted as preview (JEP 507). |
+| 22 | Composition over Inheritance and SOLID | Verified | Fragile base class (`HashSet.addAll` self-use), delegation, strategy, one runnable example per SOLID letter, Liskov counter-example, constructor injection. |
+| 23 | Level 2 Mini-project: Library Manager | Verified | Three cumulative steps (model, borrowing with sealed results, fee strategy), exercises and a wait-list challenge. |
+
+Total now 23 lessons. Verifier caught: my wrong claim that `ArrayList.addAll` calls `add` (it does not; the example now uses `HashSet`), two wrong expected outputs, one class-only sample needing `no-run`. Level 2 is complete.
+Existing lessons touched: encapsulation-and-immutability (final "Next" link). Difficulty: lessons 19-23 INTERMEDIATE.
+
+### Batch C3a detail (Level 3, part 1)
+
+| # | Lesson | Status | Notes |
+|---|---|---|---|
+| 24 | Exceptions | Verified | try/catch/finally, hierarchy (checked/unchecked/Error), multi-catch and ordering, finally return trap, throws, unwinding, precise rethrow, real messages, exception tables and finally duplication. |
+| 25 | Custom Exceptions and Robust Error Handling | Verified | Custom checked/unchecked with data, cause chaining, try-with-resources (order, suppressed), finally masking, choosing standard exceptions, uncaught handler for threads, failure atomicity. |
+| 26 | Generics | Verified | Type parameters, generic methods, bounds, wildcards and PECS, invariance, erasure, heap pollution, bridge methods (checked with reflection), generic stack with nested node. |
+
+Total now 26 lessons, 364 samples checked in the last full run plus 46 new. Lesson 26 ends with a "coming up" line, to be linked when C3b exists.
+Difficulty: lessons 24-26 INTERMEDIATE.
+
+## Phase D: Interview Prep Track: Not started
+
+## Phase E: App features (progress, search, roadmap, flashcards, highlighting): Not started, needs approval

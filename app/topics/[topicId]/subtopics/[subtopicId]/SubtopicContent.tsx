@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
 interface CodeExample {
   id: string;
@@ -50,7 +51,85 @@ const typeLabels: Record<string, string> = {
   EXAMPLE: 'Example',
   REAL_LIFE_ANALOGY: 'Real-Life Analogy',
   KEY_POINTS: 'Key Points',
+  MISTAKES: 'Common Mistakes',
+  UNDER_THE_HOOD: 'Under the Hood',
+  BEST_PRACTICES: 'Best Practices',
+  PRACTICE: 'Practice',
+  QUIZ: 'Quick Quiz',
+  INTERVIEW: 'Interview Corner',
 };
+
+// Lesson sources can hide hints and answers with
+//   :::hint Title        (also :::solution, :::answer)
+//   ...markdown...
+//   :::
+type Segment =
+  | { kind: 'text'; text: string }
+  | { kind: 'reveal'; label: string; text: string };
+
+function splitReveals(content: string): Segment[] {
+  const segments: Segment[] = [];
+  let text: string[] = [];
+  let reveal: { label: string; lines: string[] } | null = null;
+  let inFence = false;
+  const flush = () => {
+    if (text.join('').trim()) segments.push({ kind: 'text', text: text.join('\n') });
+    text = [];
+  };
+  for (const line of content.split('\n')) {
+    if (line.startsWith('```')) inFence = !inFence;
+    const open: RegExpMatchArray | null =
+      !inFence && !reveal ? line.match(/^:::(hint|solution|answer)\s*(.*)$/) : null;
+    if (open) {
+      flush();
+      const kind: string = open[1][0].toUpperCase() + open[1].slice(1);
+      reveal = { label: open[2] ? `${kind}: ${open[2]}` : kind, lines: [] };
+    } else if (reveal && !inFence && line.trim() === ':::') {
+      segments.push({ kind: 'reveal', label: reveal.label, text: reveal.lines.join('\n') });
+      reveal = null;
+    } else if (reveal) {
+      reveal.lines.push(line);
+    } else {
+      text.push(line);
+    }
+  }
+  if (reveal) text.push(...reveal.lines);
+  flush();
+  return segments;
+}
+
+const markdownComponents: Components = {
+  pre: ({ children }) => <pre className="code-block">{children}</pre>,
+  a: ({ href, children }) =>
+    href?.startsWith('/') ? (
+      <Link href={href}>{children}</Link>
+    ) : (
+      <a href={href} target="_blank" rel="noreferrer">
+        {children}
+      </a>
+    ),
+};
+
+function LessonMarkdown({ content }: { content: string }) {
+  return (
+    <>
+      {splitReveals(content).map((segment, i) =>
+        segment.kind === 'text' ? (
+          <ReactMarkdown key={i} remarkPlugins={[remarkGfm]} components={markdownComponents}>
+            {segment.text}
+          </ReactMarkdown>
+        ) : (
+          <details key={i} className="reveal">
+            <summary>{segment.label}</summary>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+              {segment.text}
+            </ReactMarkdown>
+          </details>
+        )
+      )}
+    </>
+  );
+}
 
 const difficultyClasses: Record<string, string> = {
   BEGINNER: 'difficulty-beginner',
@@ -167,28 +246,7 @@ export default function SubtopicContent({
 
               <div className="content-block-body">
                 <div className="markdown-content">
-                  <ReactMarkdown
-                    components={{
-                      h1: ({ children }) => <h1>{children}</h1>,
-                      h2: ({ children }) => <h2>{children}</h2>,
-                      h3: ({ children }) => <h3>{children}</h3>,
-                      p: ({ children }) => <p>{children}</p>,
-                      ul: ({ children }) => <ul>{children}</ul>,
-                      li: ({ children }) => <li>{children}</li>,
-                      strong: ({ children }) => <strong>{children}</strong>,
-                      code: ({ children, className }) => (
-                        <code className={className}>{children}</code>
-                      ),
-                      pre: ({ children }) => (
-                        <pre className="code-block">{children}</pre>
-                      ),
-                      blockquote: ({ children }) => (
-                        <blockquote>{children}</blockquote>
-                      ),
-                    }}
-                  >
-                    {block.content}
-                  </ReactMarkdown>
+                  <LessonMarkdown content={block.content} />
                 </div>
 
                 {block.codeExamples.length > 0 && (
