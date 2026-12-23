@@ -19897,7 +19897,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1000,
       "createdAt": "2026-12-23T12:04:06.531Z",
-      "updatedAt": "2026-12-23T12:04:06.531Z"
+      "updatedAt": "2026-12-23T12:08:09.300Z"
     },
     {
       "id": "cmy0348wb0001z0lpbocvhg6c",
@@ -19913,7 +19913,7 @@
       "lessonTitle": "The Object Class",
       "order": 1001,
       "createdAt": "2026-12-23T12:04:06.539Z",
-      "updatedAt": "2026-12-23T12:04:06.539Z"
+      "updatedAt": "2026-12-23T12:08:09.310Z"
     },
     {
       "id": "cmy0348wh0002z0lpd79qypy0",
@@ -19929,7 +19929,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1002,
       "createdAt": "2026-12-23T12:04:06.545Z",
-      "updatedAt": "2026-12-23T12:04:06.545Z"
+      "updatedAt": "2026-12-23T12:08:09.319Z"
     },
     {
       "id": "cmy0348wo0003z0lpry9kul6c",
@@ -19945,7 +19945,7 @@
       "lessonTitle": "Strings and Text",
       "order": 1003,
       "createdAt": "2026-12-23T12:04:06.552Z",
-      "updatedAt": "2026-12-23T12:04:06.552Z"
+      "updatedAt": "2026-12-23T12:08:09.325Z"
     },
     {
       "id": "cmy0348ws0004z0lpf1yb9yqn",
@@ -19961,7 +19961,7 @@
       "lessonTitle": "Classes and Objects",
       "order": 1004,
       "createdAt": "2026-12-23T12:04:06.556Z",
-      "updatedAt": "2026-12-23T12:04:06.556Z"
+      "updatedAt": "2026-12-23T12:08:09.329Z"
     },
     {
       "id": "cmy0348ww0005z0lpaemaiz2p",
@@ -19977,7 +19977,7 @@
       "lessonTitle": "The Object Class",
       "order": 1005,
       "createdAt": "2026-12-23T12:04:06.560Z",
-      "updatedAt": "2026-12-23T12:04:06.560Z"
+      "updatedAt": "2026-12-23T12:08:09.333Z"
     },
     {
       "id": "cmy0348x10006z0lpoqg64ob3",
@@ -19993,7 +19993,7 @@
       "lessonTitle": "Abstract Classes and Interfaces",
       "order": 1006,
       "createdAt": "2026-12-23T12:04:06.565Z",
-      "updatedAt": "2026-12-23T12:04:06.565Z"
+      "updatedAt": "2026-12-23T12:08:09.337Z"
     },
     {
       "id": "cmy0348x50007z0lp3iehr69q",
@@ -20009,7 +20009,7 @@
       "lessonTitle": "Polymorphism",
       "order": 1007,
       "createdAt": "2026-12-23T12:04:06.569Z",
-      "updatedAt": "2026-12-23T12:04:06.569Z"
+      "updatedAt": "2026-12-23T12:08:09.341Z"
     },
     {
       "id": "cmy0348x80008z0lppj18q4xk",
@@ -20025,7 +20025,7 @@
       "lessonTitle": "Exceptions",
       "order": 1008,
       "createdAt": "2026-12-23T12:04:06.572Z",
-      "updatedAt": "2026-12-23T12:04:06.572Z"
+      "updatedAt": "2026-12-23T12:08:09.344Z"
     },
     {
       "id": "cmy0348xc0009z0lp6w8df14a",
@@ -20041,7 +20041,7 @@
       "lessonTitle": "Exceptions",
       "order": 1009,
       "createdAt": "2026-12-23T12:04:06.576Z",
-      "updatedAt": "2026-12-23T12:04:06.576Z"
+      "updatedAt": "2026-12-23T12:08:09.348Z"
     },
     {
       "id": "cmy0348xg000az0lp8k6rvdtl",
@@ -20057,7 +20057,7 @@
       "lessonTitle": "Wrapper Classes and Autoboxing",
       "order": 1010,
       "createdAt": "2026-12-23T12:04:06.580Z",
-      "updatedAt": "2026-12-23T12:04:06.580Z"
+      "updatedAt": "2026-12-23T12:08:09.351Z"
     },
     {
       "id": "cmy0348xj000bz0lp8ljw00gy",
@@ -20073,7 +20073,7 @@
       "lessonTitle": "Encapsulation and Immutability",
       "order": 1011,
       "createdAt": "2026-12-23T12:04:06.583Z",
-      "updatedAt": "2026-12-23T12:04:06.583Z"
+      "updatedAt": "2026-12-23T12:08:09.354Z"
     },
     {
       "id": "cmy0348xm000cz0lpnks117ir",
@@ -20089,7 +20089,7 @@
       "lessonTitle": "Records",
       "order": 1012,
       "createdAt": "2026-12-23T12:04:06.586Z",
-      "updatedAt": "2026-12-23T12:04:06.586Z"
+      "updatedAt": "2026-12-23T12:08:09.359Z"
     },
     {
       "id": "cmy0348xq000dz0lpqp6p9zp2",
@@ -20105,7 +20105,7 @@
       "lessonTitle": "Exceptions",
       "order": 1013,
       "createdAt": "2026-12-23T12:04:06.590Z",
-      "updatedAt": "2026-12-23T12:04:06.590Z"
+      "updatedAt": "2026-12-23T12:08:09.362Z"
     },
     {
       "id": "cmy0348xu000ez0lp6u5qkd73",
@@ -20121,7 +20121,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1014,
       "createdAt": "2026-12-23T12:04:06.594Z",
-      "updatedAt": "2026-12-23T12:04:06.594Z"
+      "updatedAt": "2026-12-23T12:08:09.365Z"
     },
     {
       "id": "cmy0348xy000fz0lpjx1ak1e8",
@@ -20137,7 +20137,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1015,
       "createdAt": "2026-12-23T12:04:06.598Z",
-      "updatedAt": "2026-12-23T12:04:06.598Z"
+      "updatedAt": "2026-12-23T12:08:09.368Z"
     },
     {
       "id": "cmy0348y2000gz0lpgcvepyt0",
@@ -20153,7 +20153,7 @@
       "lessonTitle": "Concurrent Collections and Synchronizers",
       "order": 1016,
       "createdAt": "2026-12-23T12:04:06.602Z",
-      "updatedAt": "2026-12-23T12:04:06.602Z"
+      "updatedAt": "2026-12-23T12:08:09.371Z"
     },
     {
       "id": "cmy0348y5000hz0lpjiom34yx",
@@ -20169,7 +20169,7 @@
       "lessonTitle": "Sets and Maps in Depth",
       "order": 1017,
       "createdAt": "2026-12-23T12:04:06.605Z",
-      "updatedAt": "2026-12-23T12:04:06.605Z"
+      "updatedAt": "2026-12-23T12:08:09.375Z"
     },
     {
       "id": "cmy0348ya000iz0lp5rb3pd0g",
@@ -20185,7 +20185,7 @@
       "lessonTitle": "The Collections Framework and Lists",
       "order": 1018,
       "createdAt": "2026-12-23T12:04:06.610Z",
-      "updatedAt": "2026-12-23T12:04:06.610Z"
+      "updatedAt": "2026-12-23T12:08:09.382Z"
     },
     {
       "id": "cmy0348ye000jz0lpntfcwo0r",
@@ -20201,7 +20201,7 @@
       "lessonTitle": "Sorting with Comparable and Comparator",
       "order": 1019,
       "createdAt": "2026-12-23T12:04:06.614Z",
-      "updatedAt": "2026-12-23T12:04:06.614Z"
+      "updatedAt": "2026-12-23T12:08:09.385Z"
     },
     {
       "id": "cmy0348yh000kz0lptwgpq7qy",
@@ -20217,7 +20217,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1020,
       "createdAt": "2026-12-23T12:04:06.617Z",
-      "updatedAt": "2026-12-23T12:04:06.617Z"
+      "updatedAt": "2026-12-23T12:08:09.389Z"
     },
     {
       "id": "cmy0348yl000lz0lpydihjg33",
@@ -20233,7 +20233,7 @@
       "lessonTitle": "Streams - Pipelines and Basic Operations",
       "order": 1021,
       "createdAt": "2026-12-23T12:04:06.621Z",
-      "updatedAt": "2026-12-23T12:04:06.621Z"
+      "updatedAt": "2026-12-23T12:08:09.392Z"
     },
     {
       "id": "cmy0348yo000mz0lpsm4bdx6f",
@@ -20249,7 +20249,7 @@
       "lessonTitle": "Streams - Collectors and Advanced Operations",
       "order": 1022,
       "createdAt": "2026-12-23T12:04:06.624Z",
-      "updatedAt": "2026-12-23T12:04:06.624Z"
+      "updatedAt": "2026-12-23T12:08:09.395Z"
     },
     {
       "id": "cmy0348ys000nz0lp3rqdflwy",
@@ -20265,7 +20265,7 @@
       "lessonTitle": "Optional",
       "order": 1023,
       "createdAt": "2026-12-23T12:04:06.628Z",
-      "updatedAt": "2026-12-23T12:04:06.628Z"
+      "updatedAt": "2026-12-23T12:08:09.398Z"
     },
     {
       "id": "cmy0348yw000oz0lpc7dmkr9w",
@@ -20281,7 +20281,7 @@
       "lessonTitle": "Generics",
       "order": 1024,
       "createdAt": "2026-12-23T12:04:06.632Z",
-      "updatedAt": "2026-12-23T12:04:06.632Z"
+      "updatedAt": "2026-12-23T12:08:09.402Z"
     },
     {
       "id": "cmy0348z0000pz0lpomaw37cu",
@@ -20297,7 +20297,7 @@
       "lessonTitle": "Queues, Deques and Priority Queues",
       "order": 1025,
       "createdAt": "2026-12-23T12:04:06.636Z",
-      "updatedAt": "2026-12-23T12:04:06.636Z"
+      "updatedAt": "2026-12-23T12:08:09.406Z"
     },
     {
       "id": "cmy0348z3000qz0lpkq6153nm",
@@ -20313,7 +20313,7 @@
       "lessonTitle": "Threads and Concurrency Basics",
       "order": 1026,
       "createdAt": "2026-12-23T12:04:06.639Z",
-      "updatedAt": "2026-12-23T12:04:06.639Z"
+      "updatedAt": "2026-12-23T12:08:09.409Z"
     },
     {
       "id": "cmy0348z7000rz0lpm26072w5",
@@ -20329,7 +20329,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1027,
       "createdAt": "2026-12-23T12:04:06.643Z",
-      "updatedAt": "2026-12-23T12:04:06.643Z"
+      "updatedAt": "2026-12-23T12:08:09.412Z"
     },
     {
       "id": "cmy0348za000sz0lp2lyorzpm",
@@ -20345,7 +20345,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1028,
       "createdAt": "2026-12-23T12:04:06.646Z",
-      "updatedAt": "2026-12-23T12:04:06.646Z"
+      "updatedAt": "2026-12-23T12:08:09.415Z"
     },
     {
       "id": "cmy0348zc000tz0lpadyhpot0",
@@ -20361,7 +20361,7 @@
       "lessonTitle": "Synchronization and the Java Memory Model",
       "order": 1029,
       "createdAt": "2026-12-23T12:04:06.648Z",
-      "updatedAt": "2026-12-23T12:04:06.648Z"
+      "updatedAt": "2026-12-23T12:08:09.417Z"
     },
     {
       "id": "cmy0348zg000uz0lp3448r57a",
@@ -20377,7 +20377,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1030,
       "createdAt": "2026-12-23T12:04:06.652Z",
-      "updatedAt": "2026-12-23T12:04:06.652Z"
+      "updatedAt": "2026-12-23T12:08:09.420Z"
     },
     {
       "id": "cmy0348zj000vz0lpzh4odpqz",
@@ -20393,7 +20393,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1031,
       "createdAt": "2026-12-23T12:04:06.655Z",
-      "updatedAt": "2026-12-23T12:04:06.655Z"
+      "updatedAt": "2026-12-23T12:08:09.423Z"
     },
     {
       "id": "cmy0348zn000wz0lpz425suy1",
@@ -20409,7 +20409,7 @@
       "lessonTitle": "Executors, Futures and CompletableFuture",
       "order": 1032,
       "createdAt": "2026-12-23T12:04:06.659Z",
-      "updatedAt": "2026-12-23T12:04:06.659Z"
+      "updatedAt": "2026-12-23T12:08:09.425Z"
     },
     {
       "id": "cmy0348zq000xz0lp8rkhqolh",
@@ -20425,7 +20425,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1033,
       "createdAt": "2026-12-23T12:04:06.662Z",
-      "updatedAt": "2026-12-23T12:04:06.662Z"
+      "updatedAt": "2026-12-23T12:08:09.428Z"
     },
     {
       "id": "cmy0348zt000yz0lpnji3whsp",
@@ -20441,7 +20441,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1034,
       "createdAt": "2026-12-23T12:04:06.665Z",
-      "updatedAt": "2026-12-23T12:04:06.665Z"
+      "updatedAt": "2026-12-23T12:08:09.430Z"
     },
     {
       "id": "cmy0348zv000zz0lpt44y0g25",
@@ -20457,7 +20457,7 @@
       "lessonTitle": "Garbage Collection",
       "order": 1035,
       "createdAt": "2026-12-23T12:04:06.668Z",
-      "updatedAt": "2026-12-23T12:04:06.668Z"
+      "updatedAt": "2026-12-23T12:08:09.432Z"
     },
     {
       "id": "cmy0348zz0010z0lpisz7i8kd",
@@ -20473,7 +20473,7 @@
       "lessonTitle": "Capstone 3 - A Concurrent Order Processor",
       "order": 1036,
       "createdAt": "2026-12-23T12:04:06.671Z",
-      "updatedAt": "2026-12-23T12:04:06.671Z"
+      "updatedAt": "2026-12-23T12:08:09.434Z"
     },
     {
       "id": "cmy0349020011z0lp4ellwyrt",
@@ -20489,7 +20489,7 @@
       "lessonTitle": "The JVM - Architecture, Class Loading and Memory",
       "order": 1037,
       "createdAt": "2026-12-23T12:04:06.674Z",
-      "updatedAt": "2026-12-23T12:04:06.674Z"
+      "updatedAt": "2026-12-23T12:08:09.437Z"
     },
     {
       "id": "cmy0349050012z0lplstmq9iu",
@@ -20505,7 +20505,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1038,
       "createdAt": "2026-12-23T12:04:06.677Z",
-      "updatedAt": "2026-12-23T12:04:06.677Z"
+      "updatedAt": "2026-12-23T12:08:09.439Z"
     },
     {
       "id": "cmy0349080013z0lpzdwfka9d",
@@ -20521,7 +20521,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1039,
       "createdAt": "2026-12-23T12:04:06.680Z",
-      "updatedAt": "2026-12-23T12:04:06.680Z"
+      "updatedAt": "2026-12-23T12:08:09.442Z"
     },
     {
       "id": "cmy03490b0014z0lpbgjcegod",
@@ -20537,7 +20537,7 @@
       "lessonTitle": "Spring Core and Dependency Injection",
       "order": 1040,
       "createdAt": "2026-12-23T12:04:06.683Z",
-      "updatedAt": "2026-12-23T12:04:06.683Z"
+      "updatedAt": "2026-12-23T12:08:09.444Z"
     },
     {
       "id": "cmy03490f0015z0lp17grago0",
@@ -20553,7 +20553,7 @@
       "lessonTitle": "Spring Boot and REST APIs",
       "order": 1041,
       "createdAt": "2026-12-23T12:04:06.687Z",
-      "updatedAt": "2026-12-23T12:04:06.687Z"
+      "updatedAt": "2026-12-23T12:08:09.447Z"
     },
     {
       "id": "cmy03490i0016z0lpu3784h6s",
@@ -20569,7 +20569,7 @@
       "lessonTitle": "Capstone 2 - A Task Manager REST API",
       "order": 1042,
       "createdAt": "2026-12-23T12:04:06.690Z",
-      "updatedAt": "2026-12-23T12:04:06.690Z"
+      "updatedAt": "2026-12-23T12:08:09.449Z"
     },
     {
       "id": "cmy03490l0017z0lpia8g2y03",
@@ -20585,7 +20585,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1043,
       "createdAt": "2026-12-23T12:04:06.693Z",
-      "updatedAt": "2026-12-23T12:04:06.693Z"
+      "updatedAt": "2026-12-23T12:08:09.451Z"
     },
     {
       "id": "cmy03490n0018z0lp242olaws",
@@ -20601,7 +20601,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1044,
       "createdAt": "2026-12-23T12:04:06.695Z",
-      "updatedAt": "2026-12-23T12:04:06.695Z"
+      "updatedAt": "2026-12-23T12:08:09.453Z"
     },
     {
       "id": "cmy03490q0019z0lpck25mst6",
@@ -20617,7 +20617,7 @@
       "lessonTitle": "JPA and Hibernate",
       "order": 1045,
       "createdAt": "2026-12-23T12:04:06.698Z",
-      "updatedAt": "2026-12-23T12:04:06.698Z"
+      "updatedAt": "2026-12-23T12:08:09.456Z"
     },
     {
       "id": "cmy03490s001az0lpx6q4jnrz",
@@ -20633,7 +20633,7 @@
       "lessonTitle": "JDBC and Relational Databases",
       "order": 1046,
       "createdAt": "2026-12-23T12:04:06.700Z",
-      "updatedAt": "2026-12-23T12:04:06.700Z"
+      "updatedAt": "2026-12-23T12:08:09.460Z"
     },
     {
       "id": "cmy03490u001bz0lpt3prvgf2",
@@ -20649,7 +20649,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1047,
       "createdAt": "2026-12-23T12:04:06.702Z",
-      "updatedAt": "2026-12-23T12:04:06.702Z"
+      "updatedAt": "2026-12-23T12:08:09.462Z"
     },
     {
       "id": "cmy03490x001cz0lpirqxdy0d",
@@ -20665,7 +20665,7 @@
       "lessonTitle": "Microservices and Distributed Systems Basics",
       "order": 1048,
       "createdAt": "2026-12-23T12:04:06.705Z",
-      "updatedAt": "2026-12-23T12:04:06.705Z"
+      "updatedAt": "2026-12-23T12:08:09.465Z"
     },
     {
       "id": "cmy034910001dz0lpdgr7ajp3",
@@ -20681,7 +20681,7 @@
       "lessonTitle": "Messaging, Containers and Deployment",
       "order": 1049,
       "createdAt": "2026-12-23T12:04:06.708Z",
-      "updatedAt": "2026-12-23T12:04:06.708Z"
+      "updatedAt": "2026-12-23T12:08:09.467Z"
     },
     {
       "id": "cmy034913001ez0lp5b77tlqk",
@@ -20697,7 +20697,327 @@
       "lessonTitle": "Mocking and Test Design with Mockito and AssertJ",
       "order": 1050,
       "createdAt": "2026-12-23T12:04:06.711Z",
-      "updatedAt": "2026-12-23T12:04:06.711Z"
+      "updatedAt": "2026-12-23T12:08:09.471Z"
+    },
+    {
+      "id": "cmy039gcn00005clp31m3pgim",
+      "question": "Two Sum: given an array and a target, return the indices of the two numbers that add up to the target.",
+      "answer": "**Idea.** The brute force tries all pairs, O(n²). Instead, walk the array once and remember, in a `HashMap`, every number seen so far with its index. For each `x`, the partner you need is `target - x`; if it is already in the map you are done. Time O(n), space O(n).\n\n```java\nimport java.util.Arrays;\nimport java.util.HashMap;\nimport java.util.Map;\n\npublic class Main {\n    static int[] twoSum(int[] nums, int target) {\n        Map<Integer, Integer> seen = new HashMap<>();      // value -> index\n        for (int i = 0; i < nums.length; i++) {\n            Integer partner = seen.get(target - nums[i]);\n            if (partner != null) {\n                return new int[] {partner, i};\n            }\n            seen.put(nums[i], i);\n        }\n        return new int[0];                                  // no pair\n    }\n\n    public static void main(String[] args) {\n        System.out.println(Arrays.toString(twoSum(new int[] {2, 7, 11, 15}, 9)));\n        System.out.println(Arrays.toString(twoSum(new int[] {3, 2, 4}, 6)));\n        System.out.println(Arrays.toString(twoSum(new int[] {3, 3}, 6)));\n        System.out.println(Arrays.toString(twoSum(new int[] {1, 2}, 10)));\n    }\n}\n```\n```output\n[0, 1]\n[1, 2]\n[0, 1]\n[]\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": "What if the array is sorted? (Two pointers, O(1) space.) What if you must return all pairs?",
+      "tips": "Say the brute force first, then improve it. Ask: can the same element be used twice (no), is there always exactly one answer, can numbers be negative (the map handles it). Checking for the partner *before* inserting the current number is what prevents using one element twice.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1051,
+      "createdAt": "2026-12-23T12:08:09.479Z",
+      "updatedAt": "2026-12-23T12:08:09.479Z"
+    },
+    {
+      "id": "cmy039gcr00015clplwihhyij",
+      "question": "Check whether two strings are anagrams, then group a list of words into anagram groups.",
+      "answer": "**Idea.** Two words are anagrams if they have the same letters with the same counts. Sorting the letters gives a canonical key: all anagrams share the same sorted key, so `groupingBy(key)` groups them. For a single comparison a count array of 26 ints is O(n) with no sorting. Grouping costs O(n · k log k) for n words of length k.\n\n```java\nimport java.util.Arrays;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.TreeMap;\nimport java.util.stream.Collectors;\n\npublic class Main {\n    static boolean isAnagram(String a, String b) {\n        if (a.length() != b.length()) {\n            return false;\n        }\n        int[] counts = new int[26];\n        for (int i = 0; i < a.length(); i++) {\n            counts[a.charAt(i) - 'a']++;\n            counts[b.charAt(i) - 'a']--;\n        }\n        for (int c : counts) {\n            if (c != 0) {\n                return false;\n            }\n        }\n        return true;\n    }\n\n    static String key(String word) {\n        char[] letters = word.toCharArray();\n        Arrays.sort(letters);\n        return new String(letters);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isAnagram(\"listen\", \"silent\"));\n        System.out.println(isAnagram(\"rat\", \"car\"));\n\n        List<String> words = List.of(\"eat\", \"tea\", \"tan\", \"ate\", \"nat\", \"bat\");\n        Map<String, List<String>> groups =\n                words.stream().collect(Collectors.groupingBy(Main::key, TreeMap::new, Collectors.toList()));\n        groups.values().forEach(System.out::println);\n    }\n}\n```\n```output\ntrue\nfalse\n[bat]\n[eat, tea, ate]\n[tan, nat]\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": "Clarify the alphabet: lowercase ASCII allows the 26-slot array, Unicode needs a `HashMap<Character,Integer>` or sorting. The `TreeMap` is only there to make the printed order deterministic (it sorts the groups by their sorted-letters key).",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzsgo3o000948lpo9x2t9cm",
+      "lessonTitle": "Strings and Text",
+      "order": 1052,
+      "createdAt": "2026-12-23T12:08:09.483Z",
+      "updatedAt": "2026-12-23T12:08:09.483Z"
+    },
+    {
+      "id": "cmy039gcw00025clpvmrl6qej",
+      "question": "Check whether a string is a palindrome, ignoring case and non-alphanumeric characters.",
+      "answer": "**Idea.** Two pointers from both ends moving inward, skipping characters that are not letters or digits and comparing the rest case-insensitively. O(n) time, O(1) extra space (no reversed copy).\n\n```java\npublic class Main {\n    static boolean isPalindrome(String s) {\n        int left = 0;\n        int right = s.length() - 1;\n        while (left < right) {\n            while (left < right && !Character.isLetterOrDigit(s.charAt(left))) {\n                left++;\n            }\n            while (left < right && !Character.isLetterOrDigit(s.charAt(right))) {\n                right--;\n            }\n            if (Character.toLowerCase(s.charAt(left)) != Character.toLowerCase(s.charAt(right))) {\n                return false;\n            }\n            left++;\n            right--;\n        }\n        return true;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isPalindrome(\"A man, a plan, a canal: Panama\"));\n        System.out.println(isPalindrome(\"race a car\"));\n        System.out.println(isPalindrome(\"\"));\n        System.out.println(isPalindrome(\"0P\"));\n    }\n}\n```\n```output\ntrue\nfalse\ntrue\nfalse\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": "How do you handle characters outside the basic plane (surrogate pairs)? Use code points.",
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzsgo3o000948lpo9x2t9cm",
+      "lessonTitle": "Strings and Text",
+      "order": 1053,
+      "createdAt": "2026-12-23T12:08:09.488Z",
+      "updatedAt": "2026-12-23T12:08:09.488Z"
+    },
+    {
+      "id": "cmy039gd000035clpqus405bq",
+      "question": "Find the first non-repeating character in a string.",
+      "answer": "**Idea.** Count occurrences in a `LinkedHashMap` (it keeps insertion order), then return the first entry whose count is 1. Two passes, O(n) time, O(k) space for k distinct characters.\n\n```java\nimport java.util.LinkedHashMap;\nimport java.util.Map;\n\npublic class Main {\n    static int firstUnique(String s) {\n        Map<Character, Integer> counts = new LinkedHashMap<>();\n        for (char c : s.toCharArray()) {\n            counts.merge(c, 1, Integer::sum);\n        }\n        for (int i = 0; i < s.length(); i++) {\n            if (counts.get(s.charAt(i)) == 1) {\n                return i;                                   // index of the first unique character\n            }\n        }\n        return -1;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(firstUnique(\"leetcode\"));\n        System.out.println(firstUnique(\"loveleetcode\"));\n        System.out.println(firstUnique(\"aabb\"));\n    }\n}\n```\n```output\n0\n2\n-1\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1054,
+      "createdAt": "2026-12-23T12:08:09.492Z",
+      "updatedAt": "2026-12-23T12:08:09.492Z"
+    },
+    {
+      "id": "cmy039gd400045clpx39pdlge",
+      "question": "Find the length of the longest substring without repeating characters.",
+      "answer": "**Idea.** A **sliding window** `[start, i]` that never contains a duplicate. Keep a map from character to its last index. When the current character was last seen inside the window, move `start` just past that earlier occurrence. Each character is visited once: O(n) time, O(k) space.\n\n```java\nimport java.util.HashMap;\nimport java.util.Map;\n\npublic class Main {\n    static int longestUnique(String s) {\n        Map<Character, Integer> lastSeen = new HashMap<>();\n        int best = 0;\n        int start = 0;\n        for (int i = 0; i < s.length(); i++) {\n            Integer previous = lastSeen.put(s.charAt(i), i);\n            if (previous != null && previous >= start) {\n                start = previous + 1;                        // drop everything up to the duplicate\n            }\n            best = Math.max(best, i - start + 1);\n        }\n        return best;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(longestUnique(\"abcabcbb\"));\n        System.out.println(longestUnique(\"bbbbb\"));\n        System.out.println(longestUnique(\"pwwkew\"));\n        System.out.println(longestUnique(\"\"));\n    }\n}\n```\n```output\n3\n1\n3\n0\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": "Name the pattern (\"sliding window with a last-seen map\"). The `previous >= start` check is the classic bug: an old occurrence outside the window must be ignored.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1055,
+      "createdAt": "2026-12-23T12:08:09.496Z",
+      "updatedAt": "2026-12-23T12:08:09.496Z"
+    },
+    {
+      "id": "cmy039gd600055clpc703kcjr",
+      "question": "Merge overlapping intervals.",
+      "answer": "**Idea.** Sort by start. Then sweep: if the next interval starts at or before the end of the current one, extend the current end with `max`; otherwise the current one is finished. Sorting dominates: O(n log n) time, O(n) for the output.\n\n```java\nimport java.util.ArrayList;\nimport java.util.Arrays;\nimport java.util.Comparator;\nimport java.util.List;\n\npublic class Main {\n    static List<int[]> merge(int[][] intervals) {\n        int[][] sorted = intervals.clone();\n        Arrays.sort(sorted, Comparator.comparingInt(a -> a[0]));\n        List<int[]> merged = new ArrayList<>();\n        for (int[] next : sorted) {\n            if (merged.isEmpty() || merged.get(merged.size() - 1)[1] < next[0]) {\n                merged.add(new int[] {next[0], next[1]});    // gap: start a new interval\n            } else {\n                int[] last = merged.get(merged.size() - 1);\n                last[1] = Math.max(last[1], next[1]);        // overlap: extend\n            }\n        }\n        return merged;\n    }\n\n    public static void main(String[] args) {\n        int[][] input = {{8, 10}, {1, 3}, {2, 6}, {15, 18}, {17, 20}};\n        for (int[] interval : merge(input)) {\n            System.out.println(Arrays.toString(interval));\n        }\n        System.out.println(merge(new int[][] {{1, 4}, {4, 5}}).size());\n    }\n}\n```\n```output\n[1, 6]\n[8, 10]\n[15, 20]\n1\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": "Decide and say whether touching intervals (`[1,4]` and `[4,5]`) merge. Copying each interval into the output avoids mutating the caller's data.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpe000s7slpxzth6qmr",
+      "lessonTitle": "Sorting with Comparable and Comparator",
+      "order": 1056,
+      "createdAt": "2026-12-23T12:08:09.498Z",
+      "updatedAt": "2026-12-23T12:08:09.498Z"
+    },
+    {
+      "id": "cmy039gd900065clpcfrdltjc",
+      "question": "Move all zeroes to the end of an array in place, keeping the order of the other elements.",
+      "answer": "**Idea.** Two pointers: `write` marks where the next non-zero value belongs. Copy every non-zero value forward, then fill the rest with zeroes. One pass for copying, O(n) time, O(1) extra space, and stable.\n\n```java\nimport java.util.Arrays;\n\npublic class Main {\n    static void moveZeroes(int[] a) {\n        int write = 0;\n        for (int value : a) {\n            if (value != 0) {\n                a[write++] = value;\n            }\n        }\n        while (write < a.length) {\n            a[write++] = 0;\n        }\n    }\n\n    public static void main(String[] args) {\n        int[] a = {0, 1, 0, 3, 12};\n        moveZeroes(a);\n        System.out.println(Arrays.toString(a));\n        int[] b = {0, 0};\n        moveZeroes(b);\n        System.out.println(Arrays.toString(b));\n    }\n}\n```\n```output\n[1, 3, 12, 0, 0]\n[0, 0]\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0do000e2on07i21f5gw",
+      "lessonTitle": "Arrays and Collections",
+      "order": 1057,
+      "createdAt": "2026-12-23T12:08:09.501Z",
+      "updatedAt": "2026-12-23T12:08:09.501Z"
+    },
+    {
+      "id": "cmy039gdb00075clpu2qcn7ie",
+      "question": "Return the k most frequent elements of an array.",
+      "answer": "**Idea.** Count with a `HashMap` (O(n)), then keep the best k in a **min-heap** of size k ordered by count: add each entry and evict the smallest when the heap grows past k. O(n log k) time, which beats sorting everything (O(n log n)) when k is small. A bucket sort by frequency gives O(n).\n\n```java\nimport java.util.ArrayList;\nimport java.util.Collections;\nimport java.util.HashMap;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.PriorityQueue;\n\npublic class Main {\n    static List<Integer> topK(int[] nums, int k) {\n        Map<Integer, Integer> counts = new HashMap<>();\n        for (int n : nums) {\n            counts.merge(n, 1, Integer::sum);\n        }\n        PriorityQueue<Map.Entry<Integer, Integer>> heap =\n                new PriorityQueue<>((a, b) -> Integer.compare(a.getValue(), b.getValue()));\n        for (Map.Entry<Integer, Integer> entry : counts.entrySet()) {\n            heap.offer(entry);\n            if (heap.size() > k) {\n                heap.poll();                                 // drop the least frequent of the k+1\n            }\n        }\n        List<Integer> result = new ArrayList<>();\n        for (Map.Entry<Integer, Integer> entry : heap) {\n            result.add(entry.getKey());\n        }\n        Collections.sort(result);                            // only to print a stable order\n        return result;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(topK(new int[] {1, 1, 1, 2, 2, 3}, 2));\n        System.out.println(topK(new int[] {7}, 1));\n    }\n}\n```\n```output\n[1, 2]\n[7]\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": "Note that a heap's iteration order is not sorted; the final sort here is only for display. Ask what to do about ties.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpg000t7slp9iiwwww5",
+      "lessonTitle": "Queues, Deques and Priority Queues",
+      "order": 1058,
+      "createdAt": "2026-12-23T12:08:09.503Z",
+      "updatedAt": "2026-12-23T12:08:09.503Z"
+    },
+    {
+      "id": "cmy039gdd00085clpui8gb5zm",
+      "question": "Check whether a string of brackets is valid.",
+      "answer": "**Idea.** A **stack**: push every opening bracket; for a closing bracket the top of the stack must be its matching opener. The string is valid if nothing mismatches and the stack is empty at the end. O(n) time and space. Use `ArrayDeque` as the stack (`java.util.Stack` is legacy).\n\n```java\nimport java.util.ArrayDeque;\nimport java.util.Deque;\nimport java.util.Map;\n\npublic class Main {\n    static boolean isValid(String s) {\n        Map<Character, Character> pairs = Map.of(')', '(', ']', '[', '}', '{');\n        Deque<Character> stack = new ArrayDeque<>();\n        for (char c : s.toCharArray()) {\n            if (pairs.containsValue(c)) {\n                stack.push(c);\n            } else if (pairs.containsKey(c)) {\n                if (stack.isEmpty() || stack.pop() != pairs.get(c)) {\n                    return false;\n                }\n            }\n        }\n        return stack.isEmpty();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isValid(\"()[]{}\"));\n        System.out.println(isValid(\"([{}])\"));\n        System.out.println(isValid(\"(]\"));\n        System.out.println(isValid(\"((\"));\n        System.out.println(isValid(\")\"));\n    }\n}\n```\n```output\ntrue\ntrue\nfalse\nfalse\nfalse\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": "The two edge cases interviewers look for: a closing bracket on an empty stack, and leftover openers at the end.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpg000t7slp9iiwwww5",
+      "lessonTitle": "Queues, Deques and Priority Queues",
+      "order": 1059,
+      "createdAt": "2026-12-23T12:08:09.505Z",
+      "updatedAt": "2026-12-23T12:08:09.505Z"
+    },
+    {
+      "id": "cmy039gdg00095clpf5coghbl",
+      "question": "Find the missing number in an array containing n distinct numbers from 0 to n.",
+      "answer": "**Idea.** The sum 0..n is `n(n+1)/2`; subtract the actual sum and what remains is the missing number. O(n) time, O(1) space. XOR works too (indices XOR values) and cannot overflow. With `int` and a large n, compute the sum in `long`.\n\n```java\npublic class Main {\n    static int missing(int[] nums) {\n        long n = nums.length;\n        long expected = n * (n + 1) / 2;\n        long actual = 0;\n        for (int v : nums) {\n            actual += v;\n        }\n        return (int) (expected - actual);\n    }\n\n    static int missingXor(int[] nums) {\n        int x = nums.length;\n        for (int i = 0; i < nums.length; i++) {\n            x ^= i ^ nums[i];\n        }\n        return x;\n    }\n\n    public static void main(String[] args) {\n        int[] nums = {3, 0, 1};\n        System.out.println(missing(nums));\n        System.out.println(missingXor(new int[] {9, 6, 4, 2, 3, 5, 7, 0, 1}));\n    }\n}\n```\n```output\n2\n8\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Arrays, Strings & Hashing",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzs274w00044klp4dnfuzjl",
+      "lessonTitle": "Operators and Expressions",
+      "order": 1060,
+      "createdAt": "2026-12-23T12:08:09.508Z",
+      "updatedAt": "2026-12-23T12:08:09.508Z"
+    },
+    {
+      "id": "cmy039gdj000a5clp7my14y0q",
+      "question": "Compute the n-th Fibonacci number, and explain why the naive recursion is slow.",
+      "answer": "**Idea.** `fib(n) = fib(n-1) + fib(n-2)` recomputes the same subproblems exponentially often (O(2ⁿ) calls). **Memoisation** caches results (O(n) time and space); the **iterative** version keeps only the last two values (O(n) time, O(1) space). Use `long` (the 93rd Fibonacci number is the last that fits) or `BigInteger` beyond that.\n\n```java\nimport java.util.HashMap;\nimport java.util.Map;\n\npublic class Main {\n    static int calls;\n\n    static long naive(int n) {\n        calls++;\n        return n < 2 ? n : naive(n - 1) + naive(n - 2);\n    }\n\n    static long memo(int n, Map<Integer, Long> cache) {\n        if (n < 2) {\n            return n;\n        }\n        Long cached = cache.get(n);\n        if (cached != null) {\n            return cached;\n        }\n        long value = memo(n - 1, cache) + memo(n - 2, cache);\n        cache.put(n, value);\n        return value;\n    }\n\n    static long iterative(int n) {\n        long previous = 0;\n        long current = 1;\n        for (int i = 0; i < n; i++) {\n            long next = previous + current;\n            previous = current;\n            current = next;\n        }\n        return previous;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(naive(20) + \" using \" + calls + \" calls\");\n        System.out.println(memo(50, new HashMap<>()));\n        System.out.println(iterative(50));\n        System.out.println(iterative(92));\n    }\n}\n```\n```output\n6765 using 21891 calls\n12586269025\n12586269025\n7540113804746346429\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": "Show the call count to prove the point. Mention stack depth: recursion to depth 100,000 risks `StackOverflowError`; the iterative form does not.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0d100082on0aska5eti",
+      "lessonTitle": "Conditions, Loops, and Methods",
+      "order": 1061,
+      "createdAt": "2026-12-23T12:08:09.511Z",
+      "updatedAt": "2026-12-23T12:08:09.511Z"
+    },
+    {
+      "id": "cmy039gdl000b5clpgifgyodt",
+      "question": "Reverse a singly linked list.",
+      "answer": "**Idea.** Walk the list once with three references: `previous`, `current`, `next`. For each node, save `next`, point `current.next` back to `previous`, then advance. O(n) time, O(1) space. The recursive version is shorter but uses O(n) stack.\n\n```java\npublic class Main {\n    static class Node {\n        int value;\n        Node next;\n\n        Node(int value, Node next) {\n            this.value = value;\n            this.next = next;\n        }\n    }\n\n    static Node reverse(Node head) {\n        Node previous = null;\n        Node current = head;\n        while (current != null) {\n            Node next = current.next;      // remember the rest\n            current.next = previous;       // flip the link\n            previous = current;\n            current = next;\n        }\n        return previous;\n    }\n\n    static String show(Node head) {\n        StringBuilder sb = new StringBuilder();\n        for (Node n = head; n != null; n = n.next) {\n            sb.append(n.value).append(n.next != null ? \" -> \" : \"\");\n        }\n        return sb.toString();\n    }\n\n    public static void main(String[] args) {\n        Node list = new Node(1, new Node(2, new Node(3, new Node(4, null))));\n        System.out.println(show(list));\n        System.out.println(show(reverse(list)));\n        System.out.println(\"[\" + show(reverse(null)) + \"]\");\n    }\n}\n```\n```output\n1 -> 2 -> 3 -> 4\n4 -> 3 -> 2 -> 1\n[]\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0db000b2on005gtya62",
+      "lessonTitle": "Classes and Objects",
+      "order": 1062,
+      "createdAt": "2026-12-23T12:08:09.513Z",
+      "updatedAt": "2026-12-23T12:08:09.513Z"
+    },
+    {
+      "id": "cmy039gdp000c5clpxwhzbkmi",
+      "question": "Detect a cycle in a linked list.",
+      "answer": "**Idea.** Floyd's **tortoise and hare**: one pointer moves one step, the other two steps. If there is a cycle they must meet; if the fast one reaches `null` there is none. O(n) time, O(1) space, versus O(n) space for a `HashSet` of visited nodes (which also works and is easier to explain first).\n\n```java\npublic class Main {\n    static class Node {\n        int value;\n        Node next;\n\n        Node(int value) {\n            this.value = value;\n        }\n    }\n\n    static boolean hasCycle(Node head) {\n        Node slow = head;\n        Node fast = head;\n        while (fast != null && fast.next != null) {\n            slow = slow.next;\n            fast = fast.next.next;\n            if (slow == fast) {\n                return true;\n            }\n        }\n        return false;\n    }\n\n    public static void main(String[] args) {\n        Node a = new Node(1);\n        Node b = new Node(2);\n        Node c = new Node(3);\n        a.next = b;\n        b.next = c;\n        System.out.println(hasCycle(a));\n        c.next = b;                                    // 3 points back to 2\n        System.out.println(hasCycle(a));\n        System.out.println(hasCycle(null));\n    }\n}\n```\n```output\nfalse\ntrue\nfalse\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": "How do you find the node where the cycle starts? (Reset one pointer to the head and move both one step at a time.)",
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0db000b2on005gtya62",
+      "lessonTitle": "Classes and Objects",
+      "order": 1063,
+      "createdAt": "2026-12-23T12:08:09.517Z",
+      "updatedAt": "2026-12-23T12:08:09.517Z"
+    },
+    {
+      "id": "cmy039gdt000d5clptxsts9fr",
+      "question": "Find the maximum depth of a binary tree and print it level by level.",
+      "answer": "**Idea.** Depth is naturally recursive: `1 + max(depth(left), depth(right))`, with 0 for an empty tree. Level-order traversal is **breadth-first**: use a queue, and process exactly `queue.size()` nodes per round to know where a level ends. Both are O(n) time; the queue holds up to one level (O(width)), the recursion up to the height.\n\n```java\nimport java.util.ArrayDeque;\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.Queue;\n\npublic class Main {\n    record Tree(int value, Tree left, Tree right) {\n    }\n\n    static int depth(Tree node) {\n        return node == null ? 0 : 1 + Math.max(depth(node.left()), depth(node.right()));\n    }\n\n    static List<List<Integer>> levels(Tree root) {\n        List<List<Integer>> result = new ArrayList<>();\n        if (root == null) {\n            return result;\n        }\n        Queue<Tree> queue = new ArrayDeque<>();\n        queue.add(root);\n        while (!queue.isEmpty()) {\n            int size = queue.size();                      // nodes of the current level\n            List<Integer> level = new ArrayList<>();\n            for (int i = 0; i < size; i++) {\n                Tree node = queue.remove();\n                level.add(node.value());\n                if (node.left() != null) {\n                    queue.add(node.left());\n                }\n                if (node.right() != null) {\n                    queue.add(node.right());\n                }\n            }\n            result.add(level);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        Tree tree = new Tree(3,\n                new Tree(9, null, null),\n                new Tree(20, new Tree(15, null, null), new Tree(7, null, null)));\n        System.out.println(depth(tree));\n        System.out.println(levels(tree));\n        System.out.println(depth(null));\n    }\n}\n```\n```output\n3\n[[3], [9, 20], [15, 7]]\n0\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0db000b2on005gtya62",
+      "lessonTitle": "Classes and Objects",
+      "order": 1064,
+      "createdAt": "2026-12-23T12:08:09.521Z",
+      "updatedAt": "2026-12-23T12:08:09.521Z"
+    },
+    {
+      "id": "cmy039gdw000e5clpysabzche",
+      "question": "Check whether a binary tree is a valid binary search tree.",
+      "answer": "**Idea.** The common mistake is comparing each node only with its direct children. Every node in the left subtree must be smaller than the node, and every node in the right subtree larger, so pass down the allowed **range** `(min, max)` and tighten it as you go. Alternatively an in-order traversal of a BST is strictly increasing. O(n) time, O(h) stack.\n\n```java\npublic class Main {\n    record Tree(int value, Tree left, Tree right) {\n    }\n\n    static boolean isValid(Tree node, long min, long max) {\n        if (node == null) {\n            return true;\n        }\n        if (node.value() <= min || node.value() >= max) {\n            return false;\n        }\n        return isValid(node.left(), min, node.value()) && isValid(node.right(), node.value(), max);\n    }\n\n    public static void main(String[] args) {\n        Tree good = new Tree(5, new Tree(3, new Tree(2, null, null), new Tree(4, null, null)),\n                new Tree(8, null, null));\n        // 6 is the right child of 3 but sits in the left subtree of 5, so this is NOT a BST,\n        // even though every parent/child pair looks fine.\n        Tree bad = new Tree(5, new Tree(3, null, new Tree(6, null, null)), new Tree(8, null, null));\n        System.out.println(isValid(good, Long.MIN_VALUE, Long.MAX_VALUE));\n        System.out.println(isValid(bad, Long.MIN_VALUE, Long.MAX_VALUE));\n    }\n}\n```\n```output\ntrue\nfalse\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": "Using `long` bounds avoids trouble when a node holds `Integer.MIN_VALUE` or `Integer.MAX_VALUE`. Ask whether duplicates are allowed.",
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0db000b2on005gtya62",
+      "lessonTitle": "Classes and Objects",
+      "order": 1065,
+      "createdAt": "2026-12-23T12:08:09.524Z",
+      "updatedAt": "2026-12-23T12:08:09.524Z"
+    },
+    {
+      "id": "cmy039ge0000f5clp9k05ayvj",
+      "question": "Implement binary search, and explain the classic overflow bug.",
+      "answer": "**Idea.** On a **sorted** array, compare the middle element and discard half each step: O(log n). Compute the middle as `low + (high - low) / 2`; `(low + high) / 2` can overflow `int` for huge arrays (this bug lived in the JDK for years). Keep the loop condition and the bound updates consistent so that it terminates.\n\n```java\npublic class Main {\n    static int search(int[] sorted, int target) {\n        int low = 0;\n        int high = sorted.length - 1;\n        while (low <= high) {\n            int mid = low + (high - low) / 2;\n            if (sorted[mid] == target) {\n                return mid;\n            } else if (sorted[mid] < target) {\n                low = mid + 1;\n            } else {\n                high = mid - 1;\n            }\n        }\n        return -(low + 1);                                   // like Arrays.binarySearch: -(insertion point) - 1\n    }\n\n    public static void main(String[] args) {\n        int[] a = {1, 3, 5, 7, 9, 11};\n        System.out.println(search(a, 7));\n        System.out.println(search(a, 1));\n        System.out.println(search(a, 4));\n        System.out.println(search(a, 12));\n        int big = Integer.MAX_VALUE - 1;\n        System.out.println(\"naive middle overflows: \" + ((big + big) / 2 < 0));\n    }\n}\n```\n```output\n3\n0\n-3\n-7\nnaive middle overflows: true\n```",
+      "difficulty": "BEGINNER",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxohs0do000e2on07i21f5gw",
+      "lessonTitle": "Arrays and Collections",
+      "order": 1066,
+      "createdAt": "2026-12-23T12:08:09.528Z",
+      "updatedAt": "2026-12-23T12:08:09.528Z"
+    },
+    {
+      "id": "cmy039ge4000g5clp8ri6qfki",
+      "question": "Design an LRU (least recently used) cache.",
+      "answer": "**Idea.** You need O(1) lookup *and* O(1) \"move to most recent\" and \"evict oldest\". The textbook answer is a `HashMap` plus a doubly linked list. In Java the shortcut is `LinkedHashMap` with `accessOrder = true` and an overridden `removeEldestEntry`. It is not thread-safe; wrap with `Collections.synchronizedMap` or use a library such as Caffeine in production.\n\n```java\nimport java.util.LinkedHashMap;\nimport java.util.Map;\n\npublic class Main {\n    static class LruCache<K, V> extends LinkedHashMap<K, V> {\n        private final int capacity;\n\n        LruCache(int capacity) {\n            super(16, 0.75f, true);                          // true = order by access, not insertion\n            this.capacity = capacity;\n        }\n\n        @Override\n        protected boolean removeEldestEntry(Map.Entry<K, V> eldest) {\n            return size() > capacity;\n        }\n    }\n\n    public static void main(String[] args) {\n        LruCache<String, Integer> cache = new LruCache<>(2);\n        cache.put(\"a\", 1);\n        cache.put(\"b\", 2);\n        cache.get(\"a\");                                      // \"a\" is now the most recent\n        cache.put(\"c\", 3);                                   // evicts \"b\", the least recent\n        System.out.println(cache.keySet());\n        System.out.println(cache.containsKey(\"b\"));\n    }\n}\n```\n```output\n[a, c]\nfalse\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": "How would you make it thread-safe? How would you add expiry (TTL)? What is LFU?",
+      "tips": "Given a \"no library shortcuts\" version of the question, draw the map of key to list node and the doubly linked list with head (most recent) and tail (least recent) sentinels; `get` and `put` both move a node to the head.",
+      "frequency": "VERY_COMMON",
+      "kind": "DESIGN",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzvejpc000r7slpavia95lu",
+      "lessonTitle": "Sets and Maps in Depth",
+      "order": 1067,
+      "createdAt": "2026-12-23T12:08:09.532Z",
+      "updatedAt": "2026-12-23T12:08:09.532Z"
+    },
+    {
+      "id": "cmy039ge7000h5clpihm1zi0w",
+      "question": "Implement a producer-consumer with a `BlockingQueue`.",
+      "answer": "**Idea.** A bounded `BlockingQueue` does the hard work: `put` blocks when full (back pressure), `take` blocks when empty. Avoid hand-written `wait`/`notify`. Tell the consumer to stop with a **poison pill**, a special element. Print only facts that always hold, not the interleaving.\n\n```java\nimport java.util.concurrent.ArrayBlockingQueue;\nimport java.util.concurrent.BlockingQueue;\n\npublic class Main {\n    static final int POISON = -1;\n\n    public static void main(String[] args) throws InterruptedException {\n        BlockingQueue<Integer> queue = new ArrayBlockingQueue<>(3);   // small on purpose: forces blocking\n        long[] consumedSum = {0};\n        int[] consumedCount = {0};\n\n        Thread producer = new Thread(() -> {\n            try {\n                for (int i = 1; i <= 100; i++) {\n                    queue.put(i);\n                }\n                queue.put(POISON);\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        Thread consumer = new Thread(() -> {\n            try {\n                while (true) {\n                    int item = queue.take();\n                    if (item == POISON) {\n                        return;\n                    }\n                    consumedSum[0] += item;\n                    consumedCount[0]++;\n                }\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        producer.start();\n        consumer.start();\n        producer.join();\n        consumer.join();                                              // join makes the consumer's writes visible here\n\n        System.out.println(\"consumed \" + consumedCount[0] + \" items, sum \" + consumedSum[0]);\n    }\n}\n```\n```output\nconsumed 100 items, sum 5050\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": "What if there are several consumers? (One poison pill per consumer.) What if the producer is faster than the consumer? (The bounded queue blocks it.)",
+      "tips": null,
+      "frequency": "VERY_COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46x0015y4lpn4cviwb0",
+      "lessonTitle": "Concurrent Collections and Synchronizers",
+      "order": 1068,
+      "createdAt": "2026-12-23T12:08:09.535Z",
+      "updatedAt": "2026-12-23T12:08:09.535Z"
+    },
+    {
+      "id": "cmy039gea000i5clpesfa8u5w",
+      "question": "Print numbers 1 to 10 alternately from two threads (one prints odd, the other even).",
+      "answer": "**Idea.** The threads must take strict turns, so they need a hand-off. Two `Semaphore`s are the cleanest: the odd thread starts with a permit, each thread releases the *other's* semaphore after printing. No busy waiting, no `wait`/`notify` pitfalls.\n\n```java\nimport java.util.concurrent.Semaphore;\n\npublic class Main {\n    public static void main(String[] args) throws InterruptedException {\n        Semaphore oddTurn = new Semaphore(1);\n        Semaphore evenTurn = new Semaphore(0);\n        StringBuilder out = new StringBuilder();                      // only one thread runs at a time\n\n        Thread odd = new Thread(() -> {\n            try {\n                for (int n = 1; n <= 10; n += 2) {\n                    oddTurn.acquire();\n                    out.append(n).append(' ');\n                    evenTurn.release();\n                }\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        Thread even = new Thread(() -> {\n            try {\n                for (int n = 2; n <= 10; n += 2) {\n                    evenTurn.acquire();\n                    out.append(n).append(' ');\n                    oddTurn.release();\n                }\n            } catch (InterruptedException e) {\n                Thread.currentThread().interrupt();\n            }\n        });\n        odd.start();\n        even.start();\n        odd.join();\n        even.join();\n        System.out.println(out.toString().trim());\n    }\n}\n```\n```output\n1 2 3 4 5 6 7 8 9 10\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": "Semaphore acquire/release creates a happens-before edge, which is why sharing the `StringBuilder` is safe here. Offer the `synchronized` + `wait/notifyAll` version as the \"classic\" alternative and mention the `while` loop around `wait`.",
+      "frequency": "COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxc46u0013y4lpr3hwnjvp",
+      "lessonTitle": "Synchronization and the Java Memory Model",
+      "order": 1069,
+      "createdAt": "2026-12-23T12:08:09.538Z",
+      "updatedAt": "2026-12-23T12:08:09.538Z"
+    },
+    {
+      "id": "cmy039gee000j5clprarigef3",
+      "question": "Implement a thread-safe lazy singleton.",
+      "answer": "**Idea.** The simplest correct lazy form is the **initialization-on-demand holder**: the JVM guarantees that a class is initialised exactly once, lazily, and safely, when it is first used, so the holder class creates the instance on the first call to `getInstance()`, without locks. Double-checked locking also works but needs a `volatile` field. For a stateless-by-design singleton, a single-element `enum` is the most robust (serialisation and reflection safe). Often the best answer is to avoid hand-rolled singletons and let a DI container manage a single bean.\n\n```java\npublic class Main {\n    static class Registry {\n        private Registry() {\n            System.out.println(\"Registry created\");\n        }\n\n        private static class Holder {\n            static final Registry INSTANCE = new Registry();\n        }\n\n        static Registry getInstance() {\n            return Holder.INSTANCE;                          // first call loads Holder and creates the instance\n        }\n    }\n\n    public static void main(String[] args) throws InterruptedException {\n        System.out.println(\"start\");\n        Thread[] threads = new Thread[4];\n        Registry[] seen = new Registry[4];\n        for (int i = 0; i < threads.length; i++) {\n            int id = i;\n            threads[i] = new Thread(() -> seen[id] = Registry.getInstance());\n            threads[i].start();\n        }\n        for (Thread t : threads) {\n            t.join();\n        }\n        boolean allSame = seen[0] == seen[1] && seen[1] == seen[2] && seen[2] == seen[3];\n        System.out.println(\"all threads got the same instance: \" + allSame);\n    }\n}\n```\n```output\nstart\nRegistry created\nall threads got the same instance: true\n```",
+      "difficulty": "INTERMEDIATE",
+      "category": "Coding - Recursion, Trees & Concurrency",
+      "followUps": null,
+      "tips": null,
+      "frequency": "COMMON",
+      "kind": "CODING",
+      "lessonPath": "/topics/cmxohs09400002on084sseldm/subtopics/cmxzxtb3z0019lolpje48uqgy",
+      "lessonTitle": "Design Patterns in Java",
+      "order": 1070,
+      "createdAt": "2026-12-23T12:08:09.543Z",
+      "updatedAt": "2026-12-23T12:08:09.543Z"
     }
   ]
 }

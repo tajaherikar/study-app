@@ -48,7 +48,7 @@ function parseFrontMatter(text, file) {
   return { meta, body: text.slice(m[0].length) };
 }
 
-function parseInfo(info) {
+export function parseInfo(info) {
   const attrs = {};
   const flags = new Set();
   const lang = info.trim().split(/\s+/)[0] ?? '';

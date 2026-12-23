@@ -17,7 +17,7 @@ Sources of truth: lessons in `content/java/*.md` (format in `content/java/README
 | Lessons written | **63**, all Verified (levels 0 to 4, testing, logging, build tools, data, Spring, distributed systems, three capstones) |
 | Java samples compiled and run | **795** (JDK 25.0.5; lessons 59-63 add 23 samples; lesson 62 is verified through a real Maven build instead) |
 | Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `65d86ce` plus uncommitted C6c |
-| Phase D (Interview Prep Track) | **In progress**: D1 done (bank infrastructure + 51 questions) |
+| Phase D (Interview Prep Track) | **In progress**: D1, D2 done (71 questions, 20 verified coding problems) |
 | Phase E (app features) | Not started, needs approval |
 
 Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
@@ -258,10 +258,15 @@ Phase C is complete: 63 lessons.
 * UI: `/interview` has level, frequency and kind filters, tags on each question and a "Learn it" link to the lesson.
 * Content: 51 questions in Java Core (14), Collections & Streams (12), Concurrency & JVM (12), Spring & Backend (13); 14 beginner, 28 intermediate, 9 advanced; each linked to a lesson. Answers contain no code (coding problems come in D2, where the verifier checks them).
 
+### Batch D2 (done): verified coding problems
+
+* Tooling: shared `scripts/lib/java-runner.mjs`; `npm run interview:verify` compiles and runs every ```java sample in the answers and compares the following ```output block (`no-run` for fragments).
+* 20 problems in two categories: Arrays, Strings & Hashing (10: two sum, anagrams, palindrome, first unique char, longest unique substring, merge intervals, move zeroes, top-k, valid brackets, missing number) and Recursion, Trees & Concurrency (10: Fibonacci, reverse list, cycle detection, tree depth and BFS, validate BST, binary search, LRU cache, producer-consumer, odd-even threads, lazy singleton). Each has the idea, complexity, a verified solution, tips and follow-ups. Concurrency samples print only invariants and were re-run 4 times.
+* Bank now: 71 questions (25 beginner, 37 intermediate, 9 advanced; 20 coding).
+
 ### Remaining Phase D batches (proposed)
 
-* D2: coding problems with verified solutions (arrays, strings, hashing, recursion, trees, concurrency), same compile-and-run check.
-* D3: low-level design exercises and system-design basics.
+* D3: low-level design exercises (parking lot, elevator, rate limiter, vending machine) with verified code, and system-design basics.
 * D4: behavioural guidance and cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
 * D5: more questions (OOP deep dives, Java 8 to 25 features, exceptions, testing) up to about 150 total, plus a review pass.
 
