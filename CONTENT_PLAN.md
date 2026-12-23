@@ -7,6 +7,25 @@ Status values: Not started / Draft / Verified / Done.
 Baseline: **Java 25 (LTS)**. Features are marked by version in the text ("Java 14+", "Java 21+", and so on).
 Sources of truth: lessons in `content/java/*.md` (format in `content/java/README.md`); Java interview questions are still in `prisma/language-curricula.ts` until the Interview Track phase.
 
+## Progress summary (updated after batch C6b)
+
+| Measure | Value |
+|---|---|
+| Phase A (foundations) | Done |
+| Phase B (upgrade the 5 existing lessons) | Done |
+| Phase C batches | **14 of 15 done** (C0, C1, C2a-c, C3a-b, C4a-b, C5a-c, C6a-b); C6c remains |
+| Lessons written | **58**, all Verified (levels 0 to 4, testing, logging, build tools, data and Spring) |
+| Java samples compiled and run | **772** (last full verify, JDK 25.0.5; lessons 55-58 re-verified after the final verifier tweak) |
+| Commits (local branch `review-fixes`, nothing pushed) | one per batch, latest `6506e27` |
+| Phase D (Interview Prep Track) | Not started |
+| Phase E (app features) | Not started, needs approval |
+
+Verification tooling grew along the way: `args=`, `jvm=`, `deps=` (jars from Maven Central into the gitignored `.java-deps/`, larger bundles resolved by a real Maven run) and `junit` (JUnit console launcher, stable parts of the report compared).
+
+Known limitation: the in-browser Java playground (`@live-codes/java-wasm`) cannot run samples that use `deps=` (JUnit, Mockito, SLF4J, H2, Hibernate, Spring), nor threading/network samples. Decision pending: hide the Run button for those examples.
+
+Reminder after every batch: restart `npm run dev` (lesson route has `dynamicParams = false`).
+
 ## Phase A: Foundations
 
 | Item | Status | Notes |
@@ -56,7 +75,7 @@ Known simplifications to revisit in later batches:
 | C5c | Level 4, part 3: modules (JPMS), packaging and tooling, networking and HTTP client, performance and profiling | Verified |
 | C6a | Professional toolkit: unit testing (JUnit 5), mocking (Mockito, AssertJ), logging (SLF4J, Logback), build tools (Maven, Gradle) | Verified |
 | C6b | Data and frameworks: JDBC, JPA/Hibernate, Spring core and Spring Boot REST | Verified |
-| C6c | Microservices, and the capstone projects | Not started |
+| C6c | Microservices, messaging and deployment basics, and three capstone projects (see the plan below) | Not started |
 
 ### Batch C0 detail (Level 0)
 
@@ -218,6 +237,26 @@ Total now 54 lessons. Samples that need libraries use the new `deps=` fence flag
 
 Total now 58 lessons. New dependency bundles `h2`, `hibernate`, `spring`, `boot`, `boottest` (the larger ones are resolved by a real Maven run, Maven itself is downloaded into `.java-deps/`). Samples whose `deps=` include Spring or Boot are compiled with `-parameters`.
 
+### Batch C6c plan (not started)
+
+| # | Lesson | Notes |
+|---|---|---|
+| 59 | Microservices and Distributed Systems Basics | Monolith vs microservices, service boundaries, REST/messaging, timeouts, retries and idempotency, circuit breaker (hand-built and Resilience4j), eventual consistency, observability. Samples: two small Boot services on random ports calling each other. |
+| 60 | Messaging, Containers and Deployment | Queues and events (in-memory broker sample), Docker image for a Boot app (real Dockerfile text; run only if Docker is available), health checks, configuration, 12-factor basics. |
+| 61 | Capstone 1: Library Management Console App | Level 2 to 3 project: OOP, collections, exceptions, tests. Full project walkthrough with verified code. |
+| 62 | Capstone 2: Task Manager REST API | Spring Boot + JPA + validation + tests, built step by step with a Maven project and real transcripts. |
+| 63 | Capstone 3: Concurrent Order Processor | Level 4 project: executors, `CompletableFuture`, concurrent collections, benchmark with counts rather than timings. |
+
+Final C6c scope may change: if Docker is not available, the container lesson uses unrun `text` fences and says so. Estimated end state of Phase C: about 63 lessons.
+
 ## Phase D: Interview Prep Track: Not started
+
+Planned deliverables (each needs the user's go-ahead before starting):
+
+* New `InterviewQuestion` columns: level, frequency, kind, linked lesson (needs `prisma db push`, additive).
+* Question bank by topic with level and frequency tags, short model answers and a link to the lesson that teaches it (the lessons' Interview corners are the seed).
+* Coding problems with verified solutions (same compile-and-run check), low-level design exercises, behavioural-question guidance.
+* Cheat sheets (collections complexity, streams, concurrency, Spring annotations, JVM flags).
+
 
 ## Phase E: App features (progress, search, roadmap, flashcards, highlighting): Not started, needs approval
